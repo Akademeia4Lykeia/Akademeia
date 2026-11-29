@@ -1,0 +1,33 @@
+name: Reconcile research status
+
+on:
+  issues:
+    types: [field_added, field_removed, status_changed]
+  workflow_dispatch:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: research-status-reconciliation
+  cancel-in-progress: false
+
+jobs:
+  reconcile:
+    if: github.repository == 'Akademeia4Lykeia/Akademeia'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: refs/heads/main
+          persist-credentials: false
+      - name: Reconcile current authoritative values
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          RESEARCH_STATUS_REPOSITORY_ID: ${{ vars.RESEARCH_STATUS_REPOSITORY_ID }}
+          RESEARCH_STATUS_FIELD_ID: ${{ vars.RESEARCH_STATUS_FIELD_ID }}
+        run: python3 tools/reconcile_research_status.py
