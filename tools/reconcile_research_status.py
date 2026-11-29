@@ -131,7 +131,7 @@ def aligned(issue, target, catalog):
 
 def reconcile(api, number, field_id, catalog, pertinent=False):
     wrote = False
-    for _ in range(4):
+    for attempt in range(5):
         issue = api.issue(number)
         if not eligible_issue(issue, number):
             if pertinent:
@@ -146,6 +146,9 @@ def reconcile(api, number, field_id, catalog, pertinent=False):
             if pertinent or wrote:
                 emit("aligned", number=number, research_status=value, wrote=wrote)
             return
+        # Read back the last allowed write without permitting a fifth mutation.
+        if attempt == 4:
+            break
         # Reread both resources immediately before mutating native status.
         current_issue = api.issue(number)
         current_value = research_value(api.fields(number), field_id)

@@ -72,9 +72,122 @@ class Fake:
         return iter(copy.deepcopy(self.listed))
 
 
+class FinalReadbackFake(Fake):
+    """Change authority after the first three writes to consume the write budget."""
+    def __init__(self, after_final_write=None):
+        super().__init__()
+        self.trace = []
+        self.after_final_write = after_final_write
+
+    def issue(self, number):
+        self.trace.append(("issue", number))
+        return super().issue(number)
+
+    def fields(self, number):
+        self.trace.append(("fields", number))
+        return super().fields(number)
+
+    def set_status(self, number, name):
+        self.trace.append(("write", name))
+        super().set_status(number, name)
+        if len(self.writes) < 4:
+            self.value = ("auditable", "integrated", "dropped")[len(self.writes) - 1]
+        elif self.after_final_write is not None:
+            self.after_final_write(self)
+
+
 class ReconciliationTests(unittest.TestCase):
     def check(self, api, pertinent=True):
         m.reconcile(api, 17, 100, CATALOG, pertinent=pertinent)
+
+    def test_fourth_write_converges_after_reading_issue_and_authority(self):
+        from contextlib import redirect_stdout
+        import io
+        import json
+        api = FinalReadbackFake()
+        output = io.StringIO()
+        with redirect_stdout(output):
+            self.check(api)
+        self.assertEqual(api.writes, [(17, "In progress"), (17, "In review"),
+                                      (17, "Done"), (17, "Not planned")])
+        self.assertEqual(api.trace[-3:], [("write", "Not planned"),
+                                         ("issue", 17), ("fields", 17)])
+        self.assertEqual(api.field_reads, 9)
+        self.assertEqual(json.loads(output.getvalue().splitlines()[-1]),
+                         {"condition": "aligned", "number": 17,
+                          "research_status": "dropped", "wrote": True})
+
+    def test_final_authority_change_still_divergent_does_not_write_fifth_time(self):
+        api = FinalReadbackFake(lambda api: setattr(api, "value", "ready"))
+        with self.assertRaisesRegex(RuntimeError, "did not converge"):
+            self.check(api)
+        self.assertEqual(len(api.writes), 4)
+        self.assertEqual(api.value, "ready")
+        self.assertEqual(api.trace[-2:], [("issue", 17), ("fields", 17)])
+
+    def test_final_read_requires_exact_status_state_and_reason(self):
+        changes = ({"status": {"id": 5, "category": "not_planned"}},
+                   {"status": {"id": 6, "category": "completed"}},
+                   {"state": "open"}, {"state_reason": "completed"})
+        for change in changes:
+            with self.subTest(change=change):
+                api = FinalReadbackFake(lambda api: api.current.update(change))
+                with self.assertRaisesRegex(RuntimeError, "did not converge"):
+                    self.check(api)
+                self.assertEqual(len(api.writes), 4)
+                self.assertEqual(api.trace[-2:], [("issue", 17), ("fields", 17)])
+
+    def test_final_read_excludes_ineligible_issue(self):
+        from contextlib import redirect_stdout
+        import io
+        import json
+        for change in ({"pull_request": {}}, {"repository_url": "foreign"}, {"id": None}):
+            with self.subTest(change=change):
+                api = FinalReadbackFake(lambda api: api.current.update(change))
+                output = io.StringIO()
+                with redirect_stdout(output):
+                    self.check(api)
+                self.assertEqual(json.loads(output.getvalue().splitlines()[-1]),
+                                 {"condition": "excluded_issue", "number": 17})
+                self.assertEqual(api.trace[-1], ("issue", 17))
+                self.assertEqual(api.field_reads, 8)
+                self.assertEqual(len(api.writes), 4)
+
+    def test_final_read_uses_missing_or_unrecognized_authority(self):
+        from contextlib import redirect_stdout
+        import io
+        import json
+        for value in (None, "unrecognized"):
+            with self.subTest(value=value):
+                api = FinalReadbackFake(lambda api: setattr(api, "value", value))
+                output = io.StringIO()
+                with redirect_stdout(output):
+                    self.check(api, pertinent=False)
+                self.assertEqual(json.loads(output.getvalue().splitlines()[-1]),
+                                 {"condition": "missing_or_unrecognized_field",
+                                  "number": 17, "value": value})
+                self.assertEqual(api.trace[-2:], [("issue", 17), ("fields", 17)])
+                self.assertEqual(len(api.writes), 4)
+
+    def test_final_read_validates_authoritative_field_metadata(self):
+        from contextlib import redirect_stdout
+        from unittest.mock import patch
+        import io
+        import json
+        api = FinalReadbackFake()
+        original_fields = api.fields
+        def fields(number):
+            values = original_fields(number)
+            if api.field_reads == 9:
+                values[0]["value"] = 999
+            return values
+        output = io.StringIO()
+        with patch.object(api, "fields", side_effect=fields), redirect_stdout(output):
+            self.check(api)
+        self.assertEqual(json.loads(output.getvalue().splitlines()[-1]),
+                         {"condition": "missing_or_unrecognized_field",
+                          "number": 17, "value": "invalid"})
+        self.assertEqual(len(api.writes), 4)
 
     def test_all_mappings_closure_reasons_and_idempotence(self):
         expected = {"triage": ("Backlog", "open", None),
