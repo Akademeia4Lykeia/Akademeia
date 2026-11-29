@@ -125,8 +125,11 @@ def status_catalog(rows):
 def aligned(issue, target, catalog):
     name, category, state, reason = target
     native = issue.get("status") or {}
+    # GitHub retains this reason after reopening and later open-status edits.
+    reason_matches = (issue.get("state_reason") in (None, "reopened")
+                      if state == "open" else issue.get("state_reason") == reason)
     return (native.get("id") == catalog[name] and native.get("category") == category
-            and issue.get("state") == state and issue.get("state_reason") == reason)
+            and issue.get("state") == state and reason_matches)
 
 
 def reconcile(api, number, field_id, catalog, pertinent=False):
