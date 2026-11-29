@@ -58,9 +58,15 @@ class Fake:
     def set_status(self, number, name):
         self.writes.append((number, name))
         native = next(row for row in CATALOG_ROWS if row["name"] == name)
+        previous_state = self.current["state"]
+        previous_reason = self.current["state_reason"]
         self.current["status"] = copy.deepcopy(native)
         self.current["state"] = "closed" if name in ("Done", "Not planned") else "open"
-        self.current["state_reason"] = {"Done": "completed", "Not planned": "not_planned"}.get(name)
+        if self.current["state"] == "closed":
+            self.current["state_reason"] = {"Done": "completed", "Not planned": "not_planned"}[name]
+        else:
+            self.current["state_reason"] = (
+                "reopened" if previous_state == "closed" or previous_reason == "reopened" else None)
 
     def request(self, method, path, body=None):
         self.requests.append((method, path, body))
@@ -217,7 +223,58 @@ class ReconciliationTests(unittest.TestCase):
         self.assertEqual(api.current["state_reason"], "not_planned")
         api.value = "waiting"
         self.check(api)
-        self.assertEqual((api.current["state"], api.current["state_reason"]), ("open", None))
+        self.assertEqual((api.current["state"], api.current["state_reason"]), ("open", "reopened"))
+
+    def test_already_reopened_issue_is_an_idempotent_noop(self):
+        for value in ("triage", "ready", "ongoing", "waiting", "auditable"):
+            with self.subTest(value=value):
+                api = Fake(value)
+                api.current["status"] = copy.deepcopy(next(
+                    row for row in CATALOG_ROWS if row["name"] == m.MAPPING[value][0]))
+                api.current["state_reason"] = "reopened"
+                self.check(api)
+                self.assertEqual(api.writes, [])
+                self.assertEqual(api.current["state_reason"], "reopened")
+
+    def test_both_terminal_states_reopen_once_for_every_open_phase(self):
+        for terminal in ("integrated", "dropped"):
+            for value in ("triage", "ready", "ongoing", "waiting", "auditable"):
+                with self.subTest(terminal=terminal, value=value):
+                    api = Fake(terminal)
+                    self.check(api)
+                    api.writes.clear()
+                    api.value = value
+                    self.check(api)
+                    self.assertEqual(api.writes, [(17, m.MAPPING[value][0])])
+                    self.assertEqual((api.current["state"], api.current["state_reason"]),
+                                     ("open", "reopened"))
+                    self.assertEqual(api.value, value)
+                    self.check(api)
+                    self.assertEqual(api.writes, [(17, m.MAPPING[value][0])])
+
+    def test_reopened_reason_does_not_hide_native_status_divergence(self):
+        api = Fake("auditable")
+        api.current["status"] = copy.deepcopy(next(
+            row for row in CATALOG_ROWS if row["name"] == "In progress"))
+        api.current["state_reason"] = "reopened"
+        self.check(api)
+        self.assertEqual(api.writes, [(17, "In review")])
+        self.assertEqual(api.current["state_reason"], "reopened")
+
+    def test_reason_relaxation_excludes_closed_and_unrecognized_reasons(self):
+        for value in ("integrated", "dropped"):
+            api = Fake(value)
+            self.check(api)
+            self.assertTrue(m.aligned(api.current, m.MAPPING[value], CATALOG))
+            for reason in (None, "reopened", "invalid",
+                           "not_planned" if value == "integrated" else "completed"):
+                self.assertFalse(m.aligned({**api.current, "state_reason": reason},
+                                           m.MAPPING[value], CATALOG))
+        api = Fake("ongoing")
+        self.check(api)
+        for reason in ("completed", "not_planned", "invalid"):
+            self.assertFalse(m.aligned({**api.current, "state_reason": reason},
+                                       m.MAPPING["ongoing"], CATALOG))
 
     def test_started_category_does_not_hide_review_divergence(self):
         api = Fake("auditable")
