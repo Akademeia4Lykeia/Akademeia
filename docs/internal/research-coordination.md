@@ -9,31 +9,67 @@ to them. A pull request does not infer a research phase or acceptance.
 ## Installation state and qualification
 
 The public development home is Akademeia4Lykeia/Akademeia, repository ID
-1476187320. Its internal organization Project 1 remains private. Repository,
-native status catalog, and access were read back during preparation.
-The candidate is covered by local fixtures. Event propagation, native Project
-sync, manual recovery, and schedule recovery have not been verified live.
-The organization Research status Issue Field and Research story type could not
-be created: the current credential lacks the admin:org scope required by GitHub.
-Existing Project-local values and historical issues remain preserved.
+1476187320. Organization [Project 1](https://github.com/orgs/Akademeia4Lykeia/projects/1)
+remains private. On November 29, 2026, the owner merged
+[PR #3](https://github.com/Akademeia4Lykeia/Akademeia/pull/3) at 20:51:13 UTC,
+producing main commit `7cc1a4add77d630586b7ebd8564bb3cd0b859f4a`.
+Its workflow, reconciler, and tests match reviewed head
+`78ffe0c1a074b477c932d5cc36dc729ea9b36b0e`. The earlier receiving review
+reproduced the prior fourth-write failure and replicated all 23 focused tests.
+Those local results are reused; they do not qualify live synchronization.
 
-The [new story](https://github.com/Akademeia4Lykeia/Akademeia/issues/1) and
-[contribution](https://github.com/Akademeia4Lykeia/Akademeia/issues/2) are linked
-with one parent. Both are Project members; the child appeared automatically.
-System Status now has the six corresponding native options. A Roadmap view and
-bindings to the existing organization Start date and Target date fields have
-been created and read back. Roadmap start/target selection is not exposed by the
-available API and remains a maintainer UI check. No dates were assigned.
-The table and Kanban still use the preserved Project-local research field.
-Priority/Effort organization defaults are incompatible and unchanged; adapting
-them and replacing the visible research field remain pending.
+The November 29 API readback confirms these existing objects:
 
-A maintainer must complete the organization setup and review/merge this candidate
-before activation. No field ID is invented. Missing Actions binding variables
-prevent writes. A local test, enabled workflow, merge, or already aligned item
-does not demonstrate live propagation. The preview field-event payload shapes
-accepted by the parser still require installation readback; an unrecognized
-shape is ignored and logged, leaving guard/manual recovery available.
+- Organization Research status: `50601119`, single-select, Restricted
+  (REST reports `organization_members_only`), with all seven adopted options,
+  descriptions, and colors. Its Project binding is
+  `PVTSSF_lADOFZsTT84Btpf_zhr3kIk`, with `isIssueField=true`.
+- Research story type: `954567025`, applied to
+  [story #1](https://github.com/Akademeia4Lykeia/Akademeia/issues/1).
+  [Contribution #2](https://github.com/Akademeia4Lykeia/Akademeia/issues/2)
+  retains that single parent; both are Project members.
+- Native issue statuses and system Status contain the six mapped options.
+  Both real issues are open in native Backlog, with no authoritative Research
+  status, Priority, Effort, dates, or assignees set. Backlog does not establish
+  a research phase. The responsible person must determine the missing values.
+- View 1 displays the organization Research status alongside the preserved
+  historical `Project Research status`. Its Effort column remains Project-local.
+  Kanban still needs the authoritative field, seven groups, and required
+  Priority/Effort presentation. Historical values remain recoverable.
+- The saved Roadmap repository filter is confirmed by API. The maintainer's
+  earlier November 29 UI readback confirmed Start date (`50572512`) and Target
+  date (`50572513`) as saved axes after reload, showing only issues #1 and #2.
+  That axis qualification is attributed evidence, not a new UI observation.
+
+Priority (`50572511`) still has Urgent/High/Medium/Low; organization Effort
+(`50572514`) still has High/Medium/Low. The bounded consumer inventory found one
+organization repository and one Project, with no assigned values of these
+catalogs on the real issue pair or other observed bindings. Updating Priority
+was rejected with an explicit `admin:org` requirement; readback confirms both
+catalogs unchanged. The current credential can read these catalogs, but cannot
+complete the organization update. No authentication change is part of setup.
+
+The workflow is already reported active after merge. Both nonsecret Actions
+binding variables are absent, so configured writes are prevented. Repository
+Actions are enabled; actual runner-token access has not been qualified.
+The configuration gate is incomplete, so activation changes, fixture creation,
+and the live matrix were not started in this attempt. Native Sync is not
+exposed by the available API; its last attributed UI observation was Off.
+No authenticated browser was available for a fresh setting or interface check.
+
+| Capability | Observed qualification |
+| --- | --- |
+| Authoritative field, story type, parent, membership, native catalogs | Configured and read back through API. |
+| Table/board and Priority/Effort setup | Partial; organization catalog update and UI work remain. |
+| Ordinary field events and actual payload parser paths | Not live-qualified. No event latency measured. |
+| Issue/Project divergence correction and reopening | Not live-qualified. |
+| Manual recovery and scheduled correction | Not live-qualified; configured schedule is not recovery evidence. |
+| Restricted-field access by the workflow token | Not tested; maintainer credential access is separate. |
+
+The historical TOP issues remain open and in the Project until the replacement
+is usable and live-qualified. Their retirement, subsequent Roadmap recheck,
+receiving review, and owner acceptance remain separate boundaries. Neither the
+merge nor this documentation completes contribution #2.
 
 ## Authoritative research state
 
@@ -65,9 +101,10 @@ out-of-scope issue.
 
 ## Complete the maintainer setup
 
-1. Create or reuse the organization Research story type and Research status Issue
-   Field. Read back its numeric ID, single-select type, seven option IDs, colors,
-   and descriptions. The historical Project-local field is a different object.
+1. Reuse the existing Research story type and organization Research status Issue
+   Field identified above. Before activation, read back their identities, the
+   seven option IDs, colors, and descriptions. The historical Project-local
+   field is a different object.
    Preserve its current values before hiding/replacing its visible column.
 2. Preserve compatible catalogs. Use Priority: Fundamental, Nice-to-have,
    Explorative; Effort: Demanding, Standard, Effortless. The observed organization
@@ -75,24 +112,28 @@ out-of-scope issue.
    catalog; do not create duplicate fields to avoid that check. Leave values,
    assignees, and dates unset until responsible people determine them.
 3. Show the organization Issue Field in the table and Kanban, group the board by
-   its seven options, and retain Auto-add sub-issues. Verify a child's automatic
-   appearance before any manual addition. Preserve other items and views.
-4. Add a Roadmap of the same issues, using Start date for planned beginning and
-   Target date for expected completion. Preserve an external deadline's source
+   its seven options, and retain Auto-add sub-issues. The existing pair's child
+   auto-add is already qualified; reuse that evidence. Preserve other items and
+   views. Hide the historical research column only after verifying the new
+   binding; keep its container and values recoverable.
+4. Reuse the saved Roadmap of the same issues, using Start date for planned
+   beginning and Target date for expected completion. Preserve an external deadline's source
    and consequence separately. Contributors update forecasts; the coordinator
    reconciles dependencies and significant changes. Do not infer dates from
    Effort, or change Research status automatically from dates.
-5. Prepare system Status options Backlog, Todo, In progress, In review, Done,
+5. Recheck system Status: Backlog, Todo, In progress, In review, Done,
    Not planned. Enable Sync with issue status only after checking issue and
    Project values. It is bidirectional: a Project change can alter issue state.
    The reconciler restores the research projection without reversing authority.
    An aligned issue with empty Project Status may need one explicit item
    initialization, recorded separately from later propagation evidence.
-6. Review and merge the candidate onto main. Set repository Actions variables
+6. After the configuration gate is satisfied, verify trusted main against the
+   integrated implementation. Set nonsecret repository Actions variables
    RESEARCH_STATUS_REPOSITORY_ID to 1476187320 and RESEARCH_STATUS_FIELD_ID to
-   the verified numeric organization field ID. A Project field ID is invalid.
+   50601119 only if that organization binding is still confirmed. A Project
+   field ID is invalid. Preserve all other variables.
    Use the built-in GITHUB_TOKEN with issues: write and contents: read. The
-   proposed logic needs no personal token, new secret/app, external receiver,
+   integrated logic needs no personal token, new secret/app, external receiver,
    runner, or private Project grant.
 7. Verify the actual field_added and field_removed payload. The parser accepts
    an exact numeric ID at issue_field.id or field.id; unknown/different IDs
@@ -108,6 +149,38 @@ out-of-scope issue.
    separate inputs. Finish the fixture through its research field with a
    technical reason; remove it from active views while preserving its history.
 
+## Remaining maintainer interface work
+
+Complete these checks with existing authorized organization access. Save each
+change, reload the same object, and retain the before/after readback.
+
+1. In organization settings, update existing Priority `50572511` from
+   Urgent/High/Medium/Low to Fundamental/Nice-to-have/Explorative, and existing
+   Effort `50572514` from High/Medium/Low to Demanding/Standard/Effortless.
+   Refresh the bounded consumer/value inventory first; stop if another consumer
+   or assigned value would be reinterpreted. Preserve the field IDs and visibility.
+2. In Project 1 View 1, expose the authoritative organization field, required
+   Priority and organization Effort, parent/references, and relevant dates.
+   Distinguish the historical Project-local Effort field. In Kanban, replace
+   the historical research grouping with the same organization Research status
+   and verify all seven options. Keep the old field containers and values.
+   Reload both saved views; API presence alone does not prove the UI entry points.
+3. After those prerequisites pass, open Project 1 → Workflows → Statuses →
+   Sync with issue status. The last UI evidence was Off; read the current value,
+   turn it On, and reload to confirm. Turning it on does not initialize existing
+   items. Preserve Auto-add sub-issues and the other disabled workflows.
+4. Obtain the responsible person's actual missing phase/classifications for
+   real work. If a real issue is aligned but its Project Status is empty,
+   initialize only its matching derived value and record that separately.
+5. Perform the single-fixture matrix above under the bounded activation mandate.
+   Capture both interface edits, real event payloads, three separate surfaces,
+   and discriminating manual/scheduled recovery. An already aligned run is a
+   no-op. Do not change parser, frequency, credentials, or architecture to pass.
+6. Only after the replacement is qualified, retire the two historical TOP items
+   administratively with reciprocal links. Reload the existing Roadmap and
+   confirm its repository filter, expected items, and saved Start/Target axes.
+   Leave undetermined dates unset.
+
 ## Reconciliation and recovery
 
 The workflow invokes tools/reconcile_research_status.py from trusted main for
@@ -119,9 +192,11 @@ In progress and In review share a category. REST API version is 2026-03-10.
 Executions share one concurrency group without canceling running work. GitHub
 may coalesce pending runs. Each reconciliation rereads current authority before
 writing and reads back afterward; payload ordering does not select the value.
-Four passes bound concurrent changes, with visible failure and later guard
-recovery when convergence is not reached. A human edit and native write are not
-an atomic transaction, so short divergence is possible. An ambiguous transport
+At most four writes are allowed per reconciliation. A final read of the issue
+and authoritative field follows the fourth allowed write, applying the same
+validity and alignment checks without permitting a fifth write. Failure remains
+visible if convergence is not reached; later guard recovery needs observation.
+A human edit and native write are not an atomic transaction, so short divergence is possible. An ambiguous transport
 outcome is not retried within that run: inspect the run and native state first.
 
 The guard runs nominally at minutes 7, 22, 37, and 52 each hour. Fifteen minutes
