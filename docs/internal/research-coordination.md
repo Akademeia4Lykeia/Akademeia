@@ -94,19 +94,15 @@ out-of-scope issue.
 
 1. Reuse the existing Research story type and organization Research status Issue
    Field identified above. Before activation, read back their identities, the
-   seven option IDs, colors, and descriptions. The historical Project-local
-   field is a different object.
-   Preserve its current values before hiding/replacing its visible column.
+   seven option IDs, colors, and descriptions. The historical Project-local fields were deleted by owner direction. Do not recreate them.
 2. Preserve compatible catalogs. Use Priority: Fundamental, Nice-to-have,
-   Explorative; Effort: Demanding, Standard, Effortless. The observed organization
-   defaults use different options. Check all consumers before changing a shared
+   Explorative; Effort: Demanding, Standard, Effortless. The installation already uses these catalogs. Check all consumers before changing a shared
    catalog; do not create duplicate fields to avoid that check. Leave values,
    assignees, and dates unset until responsible people determine them.
 3. Show the organization Issue Field in the table and Kanban, group the board by
    its seven options, and retain Auto-add sub-issues. The existing pair's child
    auto-add is already qualified; reuse that evidence. Preserve other items and
-   views. Hide the historical research column only after verifying the new
-   binding; keep its container and values recoverable.
+   views. Use the organization fields in the canonical views. Do not introduce parallel local fields.
 4. Reuse the saved Roadmap of the same issues, using Start date for planned
    beginning and Target date for expected completion. Preserve an external deadline's source
    and consequence separately. Contributors update forecasts; the coordinator
