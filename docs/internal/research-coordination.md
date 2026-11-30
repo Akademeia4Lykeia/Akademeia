@@ -8,32 +8,63 @@ to them. A pull request does not infer a research phase or acceptance.
 
 ## Installation state and qualification
 
-The public development home is Akademeia4Lykeia/Akademeia, repository ID
-1476187320. Its internal organization Project 1 remains private. Repository,
-native status catalog, and access were read back during preparation.
-The candidate is covered by local fixtures. Event propagation, native Project
-sync, manual recovery, and schedule recovery have not been verified live.
-The organization Research status Issue Field and Research story type could not
-be created: the current credential lacks the admin:org scope required by GitHub.
-Existing Project-local values and historical issues remain preserved.
+November 29, 2026 observation: repository `Akademeia4Lykeia/Akademeia`
+(`1476187320`) and organization Project 1 remain the installation scope.
+PR #3 is integrated at `7cc1a4add77d630586b7ebd8564bb3cd0b859f4a`.
+Its original 23 local tests remain qualified; merge alone did not qualify live operation.
 
-The [new story](https://github.com/Akademeia4Lykeia/Akademeia/issues/1) and
-[contribution](https://github.com/Akademeia4Lykeia/Akademeia/issues/2) are linked
-with one parent. Both are Project members; the child appeared automatically.
-System Status now has the six corresponding native options. A Roadmap view and
-bindings to the existing organization Start date and Target date fields have
-been created and read back. Roadmap start/target selection is not exposed by the
-available API and remains a maintainer UI check. No dates were assigned.
-The table and Kanban still use the preserved Project-local research field.
-Priority/Effort organization defaults are incompatible and unchanged; adapting
-them and replacing the visible research field remain pending.
+The authoritative organization Research status Issue Field is `50601119`.
+Priority `50572511` uses Fundamental, Nice-to-have and Explorative.
+Effort `50572514` uses Demanding, Standard and Effortless.
+Research story type `954567025`, the existing single parent relationship,
+and membership of issues #1 and #2 are reused. Real phase and classification
+values are chosen by their responsible people, not inferred during setup.
 
-A maintainer must complete the organization setup and review/merge this candidate
-before activation. No field ID is invented. Missing Actions binding variables
-prevent writes. A local test, enabled workflow, merge, or already aligned item
-does not demonstrate live propagation. The preview field-event payload shapes
-accepted by the parser still require installation readback; an unrecognized
-shape is ignored and logged, leaving guard/manual recovery available.
+Saved table and Kanban views use the organization Issue Fields. The Kanban
+uses all seven Research status groups. Research status, Priority and Effort
+are visible on applicable issues after the field-pinning correction confirmed
+by the owner. The obsolete Project-local research and effort fields were
+deleted by explicit owner direction, including their values. Do not recreate
+them or retain parallel local fields. Auto-add sub-issues is preserved.
+Sync with issue status is On and was confirmed after reload.
+
+Both nonsecret repository Actions variables are configured and were reread:
+`RESEARCH_STATUS_REPOSITORY_ID=1476187320` and
+`RESEARCH_STATUS_FIELD_ID=50601119`. No new token, secret, app or permission
+was introduced. The existing workflow now receives live events.
+
+Technical fixture #5 demonstrated field-to-native-to-Project propagation for
+triage, ready, ongoing, waiting, auditable, integrated and dropped. Ongoing and
+waiting preserve their distinct authoritative values while projecting to
+In progress. Priority and Effort changes were ignored by the reconciler.
+Removing Research status left the existing native state unchanged. A native
+Todo edit under auditable was restored to In review. Manual recovery run
+46322885302 aligned the real contribution #2 to its owner-selected ongoing.
+Issue #1 has no selected research phase and was skipped.
+
+Project Done divergence exposed a convergence defect: run 46322553962 restored
+the open In review state, but failed after four writes because GitHub retained
+`state_reason=reopened`. PR #6 accepts that reason only for open issues and
+keeps completed/not_planned strict for closed ones. Its published head
+`bdd9f4e4cbfa3d55d69fa344335b6a3fd0fad48d` passes 27 local tests; the
+regression suite fails against the preceding implementation. Andrea merged PR #6 as cd106d6edd2837ab06c3126aa208f55d8cb5a70d.
+Post-merge runs 46327958852 and 46328029307 each reopened/restored the fixture
+with one write and a successful aligned readback. Run 46328145058 then completed
+a manual scan without any status write. Open state_reason=reopened was read
+back from the issue. The reopening defect is qualified as corrected live.
+
+The 15-minute guard is configured (cron `7,22,37,52 * * * *`), but no scheduled
+run has yet been observed in this qualification. It is not a latency guarantee.
+Live field-event acceptance is observed; exact raw payload key spelling was
+not retained and is not claimed as captured evidence.
+
+The existing Roadmap uses the Akademeia repository filter and Start date
+`50572512` / Target date `50572513`. Its saved axes were qualified by earlier
+maintainer UI readback. Recheck the same saved view after historical TOP items
+are retired. Leave undetermined dates unset. Fixture #5 was closed through integrated (run 46328293388) and removed from
+the Project after its bounded checks; its issue remains identifiable. Historical
+retirement, receiving review and owner acceptance remain subsequent.
+ST04 and contribution #2 remain open.
 
 ## Authoritative research state
 
@@ -65,38 +96,39 @@ out-of-scope issue.
 
 ## Complete the maintainer setup
 
-1. Create or reuse the organization Research story type and Research status Issue
-   Field. Read back its numeric ID, single-select type, seven option IDs, colors,
-   and descriptions. The historical Project-local field is a different object.
-   Preserve its current values before hiding/replacing its visible column.
+1. Reuse the existing Research story type and organization Research status Issue
+   Field identified above. Before activation, read back their identities, the
+   seven option IDs, colors, and descriptions. The historical Project-local fields were deleted by owner direction. Do not recreate them.
 2. Preserve compatible catalogs. Use Priority: Fundamental, Nice-to-have,
-   Explorative; Effort: Demanding, Standard, Effortless. The observed organization
-   defaults use different options. Check all consumers before changing a shared
+   Explorative; Effort: Demanding, Standard, Effortless. The installation already uses these catalogs. Check all consumers before changing a shared
    catalog; do not create duplicate fields to avoid that check. Leave values,
    assignees, and dates unset until responsible people determine them.
 3. Show the organization Issue Field in the table and Kanban, group the board by
-   its seven options, and retain Auto-add sub-issues. Verify a child's automatic
-   appearance before any manual addition. Preserve other items and views.
-4. Add a Roadmap of the same issues, using Start date for planned beginning and
-   Target date for expected completion. Preserve an external deadline's source
+   its seven options, and retain Auto-add sub-issues. The existing pair's child
+   auto-add is already qualified; reuse that evidence. Preserve other items and
+   views. Use the organization fields in the canonical views. Do not introduce parallel local fields.
+4. Reuse the saved Roadmap of the same issues, using Start date for planned
+   beginning and Target date for expected completion. Preserve an external deadline's source
    and consequence separately. Contributors update forecasts; the coordinator
    reconciles dependencies and significant changes. Do not infer dates from
    Effort, or change Research status automatically from dates.
-5. Prepare system Status options Backlog, Todo, In progress, In review, Done,
+5. Recheck system Status: Backlog, Todo, In progress, In review, Done,
    Not planned. Enable Sync with issue status only after checking issue and
    Project values. It is bidirectional: a Project change can alter issue state.
    The reconciler restores the research projection without reversing authority.
    An aligned issue with empty Project Status may need one explicit item
    initialization, recorded separately from later propagation evidence.
-6. Review and merge the candidate onto main. Set repository Actions variables
+6. After the configuration gate is satisfied, verify trusted main against the
+   integrated implementation. Set nonsecret repository Actions variables
    RESEARCH_STATUS_REPOSITORY_ID to 1476187320 and RESEARCH_STATUS_FIELD_ID to
-   the verified numeric organization field ID. A Project field ID is invalid.
+   50601119 only if that organization binding is still confirmed. A Project
+   field ID is invalid. Preserve all other variables.
    Use the built-in GITHUB_TOKEN with issues: write and contents: read. The
-   proposed logic needs no personal token, new secret/app, external receiver,
+   integrated logic needs no personal token, new secret/app, external receiver,
    runner, or private Project grant.
 7. Verify the actual field_added and field_removed payload. The parser accepts
    an exact numeric ID at issue_field.id or field.id; unknown/different IDs
-   cause no writes. These shapes have synthetic coverage only. If the preview
+   cause no writes. Correlated live field events have been accepted; raw payload bytes were not retained, so exact key spelling is not claimed. If the preview
    exposes a different shape, qualify a bounded implementation change before
    claiming event support. Manual/scheduled scans read current values directly.
 8. Use one declared technical fixture to verify both field entry points, then
@@ -107,6 +139,58 @@ out-of-scope issue.
    foreign-object exclusion. Observe manual recovery and schedule recovery as
    separate inputs. Finish the fixture through its research field with a
    technical reason; remove it from active views while preserving its history.
+
+## Native development links and research authority
+
+Use the native Development relationship to connect an implementation or
+maintenance pull request to the contribution it serves. Body references retain
+the explanation and evidence; they do not replace this native relationship.
+Several pull requests may contribute to one issue without each one completing
+its outcome. Do not add the parent Research story as an automatic closing target.
+
+For the owner-adopted Akademeia repository setup, open Settings → General →
+Issues and disable Auto-close issues with merged linked pull requests before
+creating the links. This is a repository-wide setting. Its purpose is to keep
+research completion and acceptance independent of an implementation merge.
+Research status remains authoritative: integrated/dropped determine closure
+through the reconciler, with the applicable human decision and reasons.
+
+From the issue's Development selector, select its responsible repository and
+existing pertinent pull requests, then confirm the saved selection. Read the
+relationship back from the issue and PR sides after reload. On November 29,
+contribution #2 was linked to implementation PR #3, reopening correction PR #6,
+and documentary PR #4. The repository auto-close setting was read back Off.
+The issue stayed open with Research status ongoing and both native and Project
+Status In progress.
+
+Linking a ready PR can advance a native issue status even when auto-close is
+disabled. The existing status_changed entry must reconcile this derived state
+back to the current research projection. Run 46331914496 consumed main
+cd106d6edd2837ab06c3126aa208f55d8cb5a70d and recorded one status write on issue #2
+followed by aligned with ongoing. This qualifies this linking-induced correction;
+it does not qualify an unobserved future merge or the scheduled guard.
+
+The repository setting does not prevent the separate Research status reconciler
+from closing an issue after an authorized integrated/dropped decision. This
+configuration is adopted for internal Akademeia; reuse by a Lykeion requires its
+own selected coordination setup, not an assumption that all repositories have
+identical policies. See GitHub's [native PR links](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/linking-a-pull-request-to-an-issue)
+and [auto-closing control](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/managing-auto-closing-issues).
+
+## Remaining qualification and owner decisions
+
+1. Reuse the qualified merge and post-merge reopening/idempotence evidence
+   above. Do not repeat completed checks without an invalidating change.
+2. Observe the configured scheduled recovery when it runs; do not infer a
+   latency service level from cron. Manual recovery is already observed.
+3. Responsible people select any missing real research phase and actual
+   Priority/Effort/date values. Do not invent them to make a view look complete.
+4. Once the replacement is live-qualified, retire the historical TOP issues
+   administratively with reciprocal links and remove their active Project
+   items. Recheck the saved Roadmap. The technical fixture was already removed from active views after its bounded
+   qualification; do not recreate it.
+5. Integrate this documentary update through PR #4, record the exact observed
+   results and limits in the workbook, then request owner acceptance of ST04.
 
 ## Reconciliation and recovery
 
@@ -119,9 +203,11 @@ In progress and In review share a category. REST API version is 2026-03-10.
 Executions share one concurrency group without canceling running work. GitHub
 may coalesce pending runs. Each reconciliation rereads current authority before
 writing and reads back afterward; payload ordering does not select the value.
-Four passes bound concurrent changes, with visible failure and later guard
-recovery when convergence is not reached. A human edit and native write are not
-an atomic transaction, so short divergence is possible. An ambiguous transport
+At most four writes are allowed per reconciliation. A final read of the issue
+and authoritative field follows the fourth allowed write, applying the same
+validity and alignment checks without permitting a fifth write. Failure remains
+visible if convergence is not reached; later guard recovery needs observation.
+A human edit and native write are not an atomic transaction, so short divergence is possible. An ambiguous transport
 outcome is not retried within that run: inspect the run and native state first.
 
 The guard runs nominally at minutes 7, 22, 37, and 52 each hour. Fifteen minutes
