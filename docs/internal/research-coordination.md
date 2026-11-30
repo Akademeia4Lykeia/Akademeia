@@ -140,6 +140,43 @@ out-of-scope issue.
    separate inputs. Finish the fixture through its research field with a
    technical reason; remove it from active views while preserving its history.
 
+## Native development links and research authority
+
+Use the native Development relationship to connect an implementation or
+maintenance pull request to the contribution it serves. Body references retain
+the explanation and evidence; they do not replace this native relationship.
+Several pull requests may contribute to one issue without each one completing
+its outcome. Do not add the parent Research story as an automatic closing target.
+
+For the owner-adopted Akademeia repository setup, open Settings → General →
+Issues and disable Auto-close issues with merged linked pull requests before
+creating the links. This is a repository-wide setting. Its purpose is to keep
+research completion and acceptance independent of an implementation merge.
+Research status remains authoritative: integrated/dropped determine closure
+through the reconciler, with the applicable human decision and reasons.
+
+From the issue's Development selector, select its responsible repository and
+existing pertinent pull requests, then confirm the saved selection. Read the
+relationship back from the issue and PR sides after reload. On November 29,
+contribution #2 was linked to implementation PR #3, reopening correction PR #6,
+and documentary PR #4. The repository auto-close setting was read back Off.
+The issue stayed open with Research status ongoing and both native and Project
+Status In progress.
+
+Linking a ready PR can advance a native issue status even when auto-close is
+disabled. The existing status_changed entry must reconcile this derived state
+back to the current research projection. Run 46331914496 consumed main
+cd106d6edd2837ab06c3126aa208f55d8cb5a70d and recorded one status write on issue #2
+followed by aligned with ongoing. This qualifies this linking-induced correction;
+it does not qualify an unobserved future merge or the scheduled guard.
+
+The repository setting does not prevent the separate Research status reconciler
+from closing an issue after an authorized integrated/dropped decision. This
+configuration is adopted for internal Akademeia; reuse by a Lykeion requires its
+own selected coordination setup, not an assumption that all repositories have
+identical policies. See GitHub's [native PR links](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/linking-a-pull-request-to-an-issue)
+and [auto-closing control](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/managing-auto-closing-issues).
+
 ## Remaining qualification and owner decisions
 
 1. Reuse the qualified merge and post-merge reopening/idempotence evidence
