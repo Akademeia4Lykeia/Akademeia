@@ -61,8 +61,9 @@ not retained and is not claimed as captured evidence.
 The existing Roadmap uses the Akademeia repository filter and Start date
 `50572512` / Target date `50572513`. Its saved axes were qualified by earlier
 maintainer UI readback. Recheck the same saved view after historical TOP items
-are retired. Leave undetermined dates unset. Historical retirement, final
-fixture cleanup, receiving review and owner acceptance remain subsequent.
+are retired. Leave undetermined dates unset. Fixture #5 was closed through integrated (run 46328293388) and removed from
+the Project after its bounded checks; its issue remains identifiable. Historical
+retirement, receiving review and owner acceptance remain subsequent.
 ST04 and contribution #2 remain open.
 
 ## Authoritative research state
@@ -149,8 +150,8 @@ out-of-scope issue.
    Priority/Effort/date values. Do not invent them to make a view look complete.
 4. Once the replacement is live-qualified, retire the historical TOP issues
    administratively with reciprocal links and remove their active Project
-   items. Recheck the saved Roadmap. Remove the technical fixture from active
-   views after its remaining qualification, keeping it identifiable for reuse.
+   items. Recheck the saved Roadmap. The technical fixture was already removed from active views after its bounded
+   qualification; do not recreate it.
 5. Integrate this documentary update through PR #4, record the exact observed
    results and limits in the workbook, then request owner acceptance of ST04.
 
