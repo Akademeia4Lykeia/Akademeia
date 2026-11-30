@@ -47,8 +47,11 @@ the open In review state, but failed after four writes because GitHub retained
 `state_reason=reopened`. PR #6 accepts that reason only for open issues and
 keeps completed/not_planned strict for closed ones. Its published head
 `bdd9f4e4cbfa3d55d69fa344335b6a3fd0fad48d` passes 27 local tests; the
-regression suite fails against the preceding implementation. It is not merged
-or live-qualified. Review and manual merge belong to the owner.
+regression suite fails against the preceding implementation. Andrea merged PR #6 as cd106d6edd2837ab06c3126aa208f55d8cb5a70d.
+Post-merge runs 46327958852 and 46328029307 each reopened/restored the fixture
+with one write and a successful aligned readback. Run 46328145058 then completed
+a manual scan without any status write. Open state_reason=reopened was read
+back from the issue. The reopening defect is qualified as corrected live.
 
 The 15-minute guard is configured (cron `7,22,37,52 * * * *`), but no scheduled
 run has yet been observed in this qualification. It is not a latency guarantee.
@@ -138,20 +141,17 @@ out-of-scope issue.
 
 ## Remaining qualification and owner decisions
 
-1. Review and manually merge correction PR #6 at the published head above.
-   Recheck the actual merge identity before any new live attempt.
-2. Reuse fixture #5 and repeat the failed Project close/reopen case and the
-   corresponding open-state idempotence check. Preserve the four-write limit
-   and final readback. Reuse already qualified cases unless invalidated.
-3. Observe the configured scheduled recovery when it runs; do not infer a
+1. Reuse the qualified merge and post-merge reopening/idempotence evidence
+   above. Do not repeat completed checks without an invalidating change.
+2. Observe the configured scheduled recovery when it runs; do not infer a
    latency service level from cron. Manual recovery is already observed.
-4. Responsible people select any missing real research phase and actual
+3. Responsible people select any missing real research phase and actual
    Priority/Effort/date values. Do not invent them to make a view look complete.
-5. Once the replacement is live-qualified, retire the historical TOP issues
+4. Once the replacement is live-qualified, retire the historical TOP issues
    administratively with reciprocal links and remove their active Project
    items. Recheck the saved Roadmap. Remove the technical fixture from active
    views after its remaining qualification, keeping it identifiable for reuse.
-6. Integrate this documentary update through PR #4, record the exact observed
+5. Integrate this documentary update through PR #4, record the exact observed
    results and limits in the workbook, then request owner acceptance of ST04.
 
 ## Reconciliation and recovery
