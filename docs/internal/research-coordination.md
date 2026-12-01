@@ -142,6 +142,12 @@ out-of-scope issue.
 
 ## Native development links and research authority
 
+Use the [pull request template](../../.github/pull_request_template.md) to describe
+purpose and contribution, changes, verification, and remaining work. Adapt it to
+the full diff: combine or omit sections that do not apply, and keep small changes
+brief. The native Development link is a separate operation, described below.
+
+
 Use the native Development relationship to connect an implementation or
 maintenance pull request to the contribution it serves. Body references retain
 the explanation and evidence; they do not replace this native relationship.
