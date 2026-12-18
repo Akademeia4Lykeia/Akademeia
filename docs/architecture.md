@@ -72,11 +72,11 @@ Sharing a repository, host, model, or installation does not merge the authority 
 
 A question may require discussion, source reading, modeling, computation, or no immediate execution at all. Tasks are bounded contributions to that inquiry. Completing them does not establish that the question has been answered.
 
-The architecture therefore preserves questions, reasons, alternatives, and unresolved premises outside the lifecycle of individual tasks. This allows a useful discussion to continue without creating artificial work merely to keep a task tracker active.
+The [research method](foundations/research_method.md) and [decision method](../capabilities/governance/decision_method.md) explain how to choose and challenge an adequate check. The architecture therefore preserves questions, reasons, alternatives, and unresolved premises outside the lifecycle of individual tasks. This allows a useful discussion to continue without creating artificial work merely to keep a task tracker active.
 
 ### People determine authority and responsibility
 
-People assign scientific and technical responsibilities and decide which effects may be delegated. AI assistance can operate autonomously within a sufficiently defined delegation. New substantive choices and effects beyond that delegation return to the competent authority.
+The [roles explanation](explanation/roles_and_authority.md) distinguishes people, actors and agents. People assign scientific and technical responsibilities and decide which effects may be delegated. AI assistance can operate autonomously within a sufficiently defined delegation. New substantive choices and effects beyond that delegation return to the competent authority.
 
 Authority is not inferred from a role name, model, account, task status, or diagram. Clear delegation enables useful autonomy because the agent can distinguish the work it should complete from a decision it must expose.
 
@@ -111,14 +111,25 @@ People hold scientific and organizational authority. Research actors provide AI 
 | Concept | Meaning | What identifies its scope |
 |---|---|---|
 | Person or researcher | A human participant who formulates, performs, interprets, reviews, or authorizes work | The responsibilities and authority assigned by the project |
-| Research actor | An AI surface that assists people in developing research and coordinating work with AI agents within a defined scientific or technical scope | Its Greek-letter identity, question or domain, responsibilities, interfaces, exclusions, and conditions of closure |
+| Research actor | A durable bounded AI research responsibility that can continue across conversations and interaction surfaces | Its Greek-letter identity, question or domain, responsibilities, interfaces, exclusions, and conditions of closure |
 | AI agent | Software that interprets a role or performs a bounded assignment | Its actual context, instructions, tools, delegated effects, and execution identity |
 
-Research actors normally use **Greek letters** as their identities, such as **α (Alpha)** and **β (Beta)**, accompanied by a definition of their scope. **Demiurge**, the actor responsible for the adoption bridge described in Section 9, is the named exception. Each actor helps people discuss questions, interpret evidence, organize assignments, and assess returned work within that scope. A conversation is one way to interact with an actor. Its identity, scope, and retained knowledge can continue across conversations through explicit continuity. One question can involve several actors, and one actor can contribute to several questions within its scope.
+Research actors normally use **Greek letters** as their identities, such as **α (Alpha)** and **β (Beta)**, accompanied by a definition of their scope. **Demiurge**, the actor responsible for the adoption bridge described in Section 9, is the named exception. Each actor helps people discuss questions, interpret evidence, organize assignments, and assess returned work within that scope. An interaction surface, such as a conversation, is how a person engages the actor. Through explicit continuity, the actor can retain its Greek-letter identity, bounded scope, questions, interfaces, exclusions, and qualified knowledge when that surface changes. A new chat alone changes neither remit nor authority. One question can involve several actors, and one actor can contribute to several questions within its scope.
 
 People define the actor's scope. Reassigning it to a different scope requires the previous scope to have been explicitly closed, declared obsolete, or determined to have no viable continuation. This preserves the meaning of its responsibility and retained evidence.
 
 Agents carrying out executable assignments for one actor keep identities, sessions, and contexts exclusive to that actor. Models, command-line installations, and hosts may be shared. Evidence can be transferred with its qualifications. Execution context and authority do not silently transfer with it.
+
+The map below summarizes the relationships established here.
+
+```mermaid
+flowchart TD
+ P["People assign authority"] --> A["Actor retains bounded scope across surfaces"]
+ A --> G["Agent uses its actual execution context"]
+ G --> R["Evidence returned for competent judgment"]
+```
+
+Assignment and evidence return preserve separate roles and powers.
 
 ### A default catalog of human responsibilities
 
@@ -146,7 +157,18 @@ The default configurations allow responsibility to be separated as the work grow
 | Hypatia | Hypatia | Scientific Leader and Technical Leader |
 | Hypatia | Archimedes | Research Driver and Modeling Leader |
 
-These aggregations support redistribution of work. They do not define a hierarchy of decision authority. Placing research review in Aristotle's grouping does not subordinate critical judgment to the Project Leader's priorities.
+After grouping functions, the group assigns who may recommend, accept task completion, decide scientific interpretation or authorize technical effects. A grouping alone assigns none of those powers. These aggregations support redistribution of work. They do not define a hierarchy of decision authority. Placing research review in Aristotle's grouping does not subordinate critical judgment to the Project Leader's priorities.
+
+The map below summarizes the relationships established here.
+
+```mermaid
+flowchart TD
+ C["Eight human responsibility types"] --> G["Two or four local groupings"]
+ G -->|"Group explicitly assigns powers"| A["Who may recommend, accept, interpret or authorize effects"]
+ A --> I["Independent review still requires distinct authorship"]
+```
+
+Grouping redistributes responsibilities without creating a hierarchy or independence.
 
 ### Human responsibilities within Akademeia
 
@@ -158,6 +180,15 @@ Akademeia's own development and continuity have two named human roles, maintaine
 | Sosipatra | Knowledge Oracle | Making Akademeia's vision, methods, architecture, and maintained knowledge understandable, including teaching their use. Local scientific knowledge remains with the responsible Lykeion |
 
 These roles concern the common framework. Each Lykeion defines its own human assignments and decision powers. **Demiurge**, defined in Section 9, is the specifically named AI research actor for Akademeia's adoption bridge.
+
+```mermaid
+flowchart TD
+ P["People: assigned authority"] --> A["Actor: durable bounded scope"]
+ A --> G["Agent: actual execution context"]
+ G --> R["Evidence returned for competent judgment"]
+```
+
+Arrows show assignment and evidence return. A change of interaction surface transfers no powers.
 
 ## 5. Architectural structure and maintained homes
 
@@ -174,6 +205,17 @@ Akademeia's general repository is distinct from the repositories of adopting sci
 
 A common source is maintained once and reached from the capabilities that use it. Files required at a particular location by a consumer remain at that location. A **consumer** is the person, agent, or program that reads or uses a capability. A technically elegant directory layout is not useful if that consumer cannot reach the required content.
 
+The map below summarizes the relationships established here.
+
+```mermaid
+flowchart TD
+ D["Common docs and capabilities"] --> L["Selected material in a Lykeion"]
+ H["Hestia internal knowledge"] --> A["Akademeia development"]
+ N["Native scientific homes"] --> L
+```
+
+Common material and native sources support a local adoption without merging ownership.
+
 ### An adaptable Lykeion structure
 
 An adequate existing repository or documentation home is preferred for project coordination. A dedicated repository is acceptable when it provides a clearer responsibility boundary. Scientific repositories do not need to be merged into it.
@@ -182,7 +224,7 @@ An adequate existing repository or documentation home is preferred for project c
 |---|---|
 | `README.md` | Project identity, scientific purpose, sources, and first useful route |
 | `governance/` | Effective local responsibilities, actor scopes, repository membership, and rules |
-| An existing scientific note, or `docs/scientific_note.md` | The scientific argument and its supporting evidence |
+| An existing scientific note, or `workbook/notes/scientific_note.md` | The scientific argument and its supporting evidence |
 | `docs/workbook.md`, or an existing knowledge collection | Reusable knowledge, references, conditions, and qualifications |
 | `docs/playbook.md`, or an existing procedural entry point | Routes to the maintained procedures actually used |
 | `docs/tutorials/` | Entry to adopted general lessons and project-specific learning |
@@ -193,6 +235,16 @@ This is a useful starting structure, not a requirement to create empty files for
 The selected common material can include general documentation, tutorials, capability modules, and example inputs. The Lykeion need not mirror the entire Akademeia repository. Its own governance, data, credentials, scientific notes, and results remain in their competent homes.
 
 Native repositories may be connected through stable identities and declared locations. An advanced option includes them as **Git submodules**: the coordinating repository records selected revisions while the included repositories retain their histories and policies. Selecting a revision establishes which content is intended. It does not establish compatibility or scientific validity. Non-Git sources remain connected through appropriate native mechanisms.
+
+```mermaid
+flowchart TD
+ D["Selected common material and version"] --> L["Group's chosen competent local home"]
+ N["Native inputs and scientific notes"] --> L
+ G["Group chooses effective instructions and rights"] --> L
+ H["Hestia internal knowledge"] --> A["Common Akademeia development"]
+```
+
+Arrows show use. Internal development knowledge and native scientific ownership remain distinct.
 
 ## 6. Governance as a capability and a local decision
 
@@ -244,6 +296,17 @@ Every capability proposed, offered, or supplied has a **capability interface**: 
 
 These explanations can live in an existing README, guide, or maintained procedure. A separate form for every file is unnecessary. A proposed capability describes what remains to be decided or demonstrated. A distributed capability describes the support justified for its stated version and use.
 
+The map below summarizes the relationships established here.
+
+```mermaid
+flowchart TD
+ I["Purpose, inputs and access"] --> U["Use with declared dependencies and authority"]
+ U --> O["Outputs, effects and limits"]
+ O --> R["Maintenance and recovery"]
+```
+
+A capability interface makes its actual use and support conditions inspectable.
+
 ### Learning is part of the interface
 
 Tutorials are part of the capability, including their necessary inputs and expected observations. Documentation that points to an inaccessible exercise does not provide a complete learning route.
@@ -251,6 +314,17 @@ Tutorials are part of the capability, including their necessary inputs and expec
 A Lykeion can reuse a locally available general tutorial, add a project-specific exercise, or maintain a local variant when its method differs. A change of input paths alone rarely justifies duplicating the entire general lesson. A substantive methodological change does require a clearly maintained local explanation.
 
 The distinction between tutorials, practical guides, reference material, and conceptual explanation follows the reader's need. Learning a method, solving an operational problem, looking up a contract, and understanding a design should lead to the appropriate form of documentation.
+
+```mermaid
+flowchart TD
+ C["Selected learning route and required inputs"] --> D{"Does the local method differ?"}
+ D -->|"Only file location differs"| G["Use available common lesson with local paths"]
+ D -->|"Substantive method variant"| L["Maintain local explanation and suitable exercise"]
+ G --> V["Check usable route and declared support"]
+ L --> V
+```
+
+The arrows summarize the capability interface. A catalog entry alone establishes no operational support.
 
 ## 8. Scientific knowledge and continuity
 
@@ -268,6 +342,17 @@ The project needs several forms of documentation because they answer different q
 A **canonical home** is the competent place to maintain a particular content and its version. It need not be the same repository for every document. GitHub Projects may hold appropriate coordination information and point to scientific or technical sources. It does not replace their authority.
 
 The person or actor producing or reviewing reusable knowledge maintains the relevant workbook content within its responsibility. A playbook entry changes when the route to a maintained procedure changes. This work belongs with the activity that creates the knowledge, rather than passing through a universal documentation coordinator.
+
+The map below summarizes the relationships established here.
+
+```mermaid
+flowchart TD
+ N["Complete scientific note"] --> W["Workbook: qualified result and version"]
+ W -->|"When a procedure route is useful"| P["Playbook: route to maintained procedure"]
+ R["Attempt report and bounded decision"] --> W
+```
+
+Knowledge, navigation, actual work and decisions preserve different parts of continuity.
 
 ### A question can outlive its tasks
 
@@ -304,7 +389,19 @@ Here $n$ is the number of measurements, and $\sigma$ and $c$ are standard uncert
 
 More measurements reduce the statistical term but do not reduce a calibration contribution held fixed. Deciding between more data and better calibration therefore requires more than a successful averaging task. The relevant calibration source, assumptions, achievable improvements, and resource costs must be available to the people making that decision.
 
-If the source cannot be accessed, the next step concerns access. If it is accessible but leaves a necessary correlation undetermined, the gap is scientific. If new data also constrain the calibration, the fixed-calibration premise changes. In each case, the already valid calculation remains useful within its scope. This is the kind of reasoning that the documentation and responsibility structure must preserve.
+If the source cannot be accessed, the next step concerns access. If it is accessible but leaves a necessary correlation undetermined, the gap is scientific. If new data also constrain the calibration, the fixed-calibration premise changes. In each case, the already valid calculation remains useful within its scope. This is the kind of reasoning that the documentation and responsibility structure must preserve. The [research method](foundations/research_method.md), [argument guide](how_to/develop_and_document_a_research_argument.md) and [maintenance guide](how_to/maintain_workbook_and_playbook.md) supply the documentary route without making this calibration model a required exercise.
+
+The map below summarizes the relationships established here.
+
+```mermaid
+flowchart TD
+ N["More independent measurements"] --> S["Statistical variance decreases"]
+ C["Common calibration held fixed"] --> T["Shared contribution remains"]
+ S --> D["Compare feasible reductions and costs"]
+ T --> D
+```
+
+The fixed shared contribution explains why a successful mean does not select an intervention.
 
 ## 9. Adoption, adaptation, and the Demiurge
 
@@ -498,4 +595,3 @@ The design choices and diagrams presented here are specific to Akademeia. The ex
 - [“Aristotle,” Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/aristotle/), “Aristotle's Life” — the Lyceum and the range of its inquiries.
 - [Homeric Hymns 24 and 29, “To Hestia,” in *Mythoi Koinoi*](https://pressbooks.bccampus.ca/greekromanmyth/chapter/the-household/), translation by H. G. Evelyn-White, adapted by L. Zhang and P. Rogak — the hearth and the shared dwelling.
 - [“Parmenides,” Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/parmenides/), “Life and Writings” — Elea and the intellectual setting of Magna Graecia.
-

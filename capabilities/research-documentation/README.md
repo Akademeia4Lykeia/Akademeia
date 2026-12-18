@@ -1,0 +1,35 @@
+# Research documentation capability
+
+A researcher, developer or agent needs an argument another colleague can challenge and resume. This capability supplies the [practical guide](../../docs/how_to/develop_and_document_a_research_argument.md), [writing standard](../../docs/explanation/research_oriented_writing.md), [form guidance](../../docs/explanation/documentation_approach.md), examples and optional annotated templates. An adequate existing note plus the same directly supplied guides is an equally valid path.
+
+| Interface | What this candidate supplies and requires |
+| --- | --- |
+| Prerequisites and access | A question, domain competence, identified source versions and actual access. Missing evidence limits the dependent inference. |
+| Inputs | Original material, adequate native note if available, applicable decisions and explicit permissions. |
+| Outputs and effects | A qualified argument, discussion or open question. An edit requires authorization and actual before/after inspection. Templates grant no effects. |
+| Dependencies and versions | Keep this guide, its scientific standard and the selected example with their adopted revision. External originals remain with custodians. |
+| Learning and use | Use the practical guide to verify an adequate native note directly, or practice with a complete example and the relevant optional prompts below. No skill, board, Desk or provider is required for this documentary path. |
+| Customization and updates | Preserve the original and local choices. Compare affected relationships when updating, while retaining valid evidence. |
+| Maintenance and support | Akademeia maintains the common documents, each Lykeion its native note and adoption. This candidate offers documentary reasoning, without E5 execution or a full distribution qualification. |
+| Failure and recovery | Preserve valid partial conclusions, inspect actual effects after interruption, and reconcile version, domain and status before resuming. Use the maintenance guide. |
+
+```mermaid
+flowchart TD
+ Q["Question or adequate native note"] --> G["Guide and scientific standard"]
+ G -->|"Practice if useful"| E["Complete examples"]
+ G -->|"Adequate note"| R["Reopen conclusion, evidence and conditions"]
+ E --> T["Optional prompts applied to the native record"]
+ T --> R["Reopen conclusion, evidence and conditions"]
+```
+
+When selecting an example, retain its edition, inputs, assumptions, decisive relationship and limits. The arrows describe learning and reuse. Packaging may help discovery, but discovery and savings have not been observed here.
+
+| Optional form | Filled content |
+| --- | --- |
+| [Discussion record](templates/discussion_record.template.md) | [Dialogue, alternatives and no-task conclusion](../../examples/drell-yan/README.md#discussion-without-an-assignment) |
+| [Scientific note](templates/scientific_note.template.md) | [Simulation question through technical variant](../../examples/drell-yan/README.md), [domain proof and revised summary](../../examples/minimum-and-domain/README.md) |
+| [Worked example](templates/worked_example.template.md) | [Simulation selection, derivation and changed access](../../examples/drell-yan/README.md), [changed domain](../../examples/minimum-and-domain/README.md) |
+| [Workbook entry](templates/workbook_entry.template.md) | [Qualified external reference](../../hestia/workbook/references/documentation_contributions.md), [design indication and alternative](../../hestia/workbook/notes/documentation_design.md) |
+| [Playbook entry](templates/playbook_entry.template.md) | [Actual Hestia routes with conditions](../../hestia/playbook/README.md) |
+
+The headings in a template are commentary to apply, not empty examples masquerading as completed work. Each group chooses an existing competent home, source, permissions, reviewer and decision maker. The [maintenance guide](../../docs/how_to/maintain_workbook_and_playbook.md) keeps those choices recoverable.

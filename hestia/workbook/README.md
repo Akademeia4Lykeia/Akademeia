@@ -1,9 +1,30 @@
 # Akademeia workbook
 
+Use this index to recover internal knowledge and qualified references. The entries identify scope and status rather than making every linked revision current.
+
+| Need | Actual destination |
+| --- | --- |
+| Contribution history and external originals | [Documentation contributions](references/documentation_contributions.md) |
+| Editorial choices, alternatives and qualified design lesson | [Documentation design](notes/documentation_design.md) |
+| Common method versus local authority | [Governance design](notes/governance_design.md) |
+| Maintain or develop an argument | [Hestia playbook](../playbook/README.md) |
+
+```mermaid
+flowchart TD
+ I["Workbook index"] --> R["Contribution reference: revision and status"]
+ I --> N["Internal notes: reasons and conditions"]
+ I --> P["Playbook: procedure routes"]
+```
+
+The arrows mean navigation. Open the relevant complete note and source to judge its conclusion.
+
 ## First documentation contribution
 
-The [manual](../../docs/index.md), [architecture](../../docs/architecture.md), [roles](../../docs/explanation/roles_and_authority.md), [assignment guide](../../docs/how_to/prepare_and_review_research_work.md), and [five-measurement example](../../examples/five-measurements/README.md) belong to the same repository revision as this entry.
+The [qualified contribution reference](references/documentation_contributions.md#first-documentation-contribution) traces the first accepted commit through PR #8 integration and the subsequent research-argument source acceptance. The historical calibration example qualified preparation and its teaching route has been retired. The candidate has a separate distribution decision and a GitHub visual check still open.
 
-The architecture follows the adopted Akademeia design of 25 November 2026. The role explanation applies the adopted responsibility model. The example adapts an earlier TOP26006_fw teaching case for a synthetic dataset. It illustrates a decision supported by a note and the handoff from preparation to review. The contribution offers those paths for review. Its qualification follows the evidence readback and acceptance of the identified revision. The calibration scenario remains hypothetical.
-
-Lane15 prepares the contribution and assesses the returned evidence. Andrea decides acceptance and integration. Operational qualifications for the internal Project remain in the [internal coordination guide](../../docs/internal/research-coordination.md).
+```mermaid
+flowchart TD
+ A["Accepted first commit"] --> M["Separate PR 8 merge"]
+ M --> S["Research-argument sources accepted after static review"]
+ S --> C["Distribution decision and GitHub visual check open"]
+```
