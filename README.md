@@ -16,3 +16,13 @@ The arrows show a reading route. They grant no effects or scientific authority.
 Read the [vision and architecture](docs/architecture.md) for scope, roles, local adoption and release commitments. The [internal coordination guide](docs/internal/research-coordination.md) concerns Akademeia development. [Hestia](hestia/README.md) holds its own knowledge and procedure routes.
 
 This local documentation candidate develops the manual, two documentary examples and optional templates. It is not a general release or an executed Coffea lesson. Provider demonstrations, full assignment lifecycle, software development, adoption tools and the delegated execution demonstration retain their separate development scope. A group can use the supplied files directly without adopting a board, skill, Prompt Desk or Hestia. No productivity or independent learning benefit has been measured here.
+
+## License
+
+Copyright (c) 2026, Andrea Piccinelli.
+
+The [BSD 3-Clause License](LICENSE) covers Akademeia’s original code,
+documentation, templates, prompts, skills, and examples unless otherwise
+stated. Third-party materials retain their respective notices and terms.
+See the [Coffea notice](examples/drell-yan/README.md#provenance-and-license)
+for the material used in the Drell–Yan example.
