@@ -66,6 +66,10 @@ the Project after its bounded checks; its issue remains identifiable. Historical
 retirement, receiving review and owner acceptance remain subsequent.
 ST04 and contribution #2 remain open.
 
+### Dated clarification — November 30, 2026 closeout
+
+The preceding November 29 open state is historical. The November 30 closeout records Andrea's acceptance of the internal coordination work. Issues #1 and #2 were integrated and verified as closed and Done. The saved Roadmap filter and selected Start date/Target date axes were reread. The scheduler qualification remains the observed automatic start and scan, without a latency guarantee or a new automation claim. Earlier pending acceptance and retirement instructions describe the prior state. This dated clarification changes no automation or settings.
+
 ## Authoritative research state
 
 Research status is one organization Issue Field, single-select, with these
@@ -178,6 +182,8 @@ identical policies. See GitHub's [native PR links](https://docs.github.com/en/is
 and [auto-closing control](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/managing-auto-closing-issues).
 
 ## Remaining qualification and owner decisions
+
+The [November 30 closeout](#dated-clarification--november-30-2026-closeout) records acceptance of the internal coordination work and the scheduler qualification limits. The following body preserves the historical November 29 instructions.
 
 1. Reuse the qualified merge and post-merge reopening/idempotence evidence
    above. Do not repeat completed checks without an invalidating change.

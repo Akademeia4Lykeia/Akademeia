@@ -1,0 +1,18 @@
+# Hestia procedure routes
+
+Use this playbook for Akademeia documentation development. Each route identifies a need, recipient and maintained procedure, with actual access and authorization still required. A Lykeion may use the guides directly without adopting Hestia.
+
+| Need and recipient | Inputs and conditions | Maintained procedure | Result and limit |
+| --- | --- | --- | --- |
+| Author or reviewer develops a research argument | Question or adequate native note, source versions, actual access, assigned effects and decision makers | [Develop and document an argument](../../docs/how_to/develop_and_document_a_research_argument.md) | Supported conclusion or precise open question. Advice and requested edits have different completion conditions. |
+| Maintainer records reusable knowledge or resumes an update | Actual result and decisions, complete note, prior versions and current routes, authority for each affected record | [Maintain workbook and playbook](../../docs/how_to/maintain_workbook_and_playbook.md) | Reopened reference, conditions and route. It does not accept the newest draft automatically. |
+
+```mermaid
+flowchart TD
+ N["Need to develop an argument"] --> A["Argument guide"]
+ K["Need to retain or resume knowledge"] --> M["Maintenance guide"]
+ A --> V["Reasoned answer or precise open question, note only if needed"]
+ M --> R["Maintained and checked reference, or verified no change"]
+```
+
+Arrows show separate procedure destinations. Argument work can end with a reasoned answer or precise open question, while maintenance can end with a checked reference. Neither exit universally requires a completed note. These entries do not duplicate the procedures or authorize execution. Read the [workbook reference](../workbook/references/documentation_contributions.md) for actual contribution status and original sources.

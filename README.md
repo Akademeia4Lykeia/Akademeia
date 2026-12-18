@@ -1,9 +1,18 @@
 # Akademeia
 
-Akademeia is a modular framework for scientific work with people, research actors, and AI agents. This repository is its development home.
+Akademeia is a modular framework for scientific work with people, [research actors, and AI agents](docs/explanation/roles_and_authority.md). It supplies shared methods and material that a person or group adapts into a **Lykeion**, its own research environment. This repository is the development home.
 
-- [Start with the manual](docs/index.md) to follow a research question from discussion to a decision about what work, if any, to delegate.
-- [Read the vision and architecture](docs/architecture.md) to understand what Akademeia provides and what each Lykeion decides for its own project.
-- [Find the internal research coordination guide](docs/internal/research-coordination.md) for development of Akademeia.
+Start with a question or an adequate existing note. The [manual](docs/index.md) leads to a method for checking claims, developing an argument, and keeping the conclusion recoverable. The [practical guide](docs/how_to/develop_and_document_a_research_argument.md) starts with the difference between asking for advice and requesting and authorizing an edit. Both can use the same evidence and require different completed work.
 
-The manual is under development. This contribution provides its first pages and a worked example.
+```mermaid
+flowchart TD
+ Q["Question or existing note"] --> M["Manual: choose a useful route"]
+ M --> G["Develop and challenge the argument"]
+ G --> R["Retain conclusion, version and limits"]
+```
+
+The arrows show a reading route. They grant no effects or scientific authority.
+
+Read the [vision and architecture](docs/architecture.md) for scope, roles, local adoption and release commitments. The [internal coordination guide](docs/internal/research-coordination.md) concerns Akademeia development. [Hestia](hestia/README.md) holds its own knowledge and procedure routes.
+
+This local documentation candidate develops the manual, two documentary examples and optional templates. It is not a general release or an executed Coffea lesson. Provider demonstrations, full assignment lifecycle, software development, adoption tools and the delegated execution demonstration retain their separate development scope. A group can use the supplied files directly without adopting a board, skill, Prompt Desk or Hestia. No productivity or independent learning benefit has been measured here.
