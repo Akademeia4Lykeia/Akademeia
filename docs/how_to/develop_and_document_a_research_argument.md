@@ -51,6 +51,10 @@ Only the dependent inference waits. An already reviewed result can remain attrib
 
 Compare the strongest alternative with the same inputs, access, competence and permissions. In an illustrative comparison, a skill may help an agent find this guide. Giving it the same files directly still permits source review. Only an observed discovery supports the discovery claim. Now hold the evidence, draft, advice, technical access and reporting authority fixed. With advice requested, a reasoned reply can complete the request whether edit permission is absent or present. Permission alone creates no request to edit. Change only the request to an edit of this draft while retaining permission: the same reply leaves the edit undone, so inspect the designated draft before and after the authorized change. Remove only edit permission from that same request: the edit remains pending. Report the finding only within reporting authority and identify who can authorize the edit. Technical access alone grants neither editing permission nor scientific acceptance.
 
+Suppose the material you received contains a plan or report and a downstream result is absent. Reopen the assignment actually delivered and the original return before judging who owes the proof. If the delivered request required the result, look for the original output or qualified existing proof. Ask its producer what ran or stopped and what evidence survives. If the request was for preparation, check whether the comparison was adequately prepared. Trace any lost downstream need through the assignment to the scientific note and effective plan, and ask their authors where the requirement dropped out or remains undecided. If receipt is uncertain, leave attribution open while recovering the delivered version. Use the [planning guide](plan_research_work.md#decide-what-can-be-entrusted-now) when the contribution itself needs reconsideration.
+
+For an apparent missing edit after an interruption, match the target version and attempt to the requested effect. Inspect the actual passage and any relevant index or return. Reuse a verified change. A verified absence still requires current authority for the effect. Keep an uncertain edit paused while reconciling its state and preserve independent work.
+
 ```mermaid
 flowchart TD
  Q["Disputed claim about identified object"] --> J{"What does the actual evidence warrant?"}
@@ -65,6 +69,14 @@ flowchart TD
  P -->|"Edit requested and authorized"| D["Compare designated draft before and after"]
  P -->|"Edit requested, permission missing"| A["Leave edit pending, name authorizer"]
  D --> V["Verify requested effect and dependent summaries"]
+ Q -->|"Expected proof absent"| B{"What did the recipient actually receive?"}
+ B -->|"Result requested"| X["Recover original return or producer evidence"]
+ B -->|"Preparation requested"| Y["Judge preparation and trace missing downstream need"]
+ B -->|"Receipt uncertain"| Z["Recover delivery and defer attribution"]
+ D -->|"Interrupted"| I["Match target and attempt, inspect actual effect"]
+ I -->|"Verified present"| V
+ I -->|"Verified absent"| K["Recheck authority for the remaining edit"]
+ I -->|"Uncertain"| U1["Pause repetition until reconciled"]
  R --> H["Separate competent acceptance"]
  V --> H
 ```
