@@ -1,8 +1,8 @@
 # Research documentation capability
 
-A researcher, developer or agent needs an argument another colleague can challenge and resume. This capability supplies the [practical guide](../../docs/how_to/develop_and_document_a_research_argument.md), [writing standard](../../docs/explanation/research_oriented_writing.md), [form guidance](../../docs/explanation/documentation_approach.md), examples and optional annotated templates. An adequate existing note plus the same directly supplied guides is an equally valid path.
+A researcher, developer or agent needs an argument another colleague can challenge and resume. This capability supplies the [practical guide](../../docs/how_to/develop_and_document_a_research_argument.md), [writing standard](../../docs/explanation/research_oriented_writing.md), [form guidance](../../docs/explanation/documentation_approach.md), examples and optional annotated templates. An adequate existing note plus the same directly supplied guides is an equally valid path. When the note leaves a decision that needs further work, [choose or revise the next contribution](../../docs/how_to/plan_research_work.md).
 
-| Interface | What this candidate supplies and requires |
+| Interface | What the capability supplies and requires |
 | --- | --- |
 | Prerequisites and access | A question, domain competence, identified source versions and actual access. Missing evidence limits the dependent inference. |
 | Inputs | Original material, adequate native note if available, applicable decisions and explicit permissions. |
@@ -10,7 +10,7 @@ A researcher, developer or agent needs an argument another colleague can challen
 | Dependencies and versions | Keep this guide, its scientific standard and the selected example with their adopted revision. External originals remain with custodians. |
 | Learning and use | Use the practical guide to verify an adequate native note directly, or practice with a complete example and the relevant optional prompts below. No skill, board, Desk or provider is required for this documentary path. |
 | Customization and updates | Preserve the original and local choices. Compare affected relationships when updating, while retaining valid evidence. |
-| Maintenance and support | Akademeia maintains the common documents, each Lykeion its native note and adoption. This candidate offers documentary reasoning, without E5 execution or a full distribution qualification. |
+| Maintenance and support | Akademeia maintains the common documents, each Lykeion its native note and adoption. The integrated material supports documentary reasoning. Execution and general release require their own evidence. |
 | Failure and recovery | Preserve valid partial conclusions, inspect actual effects after interruption, and reconcile version, domain and status before resuming. Use the maintenance guide. |
 
 ```mermaid
@@ -18,6 +18,7 @@ flowchart TD
  Q["Question or adequate native note"] --> G["Guide and scientific standard"]
  G -->|"Practice if useful"| E["Complete examples"]
  G -->|"Adequate note"| R["Reopen conclusion, evidence and conditions"]
+ G -->|"Next contribution undecided"| P["Planning guide"]
  E --> T["Optional prompts applied to the native record"]
  T --> R["Reopen conclusion, evidence and conditions"]
 ```

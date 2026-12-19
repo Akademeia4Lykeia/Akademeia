@@ -1,6 +1,6 @@
 # Prepare an assignment and assess the return
 
-Use the [argument guide](develop_and_document_a_research_argument.md) for discussion and note development. Read the [documentary simulation example](../../examples/drell-yan/README.md) alongside this guide. An assignment serves a decision that needs evidence or a requested, supported change even when all evidence is already available. The note alone can be the right outcome of a discussion.
+Use the [argument guide](develop_and_document_a_research_argument.md) for discussion and note development. Read the [documentary simulation example](../../examples/drell-yan/README.md) alongside this guide. An assignment serves a decision that needs evidence or a requested, supported change even when all evidence is already available. The note alone can be the right outcome of a discussion. If the next contribution is still open, [plan it from the evidence and intended use](plan_research_work.md). Use this guide when a contribution has been chosen and an assignment would serve it.
 
 | Step | What to record |
 | --- | --- |
@@ -15,7 +15,10 @@ A correct opinion completes advice. An authorized request to edit an identified 
 
 ```mermaid
 flowchart TD
- A["Bounded authorized request"] --> R["Actual return and evidence"]
+ Q{"Contribution already chosen?"}
+ Q -->|"Choice open"| P["Use the planning guide if further work may help"]
+ Q -->|"Chosen and an assignment is useful"| A["Bounded authorized request"]
+ A --> R["Actual return and evidence"]
  R --> V["Review requested outcome against observed work"]
  V --> D["Competent acceptance or precise remaining work"]
 ```

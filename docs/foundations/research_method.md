@@ -51,6 +51,7 @@ flowchart TD
  Q["Decision, recipient and unresolved dependency"] --> N{"Adequate note or independent result?"}
  N -->|"Yes"| K["Reuse within its conditions, retain limits"]
  N -->|"Missing evidence"| S{"Source actually inspected?"}
+ N -->|"Next contribution undecided"| P1["Plan from recipient, dependency and remaining decision"]
  S -->|"No"| C["Custodian enables access, inspect identified version"]
  S -->|"Yes, passage insufficient"| P["Evidence holder supplies missing observation or association"]
  C --> R["Reconsider only dependent conclusion"]
@@ -58,4 +59,4 @@ flowchart TD
  R --> G["Competent person decides any new scientific criterion"]
 ```
 
-The branches distinguish access from evidential sufficiency. Preserve independent conclusions and qualified earlier findings. An agent acts only within its assignment, and a reviewer challenges evidence without granting acceptance. Full assignment planning remains a later lifecycle capability. Continue through the [practical guide](../how_to/develop_and_document_a_research_argument.md).
+The branches distinguish access from evidential sufficiency. Preserve independent conclusions and qualified earlier findings. An agent acts only within its assignment, and a reviewer challenges evidence without granting acceptance. Use the [planning guide](../how_to/plan_research_work.md) when deciding whether to continue or how to order work. The [argument guide](../how_to/develop_and_document_a_research_argument.md) helps a reader test the actual inference. A chosen contribution can go directly to the [short assignment guide](../how_to/prepare_and_review_research_work.md) if someone needs to carry it out.

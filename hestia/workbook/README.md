@@ -4,7 +4,7 @@ Use this index to recover internal knowledge and qualified references. The entri
 
 | Need | Actual destination |
 | --- | --- |
-| Contribution history and external originals | [Documentation contributions](references/documentation_contributions.md) |
+| Contribution history, planning scope and external originals | [Documentation contributions](references/documentation_contributions.md) |
 | Editorial choices, alternatives and qualified design lesson | [Documentation design](notes/documentation_design.md) |
 | Common method versus local authority | [Governance design](notes/governance_design.md) |
 | Maintain or develop an argument | [Hestia playbook](../playbook/README.md) |
@@ -14,17 +14,22 @@ flowchart TD
  I["Workbook index"] --> R["Contribution reference: revision and status"]
  I --> N["Internal notes: reasons and conditions"]
  I --> P["Playbook: procedure routes"]
+ R --> C["Planning addition: accepted text and review limits"]
 ```
 
 The arrows mean navigation. Open the relevant complete note and source to judge its conclusion.
 
 ## First documentation contribution
 
-The [qualified contribution reference](references/documentation_contributions.md#first-documentation-contribution) traces the first accepted commit through PR #8 integration and the subsequent research-argument source acceptance. The historical calibration example qualified preparation and its teaching route has been retired. The candidate has a separate distribution decision and a GitHub visual check still open.
+The [qualified contribution reference](references/documentation_contributions.md#first-documentation-contribution) traces the first accepted commit through PR #8 integration and the subsequent research-argument source acceptance. The historical calibration example qualified preparation and its teaching route has been retired. The research-argument manual and license are integrated via PR #9, and the pull request template via PR #7. The hosted visual check remains separate. The [research planning addition](references/documentation_contributions.md#research-planning) has editorial acceptance. Its visual review remains open.
 
 ```mermaid
 flowchart TD
  A["Accepted first commit"] --> M["Separate PR 8 merge"]
  M --> S["Research-argument sources accepted after static review"]
- S --> C["Distribution decision and GitHub visual check open"]
+ S --> C["Manual and license integrated in PR 9"]
+ T["PR 7: pull request template integrated"] --> B["Integrated planning baseline"]
+ C --> B
+ B --> P["Planning addition: text accepted"]
+ C --> V["Hosted visual check remains open"]
 ```

@@ -53,6 +53,8 @@ flowchart TD
  P --> K["Retain unaffected evidence and conditions"]
  C --> N["Competent decision and remaining question"]
  S --> N
+ N -->|"Further contribution undecided"| W["Planning guide"]
+ N -->|"Chosen contribution needs assignment"| A["Short assignment guide"]
 ```
 
-A changed premise requires checking the dependent claim. Change only invalidated claims and their affected summaries. A conclusion can survive the check, as the infimum and six reconstructed masses do in the linked examples. Preserve earlier scope as history.
+A changed premise requires checking the dependent claim. Change only invalidated claims and their affected summaries. A conclusion can survive the check, as the infimum and six reconstructed masses do in the linked examples. Preserve earlier scope as history. Use the conclusion directly for a settled question. When the intended use changes or the next contribution is unclear, [plan the remaining work](../../../docs/how_to/plan_research_work.md). If a contribution is already chosen and needs an assignment, use the [short guide](../../../docs/how_to/prepare_and_review_research_work.md).

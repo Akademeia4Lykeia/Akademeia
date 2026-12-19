@@ -1,12 +1,14 @@
 # Governance capability
 
-A group needs a way to decide what follows from evidence and who can act. Akademeia supplies a [decision method](decision_method.md) and a [role explanation](../../docs/explanation/roles_and_authority.md). A Lykeion adapts them to its actual responsibilities and native policies. Hestia governs only Akademeia development.
+A group needs a way to decide what follows from evidence and who can act. Akademeia supplies a [decision method](decision_method.md) and a [role explanation](../../docs/explanation/roles_and_authority.md). A Lykeion adapts them to its actual responsibilities and native policies. Hestia governs only Akademeia development. A researcher choosing a next contribution can use the [planning guide](../../docs/how_to/plan_research_work.md), its [filled revision](../../docs/how_to/plan_research_work.md#worked-plan-one-candidate-two-recipients), and the [optional plan](templates/research_work_plan.template.md).
 
 ```mermaid
 flowchart TD
  C["Common method"] --> A["Local adaptation"]
  P["Native policy and assigned authority"] --> A
  A --> E["Effective local instructions"]
+ C -->|"Next contribution undecided"| K["Guide and filled revision"]
+ K -->|"If useful"| T["Optional research plan"]
 ```
 
 The arrows mean adaptation inputs. Common material grants no access, edit or acceptance power.

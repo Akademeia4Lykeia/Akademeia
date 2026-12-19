@@ -1,6 +1,6 @@
 # Why the argument stays together
 
-**Status:** local design note for the December 16 documentation candidate. A colleague must be able to reconstruct a conclusion and recognize an undone edit without private history. The candidate keeps each complete scientific argument in `examples/`, connects general guidance through `docs/`, and maps optional templates to populated passages. This avoids copies of the mass table and lets an adequate native note remain the operative record.
+**December 16 design context.** The original design note accompanies the research-argument manual later integrated via PR #9. A colleague must be able to reconstruct a conclusion and recognize an undone edit without private history. The candidate keeps each complete scientific argument in `examples/`, connects general guidance through `docs/`, and maps optional templates to populated passages. This avoids copies of the mass table and lets an adequate native note remain the operative record.
 
 ```mermaid
 flowchart TD
@@ -17,3 +17,23 @@ The strongest alternative is a group's adequate existing note plus direct access
 **Qualified design indication:** when a result recurs, link to the complete argument and retain only the premise the new decision needs. The source is the candidate's [one simulation table](../../../examples/drell-yan/README.md#source-selection-and-one-table) and [version/domain recovery comparison](../../../examples/minimum-and-domain/README.md#reopen-both-routes-after-an-interruption). This is an editorial rationale illustrated by the documents, not an observed productivity lesson or a new governance rule. Counterexample: an independent entry point loses an indispensable premise if it only points forward. Supply that premise beside its conclusion. Update this indication if a changed route or consumer makes the argument unavailable.
 
 Local permissions and decisions have a different home, explained in [governance design](governance_design.md). The [maintenance guide](../../../docs/how_to/maintain_workbook_and_playbook.md) owns the procedure for keeping both notes and references usable.
+
+
+## Why planning comes before assignment
+
+The integrated argument and assignment guides can finish a discussion, explain an adequate note, or frame a known assignment. When the research group still needs to choose which investigation or contribution is useful, [the planning guide](../../../docs/how_to/plan_research_work.md) helps a reader recover the decision and the reasons for the order. Someone with a complete native plan can go directly to the guide they need. Use the optional aid when it helps explain a relationship the plan still leaves implicit. Allow time to fill it in and keep it current.
+
+In the [filled revision](../../../docs/how_to/plan_research_work.md#worked-plan-one-candidate-two-recipients), the same missing demonstration affects two recipients differently. A local configuration that uses assisted discovery needs evidence for that capability. The simulated-pair transfer holds the evidence fixed and changes the intended use. Both cases let the reader test an assistant's advice against the material used to reach it.
+
+The [read-only extract](../../../docs/how_to/plan_research_work.md#read-only-contribution-assess-association-availability) holds the requested advice fixed while access changes. Suppose the notebook becomes accessible while the request still asks for advice from the supplied note. The recipient can give the same advice about the one documented association and the missing evidence. If the group separately assigns and permits inspection, a reader with access follows the reconstructed muons to their generated matches and then to their parents, and reports the documented links and gaps. The Scientific Leader still decides the study's scope and what to count. Keep these conditions with any summary of the extract so a reader can recover what they may do next.
+
+```mermaid
+flowchart TD
+ Q{"Does the existing plan resolve the next choice?"}
+ Q -->|"Yes, assignment needed"| A["Use the short assignment guide"]
+ Q -->|"Yes, no assignment needed"| K["Use the existing plan"]
+ Q -->|"Choice open"| P["Use the planning guide to compare evidence by use"]
+ P --> B["Use the examples to challenge order and scope"]
+```
+
+The planning route serves the choice before delegation. Existing assignments and their approvals retain their scope. Observed uptake, learning, or savings would require comparative evidence. If a route or later edition changes a relationship a reader needs, the documentation maintainer reopens the claim and any affected reference.
