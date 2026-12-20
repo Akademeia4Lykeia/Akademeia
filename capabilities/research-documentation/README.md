@@ -1,6 +1,6 @@
 # Research documentation capability
 
-A researcher, developer or agent needs an argument another colleague can challenge and resume. This capability supplies the [practical guide](../../docs/how_to/develop_and_document_a_research_argument.md), [writing standard](../../docs/explanation/research_oriented_writing.md), [form guidance](../../docs/explanation/documentation_approach.md), examples and optional annotated templates. An adequate existing note plus the same directly supplied guides is an equally valid path. When the note leaves a decision that needs further work, [choose or revise the next contribution](../../docs/how_to/plan_research_work.md).
+A researcher, developer or agent needs an argument another colleague can challenge and resume. This capability supplies the [practical guide](../../docs/how_to/develop_and_document_a_research_argument.md), [writing standard](../../docs/explanation/research_oriented_writing.md), [form guidance](../../docs/explanation/documentation_approach.md), examples and optional annotated templates. An adequate existing note plus the same directly supplied guides is an equally valid path. When the note leaves a decision that needs further work, [choose or revise the next contribution](../../docs/how_to/plan_research_work.md). When an assignment would help with a chosen contribution, [prepare and review the assignment](../../docs/how_to/prepare_and_review_research_work.md). An attempt report records the actual work and evidence alongside the maintained scientific note.
 
 | Interface | What the capability supplies and requires |
 | --- | --- |
@@ -19,6 +19,9 @@ flowchart TD
  G -->|"Practice if useful"| E["Complete examples"]
  G -->|"Adequate note"| R["Reopen conclusion, evidence and conditions"]
  G -->|"Next contribution undecided"| P["Planning guide"]
+ G -->|"Chosen contribution needs an assignment"| P1["Prepare and validate the assignment"]
+ P1 -->|"Issue the authorized text and material"| A["Actual return and review"]
+ A -->|"Retain supported use, evidence and limits"| R
  E --> T["Optional prompts applied to the native record"]
  T --> R["Reopen conclusion, evidence and conditions"]
 ```
@@ -30,6 +33,8 @@ When selecting an example, retain its edition, inputs, assumptions, decisive rel
 | [Discussion record](templates/discussion_record.template.md) | [Dialogue, alternatives and no-task conclusion](../../examples/drell-yan/README.md#discussion-without-an-assignment) |
 | [Scientific note](templates/scientific_note.template.md) | [Simulation question through technical variant](../../examples/drell-yan/README.md), [domain proof and revised summary](../../examples/minimum-and-domain/README.md) |
 | [Worked example](templates/worked_example.template.md) | [Simulation selection, derivation and changed access](../../examples/drell-yan/README.md), [changed domain](../../examples/minimum-and-domain/README.md) |
+| [Work report](templates/work_report.template.md) | [Cited note consultation](templates/work_report.template.md#worked-return) |
+| [Review report](templates/review_report.md) | [Judgment and missing-supplier variant](templates/review_report.md#worked-review) |
 | [Workbook entry](templates/workbook_entry.template.md) | [Qualified external reference](../../hestia/workbook/references/documentation_contributions.md), [design indication and alternative](../../hestia/workbook/notes/documentation_design.md) |
 | [Playbook entry](templates/playbook_entry.template.md) | [Actual Hestia routes with conditions](../../hestia/playbook/README.md) |
 

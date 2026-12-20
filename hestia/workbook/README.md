@@ -5,9 +5,10 @@ Use this index to recover internal knowledge and qualified references. The entri
 | Need | Actual destination |
 | --- | --- |
 | Contribution history, planning scope and external originals | [Documentation contributions](references/documentation_contributions.md) |
+| Local assignment candidate, source routes and evidence limits | [Research assignments and review](references/documentation_contributions.md#research-assignments-and-review) |
 | Editorial choices, alternatives and qualified design lesson | [Documentation design](notes/documentation_design.md) |
 | Common method versus local authority | [Governance design](notes/governance_design.md) |
-| Maintain or develop an argument | [Hestia playbook](../playbook/README.md) |
+| Maintain an argument or find the assignment route | [Hestia playbook](../playbook/README.md) |
 
 ```mermaid
 flowchart TD
@@ -15,6 +16,7 @@ flowchart TD
  I --> N["Internal notes: reasons and conditions"]
  I --> P["Playbook: procedure routes"]
  R --> C["Planning addition: accepted text and review limits"]
+ R -->|"Separate qualification"| A["Local assignment candidate: rule, actual task, return and review"]
 ```
 
 The arrows mean navigation. Open the relevant complete note and source to judge its conclusion.
