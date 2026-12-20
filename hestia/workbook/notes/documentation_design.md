@@ -31,9 +31,23 @@ The [read-only extract](../../../docs/how_to/plan_research_work.md#read-only-con
 flowchart TD
  Q{"Does the existing plan resolve the next choice?"}
  Q -->|"Yes, assignment needed"| A["Use the short assignment guide"]
+ A -->|"For note-based advice"| V["Reopen task, return and review together"]
  Q -->|"Yes, no assignment needed"| K["Use the existing plan"]
  Q -->|"Choice open"| P["Use the planning guide to compare evidence by use"]
  P --> B["Use the examples to challenge order and scope"]
 ```
 
-The planning route serves the choice before delegation. Existing assignments and their approvals retain their scope. Observed uptake, learning, or savings would require comparative evidence. If a route or later edition changes a relationship a reader needs, the documentation maintainer reopens the claim and any affected reference.
+The planning route serves the choice before delegation. Existing assignments and their approvals retain their scope. Observed uptake, learning, or savings would require comparative evidence. If a route or later edition changes a relationship a reader needs, the documentation maintainer reopens the claim and any affected reference. The [short guide](../../../docs/how_to/prepare_and_review_research_work.md) is the direct route for a chosen assignment.
+
+## Why keep the issued assignment beside the review
+
+A group can use its complete native instructions and the planning extract with the supplied note. That direct consultation can be sufficient for a single question. The local candidate makes both authoring routes, their issued wording and the review evidence recoverable for a group that needs a repeatable handoff. The [worked assignment](../../../capabilities/governance/templates/read_only_prompt.template.md#worked-assignment) preserves the question about possible records and their suppliers. The [worked review](../../../capabilities/research-documentation/templates/review_report.md#worked-review) tests whether the resulting return lets a researcher use a sound objection even when part of the assignment remains open.
+
+The documentation maintainer owns these links and the [contribution reference](../references/documentation_contributions.md#research-assignments-and-review). The local candidate extends the short guide's outline with the complete issued assignment, worked return and worked review. It uses the same plan and note as the integrated planning route. The maintainer can reopen the Markdown and supplied note directly under equivalent access and permissions. Hosted navigation, assisted discovery and measured use remain separate checks.
+
+```mermaid
+flowchart TD
+  P["Plan and note remain the source"] -->|"Chosen consultation needs handoff"| T["Complete issued assignment"]
+  T -->|"Compare the issued obligations with the return and note"| R["Worked return and review in the local candidate"]
+  P -->|"Adequate direct consultation"| D["Use the existing material"]
+```

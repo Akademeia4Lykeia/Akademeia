@@ -62,3 +62,18 @@ flowchart TD
 ```
 
 The Akademeia documentation maintainer owns the guide, Hestia reference, and follow-up. The maintainer can request the corresponding local review evidence from the coordination project's evidence custodian by edition and claim. Rendering at 390 and 1200 CSS pixels, hosted visual qualification, observed learning, realized savings, and scientific execution require separate evidence. Check the pull request for integration status. See the [design note](../notes/documentation_design.md#why-planning-comes-before-assignment) for the rationale and the [playbook](../../playbook/README.md) for the use route.
+
+## Research assignments and review
+
+**Local candidate.** This contribution builds on the integrated planning edition at `a9870ba6b211f2fdade18dfec914a5d211e3c448`. Reopen the [governance example](../../../capabilities/governance/templates/project_governance.template.md#filled-example-seminar-group-governance), [short guide](../../../docs/how_to/prepare_and_review_research_work.md), [issued advice assignment](../../../capabilities/governance/templates/read_only_prompt.template.md#worked-assignment), [return](../../../capabilities/research-documentation/templates/work_report.template.md#worked-return) and [review](../../../capabilities/research-documentation/templates/review_report.md#worked-review) together. The two authoring routes preserve the provided plan's questions about records and possible suppliers. Agreement between drafts leaves the comparison with the plan necessary. The worked review shows why the seminar recommendation can survive an incomplete return when the delivered supplier question goes unanswered. The local rule gives explicit bounds for a copy that preserves edition and escalation.
+
+An adequate native rule with the same note and authorized direct handoff can serve the same decision. The local source path uses Markdown and the declared note edition. Its provenance and review records are held by the documentation maintainer and the coordination evidence custodian, who can supply the scoped source assessment by contribution and edition. The complete examples extend the short guide's outline. The [playbook](../../playbook/README.md) leads to the same maintained guide for preparation or review and identifies the inputs each requires. The integrated plan, note and prior qualifications retain their scope. See the [design rationale](../notes/documentation_design.md#why-keep-the-issued-assignment-beside-the-review) and [governance rationale](../notes/governance_design.md#one-effective-edition-for-both-readers).
+
+The documentation maintainer owns the candidate reference, access follow-up and source revision. Observed independent reading, discovery in an assisted environment, rendered navigation and views at 390 and 1200 CSS pixels, scientific execution and learning or savings need evidence specific to those claims. Acceptance and integration require their own decisions.
+
+```mermaid
+flowchart TD
+  B["Integrated planning edition and note"] -->|"Chosen consultation and common local rule"| C["Local candidate assignment, return and review"]
+  C -->|"Reopen the note, issued text and illustrative return"| R["Qualified local reference for the documentation maintainer"]
+  R -->|"Separate pending decisions and evidence"| P["Acceptance, integration and hosted qualification"]
+```
