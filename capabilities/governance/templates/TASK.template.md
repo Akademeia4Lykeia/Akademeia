@@ -10,7 +10,7 @@ A group can adapt this template as its own `TASK.md` or use equivalent native in
 
 ## Source and authority
 
-Identify the effective local rule, its edition and the authority for the affected object. Name who can authorize the requested effects, address missing access and make remaining decisions. If different views disagree, the readable mandate interpreted under the effective local rule controls the requested work. Ask the responsible person to resolve a material conflict before the affected step.
+Identify the effective local rule, its edition and the authority for the affected object. Name who can authorize the requested effects, address missing access and make remaining decisions. If different views disagree, the readable mandate interpreted under the effective local rule controls the requested work. Refer a material conflict to the responsible person through the authorized route before the affected step.
 
 | Basis | Use |
 | --- | --- |
@@ -20,21 +20,21 @@ Identify the effective local rule, its edition and the authority for the affecte
 
 ## Core assignment
 
-State what the work will help its reader decide. If the same bounded contribution serves more than one decision, describe each intended use. Identify the question, sources and revisions, allowed and prohibited effects, expected return and stopping point. Preserve the substance of the contribution when preparing the prompt manually or with assistance. Describe the decisive test for this assignment and link the [shared rules for reviewing evidence](../contracts/review_and_evidence.md).
+State what the work will help its reader decide. If the same bounded contribution serves more than one decision, describe each intended use. Identify the question, sources and revisions, allowed and prohibited effects, expected return and stopping point. A researcher and Research actor can settle the functional scope in discussion. Give the recipient the scope they agreed, including scientific requirements, design and resources, and effects allowed at each phase. Carry forward useful strategies, alternative choices and the reasons they were accepted or set aside. Mark binding requirements and leave implementation choices open where a verifiable property is sufficient. Preserve the substance of the contribution when preparing the prompt manually or with assistance. Describe the decisive test for this assignment and link the [shared rules for reviewing evidence](../contracts/review_and_evidence.md).
 
 | Carry forward | Test |
 | --- | --- |
 | Decision and material | A reader can identify each intended use, its source and the usable edition |
-| Return and boundaries | A reader knows which evidence and effects are due, and where authority ends |
+| Return and boundaries | A reader knows which evidence and effects are due, where authority ends and which suggestions they can replace |
 
 ## Conditional clauses
 
-Include repository, installation and transfer details when the assignment uses them. Apply the effective [stop rules](../contracts/autonomy_and_blocker_classification.md) to the dependent work. Where profile policy applies, an observed model mismatch, fallback or switch stops the affected attempt. Unavailable observation limits attribution unless exact profile evidence is required for the decision. Add orchestration or production requirements only when the work and local rules call for them.
+Include repository, installation and transfer details when the assignment uses them. Apply the effective [stop rules](../contracts/autonomy_and_blocker_classification.md). A missing premise limits its dependent work. An alternative to the agreed architecture or fundamental design pauses the entire assignment for a responsible decision. Where profile policy applies, an observed model mismatch, fallback or switch stops the affected attempt. Unavailable observation limits attribution unless exact profile evidence is required for the decision. Add orchestration or production requirements only when the work and local rules call for them.
 
 | Work condition | Consequence |
 | --- | --- |
 | Repository or tool changes are requested | Identify the target and the permissions and current checks those effects require |
-| A stop condition applies | Resolve the deciding fact or preserve the usable partial result |
+| A stop condition applies | Preserve evidence and distinguish a dependent gap from a pause of the entire assignment for a design decision |
 | Plain direct reading is sufficient | The readable mandate can cover the whole task |
 
 ## Delivery and configuration
@@ -49,13 +49,13 @@ Identify the task and revision. Keep run configuration outside the reusable task
 
 ## Graph and handoffs
 
-Where a visual view helps, derive it from the assignment. Label arrows by what passes between the real activities. Preserve required joins, independent results and stop conditions. If a diagram differs from a clear mandate, follow the mandate and revise the view. A material ambiguity in the governing text needs resolution before the affected step.
+Where a visual view helps, derive it from the assignment. Label arrows by what passes between the real activities. Preserve required joins, alternatives, independent results and stop conditions. A workgraph describes the work and its handoffs. Permissions, retry authority and reviewer independence need separate evidence. If a diagram differs from a clear mandate, follow the mandate and revise the view. A material ambiguity in the governing text needs resolution before the affected step.
 
 ```mermaid
 flowchart TD
   P["Agreed contribution"] -->|"Question, material and return"| T["Readable task"]
-  T -->|"Actual version conveyed"| E["Bounded attempt"]
-  E -->|"Observed evidence and gaps"| R["Review for assigned decision"]
+  T -->|"Actual version and material conveyed"| E["Bounded attempt with permitted alternatives"]
+  E -->|"Observed progress, recovery, gaps or stop"| R["Review for assigned decision"]
 ```
 
 ## Verification and return

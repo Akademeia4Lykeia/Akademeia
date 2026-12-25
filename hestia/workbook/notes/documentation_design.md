@@ -16,6 +16,12 @@ The strongest alternative is a group's adequate existing note plus direct access
 
 **Qualified design indication:** when a result recurs, link to the complete argument and retain only the premise the new decision needs. The source is the candidate's [one simulation table](../../../examples/drell-yan/README.md#source-selection-and-one-table) and [version/domain recovery comparison](../../../examples/minimum-and-domain/README.md#reopen-both-routes-after-an-interruption). This is an editorial rationale illustrated by the documents, not an observed productivity lesson or a new governance rule. Counterexample: an independent entry point loses an indispensable premise if it only points forward. Supply that premise beside its conclusion. Update this indication if a changed route or consumer makes the argument unavailable.
 
+## Why clarify the discussion in the guides?
+
+An earlier version of the [discussion](../../../examples/drell-yan/README.md#discussion-without-an-assignment) ended with “this sentence.” A reader could reasonably look for either a scientific observation or evidence of a completed edit. The [practical guide](../../../docs/how_to/develop_and_document_a_research_argument.md) prepares the reader for that choice. The [writing standard](../../../docs/explanation/research_oriented_writing.md#distinguish-an-observation-from-a-decision) explains it on the return trip.
+
+The note now names both questions. A reader can check the physical explanation there and see why a requested edit needs evidence from the entrusted copy. The consultation, correction and continuation all use the note. Even a change to a single pronoun can leave every link working while the supplied file no longer matches the assigned version. When the note changes, check all three assignments and their materials together.
+
 Local permissions and decisions have a different home, explained in [governance design](governance_design.md). The [maintenance guide](../../../docs/how_to/maintain_workbook_and_playbook.md) owns the procedure for keeping both notes and references usable.
 
 
@@ -41,13 +47,19 @@ The planning route serves the choice before delegation. Existing assignments and
 
 ## Why keep the issued assignment beside the review
 
-A group can use its complete native instructions and the planning extract with the supplied note. That direct consultation can be sufficient for a single question. The local candidate makes both authoring routes, their issued wording and the review evidence recoverable for a group that needs a repeatable handoff. The [worked assignment](../../../capabilities/governance/templates/read_only_prompt.template.md#worked-assignment) preserves the question about possible records and their suppliers. The [worked review](../../../capabilities/research-documentation/templates/review_report.md#worked-review) tests whether the resulting return lets a researcher use a sound objection even when part of the assignment remains open.
+A group can use its complete native instructions and the planning extract with the supplied note. That direct consultation can be sufficient for a single question. The contribution later integrated in PR #11 made both authoring routes, their issued wording and the review evidence recoverable for a group that needs a repeatable handoff. The [worked assignment](../../../capabilities/governance/templates/read_only_prompt.template.md#worked-assignment) preserves the question about possible records and their suppliers. The [worked review](../../../capabilities/research-documentation/templates/review_report.md#worked-review) tests whether the resulting return lets a researcher use a sound objection even when part of the assignment remains open.
 
-The documentation maintainer owns these links and the [contribution reference](../references/documentation_contributions.md#research-assignments-and-review). The local candidate extends the short guide's outline with the complete issued assignment, worked return and worked review. It uses the same plan and note as the integrated planning route. The maintainer can reopen the Markdown and supplied note directly under equivalent access and permissions. Hosted navigation, assisted discovery and measured use remain separate checks.
+The documentation maintainer owns these links and the [contribution reference](../references/documentation_contributions.md#research-assignments-and-review). The integrated contribution extended the short guide's outline with a complete assignment, return and review. The earlier local autonomy candidate used the same plan and note. Accepted consultation revision 4 gives the reason for suggesting the in-place link and allows immediate use of a verified supplied copy. Revision 6, now accepted for local documentary use, keeps that choice and makes the immediate whole-assignment stop visible in the issue when the analyst identifies a new fundamental design alternative. For a local pause, the return tells the next colleague where verification stopped. A verified direct copy remains adequate under equivalent access and rights. Static comparisons can establish which route was usable in a controlled copy. Judging recovery in an actual attempt requires evidence of the recipient's choice. The maintainer can reopen the Markdown and supplied note directly under equivalent access and permissions. Hosted navigation, assisted discovery and measured use remain separate checks.
 
 ```mermaid
 flowchart TD
   P["Plan and note remain the source"] -->|"Chosen consultation needs handoff"| T["Complete issued assignment"]
-  T -->|"Compare the issued obligations with the return and note"| R["Worked return and review in the local candidate"]
+  T -->|"Compare the issued obligations with the return and note"| R["Review support, obligations and reported recovery"]
   P -->|"Adequate direct consultation"| D["Use the existing material"]
 ```
+
+## When the reader changes
+
+A complete note can already explain why a result holds. Copying it into another form adds a second version to maintain. Yet the [supplier example](../../../capabilities/research-documentation/templates/review_report.md#if-the-answer-about-suppliers-is-missing) shows why a colleague's account matters. The same explanation survives whether a summary dropped the answer or the analyst never supplied it. Only comparison with the received question and original response tells us whom to ask.
+
+In the [mixed handoff](../../../capabilities/research-documentation/templates/handoff.template.md#mixed-response), a reader who loses access can still cite a qualified earlier check. If nobody ever established the association, there is no such finding to cite. Keep the original and request the smallest missing comparison. The documentation maintainer should revisit this lesson if the examples or access conditions change.

@@ -8,7 +8,8 @@ A colleague needs the question, complete note, original versions, decisions and 
 | External reference | Custodian's original and version, with a qualified local pointer |
 | Reusable lesson | A result's indication, conditions, counterexample and supersession |
 | Attempt report | Actual work, inputs, effects, checks and unresolved outcomes |
-| Decision | Who accepted what, when, under which remit and conditions |
+| Decision | Who decided what, when, under which remit and conditions |
+| Review | What the reviewer recommends and why |
 | Procedural route | Where to find the maintained method |
 
 ```mermaid
@@ -22,6 +23,8 @@ flowchart TD
 Arrows identify evidence or navigation relationships. The workbook can host the note or point to an adequate native home. Proposed adopter notes belong under `workbook/notes/` when no adequate home exists. Akademeia's own notes are in Hestia, examples in `examples/`, and external originals stay with their custodians. A group need not adopt Hestia.
 
 Keep the object and version fixed when evidence access changes. Losing access after a qualified check preserves the attributed earlier finding within its conditions, while a fresh inspection may need the source custodian. If a connection to the selected output was never established, ask the person holding provenance for it. With access unchanged, credible contrary evidence suspends only the affected attribution and dependent claims for competent review. Independent observations remain usable. A reference locates evidence, a report describes an attempt and a procedure route tells someone how to act. None substitutes for the primary observation.
+
+One note can serve several purposes. If a review ends in advice, [look for the act](../how_to/record_decisions_and_supersessions.md) before relying on acceptance. To recover the last sound inference or learn what a successor understood, [prepare a checkpoint or handoff](../how_to/prepare_a_checkpoint_or_handoff.md). A new use calls for a [comparison of premises](../how_to/reuse_prior_evidence.md). Doubt about a copy calls for [verification of the evidence](../how_to/preserve_and_reopen_evidence.md). An uncertain operation calls for [reconciliation before continuing](../how_to/prepare_a_continuation.md).
 
 ## Interrupted updates and changed premises
 

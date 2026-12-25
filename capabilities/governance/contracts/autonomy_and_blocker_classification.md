@@ -1,25 +1,28 @@
 # Continue within the assigned scope
 
-A person or agent can choose how to perform already authorized work when the [decision method](../decision_method.md) and local rule leave that choice open. Before treating a difficulty as a reason to stop, identify the conclusion or action it affects. Ask what could go wrong if the work proceeded and who can supply the missing premise. Preserve independently supported work and its conditions.
+A person or agent can choose a better implementation within the assigned resources and effects, the scientific requirements, the agreed architecture and design, and the applicable local rule. A local refactor can extract a private helper in an included dependency if it preserves responsibility and the behavior that affected callers rely on. Verify that behavior. Moving validation to the callers changes who is responsible, even in the same file and with passing tests. A link to a readable external module grants no edit to it.
+
+If you identify an alternative to the agreed architecture or fundamental design, stop the entire assignment even if the original design remains feasible. Preserve results and explain the alternative, tradeoffs and decision to the responsible person through an authorized route. Await that decision before resuming any work. Reading the record of a settled choice leaves it settled. If a premise is missing without a new design alternative, pause the step that needs it and keep independent work usable.
+
+Recover while a permitted step can resolve the problem or distinguish plausible causes at a proportionate total cost. Prefer the least costly adequate check. A negative observation can eliminate a cause, while repeating an observation that fits both causes adds no evidence. Carry out a costly check already agreed when it can answer the question. Discuss a material increase in the agreed investment before incurring it, including elapsed time, computing and shared AI use. When useful authorized options are exhausted, return the last verified step, the limit and what would permit resumption. Retain decisive observations and their consequences.
 
 | Observation | Consequence and next evidence |
 | --- | --- |
 | A necessary decision is open | Stop the dependent inference or action. For a frequency estimate, the Scientific Leader must choose the population, counting unit, denominator, required coverage, and treatment of unresolved cases. A bounded comparison may still be useful. |
-| A necessary source cannot be opened | Record the attempted access, the last verified step, and the content check that could not be reached. Ask the custodian for the authorized edition or an adequate verified copy. Resume that reading when it is accessible. |
-| A requested or apparent effect is disallowed | Leave the object alone. Report the conflict to whoever can authorize that effect. If a prohibited effect already occurred, retain the evidence and disclose it. Reconcile actual state before proposing another action. |
+| One route to a necessary source fails | Check for a verified copy already available under the assignment. If no useful permitted option remains, report the attempted route, edition, last verified step and unread material through the assigned channel. Identify who can supply the source. |
+| A requested effect is disallowed or its outcome is uncertain | Leave a disallowed effect pending and report the conflict through the assigned channel. After an uncertain effect, reconcile the actual result for the same target and attempt before considering a repeat. Preserve and disclose any prohibited effect observed. |
 | The access mechanism changes while the evidence and rights stay fixed | A directly supplied verified file can serve a reading assignment when the task permits it. A claim about assisted discovery needs evidence from assisted discovery itself. |
 
 The same note can support seminar advice and leave the feasibility of counting open. If notebook access is added to a request for advice from the note, finish that request from the note. A later authorized inspection needs actual notebook access and evidence of the passages read. The interpretation can be correct while that inspection is still due.
 
 ```mermaid
 flowchart TD
-  D["Difficulty affects a specified claim or effect"] --> C{"What premise does it need?"}
-  C -->|"Decision or permission"| P["Ask the responsible person"]
-  C -->|"Evidence or access"| S["Name the source and last verified step"]
-  C -->|"Equivalent authorized way to read"| R["Continue within verified conditions"]
-  P -->|"Keep independent work"| K["Return supported findings and the precise remaining step"]
-  S -->|"Keep independent work"| K
-  R --> K
+  D["Difficulty or new alternative"] -->|"Alternative to agreed architecture or fundamental design"| H["Preserve results and halt the assignment pending the responsible decision"]
+  D -->|"Uncertain effect"| U["Reconcile the same target and attempt before considering a repeat"]
+  D -->|"Ordinary setback within the agreed design"| C{"Useful, permitted and proportionate next step?"}
+  C -->|"Yes"| R["Check or adapt within the assigned bounds"]
+  C -->|"No"| S["Pause the dependent step and return supported findings and the precise gap"]
+  C -->|"Material increase in investment"| P["Discuss additional commitment before incurring it"]
 ```
 
-After an interrupted edit, reopen the designated target and the relevant evidence of actions before anyone repeats the edit. Equal final text can coexist with an intervening edit and reversal. If the record cannot resolve that possibility and it matters to the decision, report the uncertainty. The [review contract](review_and_evidence.md) explains what to compare.
+After an interrupted edit, reopen the designated target and the evidence for that attempt. Consider a repeat only when the actual state is reconciled and the repeat is authorized and safe. Equal final text can coexist with an intervening edit and reversal. If the record cannot resolve that possibility and it matters to the decision, report the uncertainty. The [review contract](review_and_evidence.md) explains what to compare.
