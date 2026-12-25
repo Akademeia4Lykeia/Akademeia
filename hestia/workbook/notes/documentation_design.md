@@ -83,3 +83,7 @@ A reader can [reverse the rows](../../../capabilities/governance/examples/contri
 | Separate runs with matching quantities | A recipient still needs evidence of the actual connection. |
 
 This choice preserves independent exercises. Revisit the [reference](../references/documentation_contributions.md#contribution-review-and-integration) if the programs begin exchanging records.
+
+A developer can stop after checking the population calculation. An integrator needs to know what the selected reader displays. The [handoff in the development guide](../../../docs/how_to/develop_and_review_research_software.md#check-the-received-edition) leads to that check and keeps the derivation beside the alternative prediction. Linking back from the exercise lets a maintainer revise the assumptions in one place.
+
+In the [Lab exercise](../../../capabilities/governance/examples/contribution_lifecycle/README.md#two-repositories), the reader can predict the display as soon as the transcription rule is clear. Asking then keeps recovery instructions out of the first comparison. If an assignment needs a line found only in an answer, a colleague cannot reconstruct the starting copy independently. When the example changes, the documentation maintainer should check each packet with the answers removed.

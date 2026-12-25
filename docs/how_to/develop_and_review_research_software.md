@@ -46,7 +46,18 @@ Open the issued request and original return together. Compare the complete entru
 | Compiled reporter | Build with those flags | What did the executable print? |
 | Reporter output on embedded inputs | Check both labels and units. One hides a missing square root numerically, nine exposes it. | Which input did an integrated caller supply? |
 
-Hand the integrator the source revision and local differences, actual tool versions and commands, input identities, expected and observed rows, failures and limits. Ask for evidence at the receiving boundary on the selected copy before claiming combined behavior. These exercises exchange no data. The [common criteria](../../capabilities/governance/software_quality.md) apply even when no numeric example is available.
+Why does the alternative prediction check the same variance? Let μ be the mean of the same complete finite population of N > 0 equally weighted observations. A bar denotes the average over all N entries, counting repeats. Expand the square before averaging.
+
+$$
+\overline{(x-\mu)^2}=\overline{x^2}-2\mu\,\overline{x}+\mu^2
+=\overline{x^2}-\mu^2.
+$$
+
+The cross term averages to −2μ² because the mean of x is μ. The constant term averages to μ². Together they subtract one squared mean from the mean of the squares.
+
+For (1, 1, 7) in u, μ = 3 u. The squared deviations give (4 + 4 + 16)/3 = 8 u². The alternative gives (17 − 9) u² = 8 u². Dropping one occurrence of 1 leaves (1, 7) and changes the variance to 9 u². The identity holds in exact arithmetic. Subtracting nearly equal values can lose precision, so use these small integers to check the meaning of the calculation. They establish no general numerical stability guarantee or reason to change the algorithm.
+
+Hand the integrator the source revision and local differences, actual tool versions and commands, input identities, expected and observed rows, failures and limits. Ask for evidence at the receiving boundary on the selected copy before claiming combined behavior. These exercises exchange no data. The [common criteria](../../capabilities/governance/software_quality.md) apply even when no numeric example is available. To judge a proposed integration, [trace what the selected reader receives](develop_and_integrate_contributions.md#trace-dependencies) and compare what it displays with the quantity requested.
 
 Have an independent colleague challenge the strongest rival explanation on that edition. Renaming a session cannot give its author independence. The Research Auditor recommends, the assigned Research coordinator may accept completion and the Scientific Leader decides interpretation within scope. A [Research actor](../explanation/roles_and_authority.md) can preserve the question, reasons, versions and unresolved evidence across an explicit handoff. The agent's access ends with its assignment as specified locally.
 

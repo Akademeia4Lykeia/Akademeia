@@ -150,3 +150,9 @@ Use the proposed local edition of December 25, 2026 containing this entry. From 
 | Two matches with separate local software results | Compare the accompanying sources and recorded outputs by input and use. No data transfer established. |
 
 The documentation maintainer should recheck affected uses when sources, permissions, selection or units change. Ask the coordination evidence custodian for original records by edition and claim. Prior software evidence retains its limits. Acceptance, integration and release of this addition remain open.
+
+### From a local calculation to a selected display
+
+Andrea accepted the software examples for local technical and documentary use and the contribution cases for local documentary use. The earlier references to pending decisions describe those earlier editions. The first review record leaves a gap in advance reading for the software work. The independent reviewer of the contribution cases could not reconstruct every preliminary step. These limits remain on record.
+
+The local candidate containing this entry awaits Andrea’s decision. Start from the manual or governance capability above. The [development guide](../../../docs/how_to/develop_and_review_research_software.md#check-the-received-edition) explains why the two variance calculations agree and leads integrators to the selected reader. In [Lab](../../../capabilities/governance/examples/contribution_lifecycle/README.md#two-repositories), predict the display before considering recovery. Match each population and request to the separate observations. Agreement leaves actual transfer unverified. The documentation maintainer should recheck affected routes and assignments when the inputs, permissions or display contract change.

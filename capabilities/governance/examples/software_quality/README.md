@@ -19,7 +19,7 @@ python3 -B population_variance.py
 | Empty | Reject the empty population |
 | 1 with NaN or 1 with positive infinity | Reject a nonfinite observation in each case |
 
-For the repeated case the mean of squares is 17 u² and the squared mean is 9 u². Removing a repeat changes the answer. A missing population cannot establish zero spread. Check the input source before supplying valid observations. Keep the negative cases as tests. See the [function](population_variance.py), [Python conventions](../../../../docs/reference/python_conventions.md) and [divisor diagnosis](../../../../docs/how_to/develop_and_review_research_software.md#diagnose-the-divisor).
+For (1, 1, 7) in u, both predictions give 8 u². See [why the two calculations agree and why each repeat matters](../../../../docs/how_to/develop_and_review_research_software.md#check-the-received-edition). A missing population cannot establish zero spread. Check the input source before supplying valid observations. Keep the negative cases as tests. See the [function](population_variance.py), [Python conventions](../../../../docs/reference/python_conventions.md) and [divisor diagnosis](../../../../docs/how_to/develop_and_review_research_software.md#diagnose-the-divisor).
 
 ## C++ reporter
 
