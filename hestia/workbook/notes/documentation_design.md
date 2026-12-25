@@ -63,3 +63,13 @@ flowchart TD
 A complete note can already explain why a result holds. Copying it into another form adds a second version to maintain. Yet the [supplier example](../../../capabilities/research-documentation/templates/review_report.md#if-the-answer-about-suppliers-is-missing) shows why a colleague's account matters. The same explanation survives whether a summary dropped the answer or the analyst never supplied it. Only comparison with the received question and original response tells us whom to ask.
 
 In the [mixed handoff](../../../capabilities/research-documentation/templates/handoff.template.md#mixed-response), a reader who loses access can still cite a qualified earlier check. If nobody ever established the association, there is no such finding to cite. Keep the original and request the smallest missing comparison. The documentation maintainer should revisit this lesson if the examples or access conditions change.
+
+## Why separate the language examples?
+
+A colleague investigating a divisor can check every observation without a compiler. A colleague checking units can challenge both display choices without an interpreter. Sharing a data file would make each result harder to isolate and would require a separate agreement on transfer.
+
+| Keep together | Keep separate |
+| --- | --- |
+| [Common criteria](../../../capabilities/governance/software_quality.md) and the reasons for requiring evidence at the receiver | [Independent exercises](../../../capabilities/governance/examples/software_quality/README.md) and the observations for each source edition |
+
+The documentation maintainer should revisit this split if the intended use changes. The [contribution record](../references/documentation_contributions.md#research-software) identifies the current limits.

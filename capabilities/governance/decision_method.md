@@ -70,3 +70,5 @@ flowchart TD
 Arrows show reasoning and conditional action. When a dependent step stops, a supported finding may still be reportable within the existing authority. When a design alternative suspends the assignment, preserve verified findings for the responsible decision. Review recommendations serve the competent person's acceptance decision.
 
 Use the [practical guide](../../docs/how_to/develop_and_document_a_research_argument.md) to record and revise the argument. In the [worked case](../../examples/drell-yan/README.md), practice distinguishing agreement between calculations from evidence for an interpretation, then determine which conclusion survives a changed premise.
+
+For a change to a calculation, [trace the result to its caller](../../docs/how_to/develop_and_review_research_software.md#check-the-received-edition).

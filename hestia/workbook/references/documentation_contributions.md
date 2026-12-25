@@ -128,3 +128,14 @@ The December 25 continuity candidate, iteration 3, started from that commit. For
 The proposed December 25 edition pairs consultation revision 7, draft correction revision 3 and draft continuation revision 3 with the [clarified note](../../../examples/drell-yan/README.md#discussion-without-an-assignment) at commit `cf667f232c7b79f25a61c5a5163c96b2af54a8ae`, blob `35c53ffd8bfc91479e61826a10d48d1d3cb42ccf`. Each assignment identifies the same file. Check the supplied bytes even when the link opens. The earlier note at `211f75bac576e007ad6d62dacce44686214978d6` (blob `d35035289a1f1e73ca7ef6d2c71c9aaa9f709416`) still serves questions about the earlier exercises.
 
 The note now distinguishes the evidence for a decay from evidence of a draft edit. The saved associations and the drafts are unchanged. The returns and judgments illustrate how to use the revised materials. They record no new dispatch or decision. The earlier acceptances apply only to their respective editions. Andrea retains the decision on these copies.
+
+## Research software
+
+This proposed local edition extends the assignment route with [software criteria](../../../capabilities/governance/software_quality.md) and a [development guide](../../../docs/how_to/develop_and_review_research_software.md). Use the files at the same revision as this entry. The [design note](../notes/documentation_design.md#why-separate-the-language-examples) explains the split.
+
+| Source and companion | Evidence needed for reuse |
+| --- | --- |
+| [Population calculation](../../../capabilities/governance/examples/software_quality/population_variance.py) and [Python reference](../../../docs/reference/python_conventions.md) | Retain the interpreter version and rows for the complete populations, repeats and invalid observations. |
+| [Reporter](../../../capabilities/governance/examples/software_quality/report_variance.cpp) and [C++ reference](../../../docs/reference/cpp_conventions.md) | Retain compiler, flags, build and observed output for both uses, including invalid inputs. |
+
+The [exercise predictions](../../../capabilities/governance/examples/software_quality/README.md) let a maintainer check a new run. Attribute a historical observation only with the corresponding original return. Recheck changed behavior, dependencies or tools for the affected use. These separate checks leave integration, adoption and release open. Earlier documentary exercises retain their scope.
