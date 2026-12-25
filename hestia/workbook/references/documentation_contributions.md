@@ -139,3 +139,14 @@ This proposed local edition extends the assignment route with [software criteria
 | [Reporter](../../../capabilities/governance/examples/software_quality/report_variance.cpp) and [C++ reference](../../../docs/reference/cpp_conventions.md) | Retain compiler, flags, build and observed output for both uses, including invalid inputs. |
 
 The [exercise predictions](../../../capabilities/governance/examples/software_quality/README.md) let a maintainer check a new run. Attribute a historical observation only with the corresponding original return. Recheck changed behavior, dependencies or tools for the affected use. These separate checks leave integration, adoption and release open. Earlier documentary exercises retain their scope.
+
+## Contribution review and integration
+
+Use the proposed local edition of December 25, 2026 containing this entry. From the [manual](../../../docs/index.md) or [governance capability](../../../capabilities/governance/README.md#review-a-contribution), open the [guide](../../../docs/how_to/develop_and_integrate_contributions.md) and [cases](../../../capabilities/governance/examples/contribution_lifecycle/README.md). The [design note](../notes/documentation_design.md#why-match-by-request) explains the comparison.
+
+| Material | Qualification |
+| --- | --- |
+| Field and Lab examples and three optional assignments | Paper decisions under illustrative powers. No operational adoption. |
+| Two matches with separate local software results | Compare the accompanying sources and recorded outputs by input and use. No data transfer established. |
+
+The documentation maintainer should recheck affected uses when sources, permissions, selection or units change. Ask the coordination evidence custodian for original records by edition and claim. Prior software evidence retains its limits. Acceptance, integration and release of this addition remain open.

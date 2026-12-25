@@ -12,7 +12,7 @@ Read the signature to identify inputs and the result. Then check the body agains
 
 PEP 484 describes type hints. They do not enforce the input at runtime. PEP 585 allows built-in generics such as `list[float]` in Python 3.9. For a possibly absent result use `Optional[float]` from typing on 3.9. Native `float | None` arrives with PEP 604 in 3.10. Check the interpreter and tools that actually evaluate annotations.
 
-Annotate parameters and results even on private helpers and nested functions. Leave implicit `self` or `cls` unannotated. Use NumPy-style docstrings on each definition, including initializers. Identify state, units, limits, errors and effects where they arise. The [exercise](../../capabilities/governance/examples/software_quality/README.md#python) contains the runnable function and its checks.
+Annotate parameters and results even on private helpers and nested functions. You may leave `self` and `cls` unannotated when their types are implicit. Use NumPy-style docstrings on each definition, including initializers. Identify state, units, limits, errors and effects where they arise. The [exercise](../../capabilities/governance/examples/software_quality/README.md#python) contains the runnable function and its checks.
 
 ## Follow state through a method
 

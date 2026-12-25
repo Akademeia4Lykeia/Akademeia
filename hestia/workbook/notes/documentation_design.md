@@ -73,3 +73,13 @@ A colleague investigating a divisor can check every observation without a compil
 | [Common criteria](../../../capabilities/governance/software_quality.md) and the reasons for requiring evidence at the receiver | [Independent exercises](../../../capabilities/governance/examples/software_quality/README.md) and the observations for each source edition |
 
 The documentation maintainer should revisit this split if the intended use changes. The [contribution record](../references/documentation_contributions.md#research-software) identifies the current limits.
+
+## Why match by request?
+
+A reader can [reverse the rows](../../../capabilities/governance/examples/contribution_lifecycle/README.md#match-the-observations) without changing either answer. Swapping the populations instead keeps the same totals and loses both answers. Keep the population with its variance and check the requested quantity at display.
+
+| Available evidence | Remaining limit |
+| --- | --- |
+| Separate runs with matching quantities | A recipient still needs evidence of the actual connection. |
+
+This choice preserves independent exercises. Revisit the [reference](../references/documentation_contributions.md#contribution-review-and-integration) if the programs begin exchanging records.

@@ -28,3 +28,15 @@ Use the [criteria](software_quality.md) and [development guide](../../docs/how_t
 | Local maintainer | Record the original revision, selected files, linked contracts, local adaptations and effective native rule. Compare updates with both copies and revise affected references, exercises and checks together. |
 | Developer or assigned agent | Obtain the readable edition and authorized effects. If the compiler changes, rebuild and run the reporter there before claiming compatibility. Without a suitable compiler, retain the source review and leave execution open. |
 | Adopting group | Check the actual local route, permissions, tools and received outputs before relying on an adaptation. These materials confer no powers and establish no external adoption. |
+
+## Review a contribution
+
+Authors and integrators can use the [guide](../../docs/how_to/develop_and_integrate_contributions.md) and [worked cases](examples/contribution_lifecycle/README.md) directly. Start with the intended use, actual versions, access and local authority. Adapt the [repository decisions](templates/project_governance.template.md#repository-decisions) and [contributor instructions](templates/CONTRIBUTING.template.md) only where needed.
+
+| Optional assignment | Return to check against the received task |
+| --- | --- |
+| [Impact](templates/assess_repository_impact.template.md) | Evidence and next step by recipient |
+| [Conflict assessment](templates/assess_contribution_conflicts.template.md) | Read-only comparison of what survives |
+| [Resolution](templates/resolve_contribution_conflicts.template.md) | Separately authorized change and evidence of preservation |
+
+Keep the selected forms, sources and local rules available together. A diagnosis leaves the copy untouched. Check the selected result before claiming use.
