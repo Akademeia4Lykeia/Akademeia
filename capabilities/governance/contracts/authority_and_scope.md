@@ -1,11 +1,11 @@
 # Find the authority for the work
 
-A research group needs to know who can make each decision before it entrusts work to a person or an agent. Start with the project's effective governance and the native rules for the affected material. Find the edition the group adopted, confirm that it applies to the object and intended effect, and ask the named maintainer to resolve any material discrepancy. A group with an adequate native rule can use it directly. Akademeia provides this common method and optional [adaptation templates](../templates/project_governance.template.md). Hestia's decisions apply to Akademeia development.
+A research group needs to know who can make each decision before it entrusts work to a person or an agent. Start with the project's effective governance and the native rules for the affected material. Find the edition the group adopted, confirm that it applies to the object and intended effect, and use the authorized channel to refer a material discrepancy to the named maintainer. A group with an adequate native rule can use it directly. Akademeia provides this common method and optional [adaptation templates](../templates/project_governance.template.md). Hestia's decisions apply to Akademeia development.
 
 | Question | Evidence and consequence |
 | --- | --- |
 | Who can propose or question the conclusion? | Researchers, research actors, and agents can offer evidence and objections within their remit. The Scientific Leader judges the scientific interpretation and counting method. |
-| What work did the group request? | Read the version of the assignment the recipient actually received. A request to advise can be fulfilled with supported advice. A request for an edit also needs authority for the designated change. |
+| What work did the group request? | Read the received assignment for the result, scientific requirements, agreed design, resources in scope and effects permitted at each phase. A suggested procedure leaves the assignee free to choose a verified way to reach the result within those bounds. |
 | Can this recipient use the source or act on the object? | Check actual access and the permission for each requested effect at the identified edition. A custodian can provide access within their remit. Access alone leaves the assignment and permissions as issued. |
 | Who reviews, accepts, or commissions more work? | A distinct reviewer challenges the evidence when independence is required. A designated Research coordinator may accept completion. A further action needs the person responsible for its permission and any open decision. |
 
@@ -16,9 +16,10 @@ Use the same allocation with one person or the groupings in the [role catalog](.
 ```mermaid
 flowchart TD
   L["Effective local rule and edition"] -->|"Assigns responsibility"| H["Who may authorize, interpret, review or accept"]
-  T["Actual request and its revision"] -->|"Specifies the work"| E["Check access and permission for the requested effect"]
+  T["Received result request, design and resources in scope"] -->|"Specifies the work and effects by phase"| E["Check actual access and permission for each effect"]
   H -->|"Identifies the competent grant"| E
-  E -->|"Bounded work when prerequisites hold"| R["Evidence and advice for competent judgment"]
+  E -->|"Prerequisites hold"| R["Choose a verified method within the design and report evidence"]
+  E -->|"A rule or power is disputed"| X["Use the authorized return or other permitted channel for resolution"]
 ```
 
-A person and an agent should reach the same source. If one receives an older copy naming a different custodian, keep both editions identifiable and ask the maintainer which controls the disputed action. A verified direct copy of the relevant current text can support a reader who cannot open the reference. Record how it was supplied. A missing indispensable rule leaves the dependent action open. Use the [blocker rule](autonomy_and_blocker_classification.md) to decide what can proceed.
+A person and an agent should reach the same source. If one receives an older copy naming a different custodian, keep both editions identifiable and pause the disputed action. Preserve work that both copies clearly permit. Use the assigned return if that is the only authorized channel. The maintainer determines which rule controls. A verified direct copy of the relevant current text can support a reader who cannot open the reference. Record how it was supplied. A missing indispensable rule leaves the dependent action open. Use the [blocker rule](autonomy_and_blocker_classification.md) to decide what can proceed.

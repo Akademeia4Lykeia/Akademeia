@@ -5,7 +5,7 @@ Use this index to recover internal knowledge and qualified references. The entri
 | Need | Actual destination |
 | --- | --- |
 | Contribution history, planning scope and external originals | [Documentation contributions](references/documentation_contributions.md) |
-| Local assignment candidate, source routes and evidence limits | [Research assignments and review](references/documentation_contributions.md#research-assignments-and-review) |
+| Integrated assignment baseline and local advice, edit and continuation editions | [Research assignments and review](references/documentation_contributions.md#research-assignments-and-review) |
 | Editorial choices, alternatives and qualified design lesson | [Documentation design](notes/documentation_design.md) |
 | Common method versus local authority | [Governance design](notes/governance_design.md) |
 | Maintain an argument or find the assignment route | [Hestia playbook](../playbook/README.md) |
@@ -16,7 +16,7 @@ flowchart TD
  I --> N["Internal notes: reasons and conditions"]
  I --> P["Playbook: procedure routes"]
  R --> C["Planning addition: accepted text and review limits"]
- R -->|"Separate qualification"| A["Local assignment candidate: rule, actual task, return and review"]
+ R -->|"Separate qualification"| A["Assignment editions and limits for reuse"]
 ```
 
 The arrows mean navigation. Open the relevant complete note and source to judge its conclusion.

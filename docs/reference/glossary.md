@@ -13,6 +13,8 @@ These terms locate responsibilities and records. Definitions about authority rem
 | Reusable lesson | Evidence-backed indication with conditions and a counterexample |
 | Attempt report | Record of actual inputs, actions, observations, checks and remaining work |
 | Decision | A competent person's disposition of a bounded question |
+| Checkpoint | A [recoverable point](../explanation/continuity_and_reusable_knowledge.md) in the argument or work, including why it stopped |
+| Handoff | Bringing another reader to that point and checking what they can use under their own remit. See [the guide](../how_to/prepare_a_checkpoint_or_handoff.md). |
 | Playbook | Routes to maintained procedures without copying their instructions |
 | Candidate | Proposed result available for review, without implied acceptance, integration or publication |
 
