@@ -16,6 +16,19 @@ flowchart TD
   P -->|"Report dependent gap through the authorized route"| M["Maintainer resolves the applicable edition"]
 ```
 
+## Repository decisions
+
+For each repository fill in the following rows or link the effective native source. Record who maintains the entry and how contributors verify the adopted edition.
+
+| Local decision | What the author and integrator must be able to recover |
+| --- | --- |
+| Identity and role | Repository, location, scientific responsibility, development line, selected stable edition and shared destination |
+| Powers and policy | Who may read, change, review, accept, publish, integrate and retire each resource, by which method and under which safeguards |
+| Dependencies | Producers, recipients, selected versions, compatibility evidence, update order and recovery copy |
+| Routes | Contribution instructions, native checks, decision records and channel for conflicts or missing access |
+
+A single manual can keep these rows here. In the [two-repository example](../examples/contribution_lifecycle/README.md#two-repositories), if Jo and Mei maintain different policies, move membership and relationships to `governance/repositories.md` and each repository’s rules to its own `governance/modules/<repository>.md`. Link those homes here and from the [contribution instructions](CONTRIBUTING.template.md). Keep each fact in one place. Follow the [guide](../../../docs/how_to/develop_and_integrate_contributions.md) to check the resulting selection.
+
 ## Filled example: seminar group governance
 
 This example shows how a Lykeion can supply its rule by reference or as a direct copy. Copy from the paragraph beginning “Seminar group governance, edition 2” through the paragraph beginning “The possible custodian of saved notebook outputs” (both paragraphs included). The figure and navigation links follow the extract.

@@ -33,3 +33,5 @@ flowchart TD
 ```
 
 The arrows represent handoffs. A successful reply or favorable review does not confer acceptance.
+
+For a software assignment, [compare the entrusted change with the code actually used](develop_and_review_research_software.md#check-the-received-edition).

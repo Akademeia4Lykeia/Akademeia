@@ -63,3 +63,27 @@ flowchart TD
 A complete note can already explain why a result holds. Copying it into another form adds a second version to maintain. Yet the [supplier example](../../../capabilities/research-documentation/templates/review_report.md#if-the-answer-about-suppliers-is-missing) shows why a colleague's account matters. The same explanation survives whether a summary dropped the answer or the analyst never supplied it. Only comparison with the received question and original response tells us whom to ask.
 
 In the [mixed handoff](../../../capabilities/research-documentation/templates/handoff.template.md#mixed-response), a reader who loses access can still cite a qualified earlier check. If nobody ever established the association, there is no such finding to cite. Keep the original and request the smallest missing comparison. The documentation maintainer should revisit this lesson if the examples or access conditions change.
+
+## Why separate the language examples?
+
+A colleague investigating a divisor can check every observation without a compiler. A colleague checking units can challenge both display choices without an interpreter. Sharing a data file would make each result harder to isolate and would require a separate agreement on transfer.
+
+| Keep together | Keep separate |
+| --- | --- |
+| [Common criteria](../../../capabilities/governance/software_quality.md) and the reasons for requiring evidence at the receiver | [Independent exercises](../../../capabilities/governance/examples/software_quality/README.md) and the observations for each source edition |
+
+The documentation maintainer should revisit this split if the intended use changes. The [contribution record](../references/documentation_contributions.md#research-software) identifies the current limits.
+
+## Why match by request?
+
+A reader can [reverse the rows](../../../capabilities/governance/examples/contribution_lifecycle/README.md#match-the-observations) without changing either answer. Swapping the populations instead keeps the same totals and loses both answers. Keep the population with its variance and check the requested quantity at display.
+
+| Available evidence | Remaining limit |
+| --- | --- |
+| Separate runs with matching quantities | A recipient still needs evidence of the actual connection. |
+
+This choice preserves independent exercises. Revisit the [reference](../references/documentation_contributions.md#contribution-review-and-integration) if the programs begin exchanging records.
+
+A developer can stop after checking the population calculation. An integrator needs to know what the selected reader displays. The [handoff in the development guide](../../../docs/how_to/develop_and_review_research_software.md#check-the-received-edition) leads to that check and keeps the derivation beside the alternative prediction. Linking back from the exercise lets a maintainer revise the assumptions in one place.
+
+In the [Lab exercise](../../../capabilities/governance/examples/contribution_lifecycle/README.md#two-repositories), the reader can predict the display as soon as the transcription rule is clear. Asking then keeps recovery instructions out of the first comparison. If an assignment needs a line found only in an answer, a colleague cannot reconstruct the starting copy independently. When the example changes, the documentation maintainer should check each packet with the answers removed.

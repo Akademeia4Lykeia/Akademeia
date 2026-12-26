@@ -18,3 +18,25 @@ The adaptation arrows show what a group combines to define its rule. The reading
 Users are researchers, coordinators, authors and agents. Inputs are the question, existing decisions, sources and permitted effects. Outputs are a reasoned decision or a bounded open question, and changes only when authorized. Read the method directly or provide its complete relevant text to the agent. No skill is required in this revision. Capability maintainers own the common explanation, while each group owns its adaptation, version selection and upkeep. Retain the adopted original to compare updates. Preserve verified work and refer any dependent conflict through an authorized route. Pause the entire assignment for an alternative to the agreed architecture or fundamental design and await the competent person's decision. No tool compatibility or external adoption is qualified here.
 
 After a judgment, distinguish the authority to decide from the work of documenting the act. Use the [decision record and worked cases](templates/decision_record.template.md) or go directly to [recording decisions](../../docs/how_to/record_decisions_and_supersessions.md).
+
+## Select research software material
+
+Use the [criteria](software_quality.md) and [development guide](../../docs/how_to/develop_and_review_research_software.md) together. Choose the [Python reference](../../docs/reference/python_conventions.md) with the [calculation](examples/software_quality/population_variance.py), or the [C++ reference](../../docs/reference/cpp_conventions.md) with the [reporter](examples/software_quality/report_variance.cpp). The [exercises](examples/software_quality/README.md) give separate inputs, tool requirements and predictions.
+
+| Recipient | What to keep and check |
+| --- | --- |
+| Local maintainer | Record the original revision, selected files, linked contracts, local adaptations and effective native rule. Compare updates with both copies and revise affected references, exercises and checks together. |
+| Developer or assigned agent | Obtain the readable edition and authorized effects. If the compiler changes, rebuild and run the reporter there before claiming compatibility. Without a suitable compiler, retain the source review and leave execution open. |
+| Adopting group | Check the actual local route, permissions, tools and received outputs before relying on an adaptation. These materials confer no powers and establish no external adoption. |
+
+## Review a contribution
+
+Authors and integrators can use the [guide](../../docs/how_to/develop_and_integrate_contributions.md) and [worked cases](examples/contribution_lifecycle/README.md) directly. Start with the intended use, actual versions, access and local authority. Adapt the [repository decisions](templates/project_governance.template.md#repository-decisions) and [contributor instructions](templates/CONTRIBUTING.template.md) only where needed.
+
+| Optional assignment | Return to check against the received task |
+| --- | --- |
+| [Impact](templates/assess_repository_impact.template.md) | Evidence and next step by recipient |
+| [Conflict assessment](templates/assess_contribution_conflicts.template.md) | Read-only comparison of what survives |
+| [Resolution](templates/resolve_contribution_conflicts.template.md) | Separately authorized change and evidence of preservation |
+
+Keep the selected forms, sources and local rules available together. A diagnosis leaves the copy untouched. Check the selected result before claiming use.

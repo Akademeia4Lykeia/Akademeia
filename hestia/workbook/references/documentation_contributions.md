@@ -128,3 +128,31 @@ The December 25 continuity candidate, iteration 3, started from that commit. For
 The proposed December 25 edition pairs consultation revision 7, draft correction revision 3 and draft continuation revision 3 with the [clarified note](../../../examples/drell-yan/README.md#discussion-without-an-assignment) at commit `cf667f232c7b79f25a61c5a5163c96b2af54a8ae`, blob `35c53ffd8bfc91479e61826a10d48d1d3cb42ccf`. Each assignment identifies the same file. Check the supplied bytes even when the link opens. The earlier note at `211f75bac576e007ad6d62dacce44686214978d6` (blob `d35035289a1f1e73ca7ef6d2c71c9aaa9f709416`) still serves questions about the earlier exercises.
 
 The note now distinguishes the evidence for a decay from evidence of a draft edit. The saved associations and the drafts are unchanged. The returns and judgments illustrate how to use the revised materials. They record no new dispatch or decision. The earlier acceptances apply only to their respective editions. Andrea retains the decision on these copies.
+
+## Research software
+
+This proposed local edition extends the assignment route with [software criteria](../../../capabilities/governance/software_quality.md) and a [development guide](../../../docs/how_to/develop_and_review_research_software.md). Use the files at the same revision as this entry. The [design note](../notes/documentation_design.md#why-separate-the-language-examples) explains the split.
+
+| Source and companion | Evidence needed for reuse |
+| --- | --- |
+| [Population calculation](../../../capabilities/governance/examples/software_quality/population_variance.py) and [Python reference](../../../docs/reference/python_conventions.md) | Retain the interpreter version and rows for the complete populations, repeats and invalid observations. |
+| [Reporter](../../../capabilities/governance/examples/software_quality/report_variance.cpp) and [C++ reference](../../../docs/reference/cpp_conventions.md) | Retain compiler, flags, build and observed output for both uses, including invalid inputs. |
+
+The [exercise predictions](../../../capabilities/governance/examples/software_quality/README.md) let a maintainer check a new run. Attribute a historical observation only with the corresponding original return. Recheck changed behavior, dependencies or tools for the affected use. These separate checks leave integration, adoption and release open. Earlier documentary exercises retain their scope.
+
+## Contribution review and integration
+
+Use the proposed local edition of December 25, 2026 containing this entry. From the [manual](../../../docs/index.md) or [governance capability](../../../capabilities/governance/README.md#review-a-contribution), open the [guide](../../../docs/how_to/develop_and_integrate_contributions.md) and [cases](../../../capabilities/governance/examples/contribution_lifecycle/README.md). The [design note](../notes/documentation_design.md#why-match-by-request) explains the comparison.
+
+| Material | Qualification |
+| --- | --- |
+| Field and Lab examples and three optional assignments | Paper decisions under illustrative powers. No operational adoption. |
+| Two matches with separate local software results | Compare the accompanying sources and recorded outputs by input and use. No data transfer established. |
+
+The documentation maintainer should recheck affected uses when sources, permissions, selection or units change. Ask the coordination evidence custodian for original records by edition and claim. Prior software evidence retains its limits. Acceptance, integration and release of this addition remain open.
+
+### From a local calculation to a selected display
+
+Andrea accepted the software examples for local technical and documentary use and the contribution cases for local documentary use. The earlier references to pending decisions describe those earlier editions. The first review record leaves a gap in advance reading for the software work. The independent reviewer of the contribution cases could not reconstruct every preliminary step. These limits remain on record.
+
+The local candidate containing this entry awaits Andrea’s decision. Start from the manual or governance capability above. The [development guide](../../../docs/how_to/develop_and_review_research_software.md#check-the-received-edition) explains why the two variance calculations agree and leads integrators to the selected reader. In [Lab](../../../capabilities/governance/examples/contribution_lifecycle/README.md#two-repositories), predict the display before considering recovery. Match each population and request to the separate observations. Agreement leaves actual transfer unverified. The documentation maintainer should recheck affected routes and assignments when the inputs, permissions or display contract change.

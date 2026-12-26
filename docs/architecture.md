@@ -499,9 +499,9 @@ Valid partial results remain available. Uncertainty limits the repetition that d
 
 Research software can involve a small team with many tightly coupled repositories, or a large team with relatively independent components. Group size alone does not determine the appropriate workflow. Concurrent contributions, repository ownership, interface dependencies, and scientific consequences also matter.
 
-Akademeia includes a basic guide for development and integration branches, a structured pull-request template, and examples for simple and multi-repository work. A **pull request** is a proposed change submitted for review and integration in a code-hosting workflow.
+Akademeia includes a [guide to developing and integrating contributions](how_to/develop_and_integrate_contributions.md), a [pull request template](../.github/pull_request_template.md) and [single and coupled repository cases](../capabilities/governance/examples/contribution_lifecycle/README.md). A **pull request** is a proposed change submitted for review and integration in a code-hosting workflow.
 
-The template explains the problem, scientific or technical reason, resulting behavior, relevant evidence, and limitations. Additional sections appear when dependencies, scientific assumptions, operational effects, or documentation maintenance require them. The framework does not impose a branch or pull request for every task or agent.
+The author uses the template to explain the problem, scientific or technical reason, resulting behavior, relevant evidence, and limitations. Use review notes when dependencies, scientific assumptions, operational effects or maintenance affect the decision. The framework does not impose a branch or pull request for every task or agent.
 
 | Situation | Design concern |
 |---|---|
