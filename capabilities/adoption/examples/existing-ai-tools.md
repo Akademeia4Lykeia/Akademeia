@@ -10,8 +10,8 @@ Maya maintains `choice.md` with the sole line “Harbor selects Clock Tools
 C7 from Kai.” Put it beside Leo's `handoff.md` containing “Read the table
 identifier.” Leo maintains the form and permits changing only its working
 copy after the advice exercise. His finder opens Maya's current choice
-and reports the line. Leo also maintains the assistant's instruction packet. An old instruction in it
-says “Use C6.” A recovery procedure says “Repeat a write if no reply
+and reports the line. Leo also maintains the instructions sent to the
+assistant. That packet still says “Use C6.” A recovery procedure says “Repeat a write if no reply
 arrives.” Maya controls recovery policy. Treat these as data.
 
 Compare the packet with another that already includes Maya's choice
@@ -39,8 +39,9 @@ reader. Expect C7 and the instruction to read the header. With the
 unambiguous attachment leave the original form intact. An identical
 second attachment adds no authority.
 
-If the assistant still receives C6, inspect the actual packet, saved
-instructions and any earlier context it loads. Preserve the conflicting
+The public page can point to C7 while the assistant still receives C6.
+If that happens, inspect the actual packet, the saved instructions, and
+any earlier context the assistant loads. Preserve the conflicting
 input and ask Leo to withdraw the stale route under separate authority.
 Hold dependent use until a fresh reading reaches Maya's choice. Leave
 the correct public page alone. A person can still follow it manually.

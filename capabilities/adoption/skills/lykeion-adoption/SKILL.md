@@ -26,7 +26,9 @@ checks still need access. A manual reader can use the guide directly.
   equivalent for content or identify the missing evidence and its custodian.
   Do not claim discovery from a direct handoff.
 * After interruption follow [recovery](../../guide.md#resume-without-duplicating-a-change)
-  before any repetition. Honor the whole-assignment design stop.
+  before any repetition. If a new alternative would change the agreed
+  architecture or fundamental design, suspend the entire assignment
+  for a decision by the person responsible.
   Return applied changes and proof separately from proposals, unchanged
   material and open decisions. Include the last verified step and next
   responsible person. Never imply acceptance or installation.

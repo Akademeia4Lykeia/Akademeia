@@ -14,14 +14,15 @@ commit for one or both sources?
 
 ## Worked answer
 
-Both links open, but only one of the two reaches its intended index.
-Both lead to Elena's instruction to comment on the original entry.
+Both links open the Night Log index. That is the right destination for
+only one of the two tasks. Elena explains how to comment on the original
+entry. To identify the clock table, the reader needs Kai's instructions.
 In `harbor/sources.md` leave the first link alone. Change only the
 second target from `../night/docs/README.md` to `../clock/docs/README.md`.
 From the edited page follow each index again. The first reaches
 `entries.md`, “Where to record a correction.” The second reaches
 `versions.md`, “How to identify the clock table.” Read the identifier
-in the header. Now both of the two links lead to the intended instructions.
+in the header. Each link now leads to the instruction its reader needs.
 Leave the commit to Maya.
 
 A precise reference suffices to find C7. Keep the repair fixed and vary
@@ -69,7 +70,9 @@ change, run `git add -- sources.md`. Otherwise leave the page for its
 maintainer and pause the combined commit. Reopen `git diff --cached`
 and verify the complete staged result including the page, module path,
 origin and selected commit before the authorized maintainer
-commits it through the [native process](../../../docs/how_to/develop_and_integrate_contributions.md).
+commits it through the repository's own process. In the full Akademeia
+revision, see the contribution procedure linked from
+`capabilities/adoption/README.md`.
 
 In a fresh clean checkout of that container commit with module recursion
 off, compare `git ls-tree HEAD -- clock` with the index entry and inspect

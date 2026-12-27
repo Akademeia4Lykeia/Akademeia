@@ -15,13 +15,19 @@ and a way to compare files. Git is useful for recording commits. AI is optional.
 
 This development edition supplies [practice materials and requests](examples/README.md),
 the manual method and the [integration skill source](skills/lykeion-adoption/SKILL.md).
-Use them from the same revision. The skill can guide an agent through the
-same edits and comparisons. Installation and automatic discovery depend
+Use them from the same revision. The exercises work with a copy of the
+entire `examples/` folder. Keep the full revision available for the guide
+and the [contribution procedure](../../docs/how_to/develop_and_integrate_contributions.md)
+used in the optional Git example.
+
+An agent can use the skill to make the same edits and comparisons.
+Installation and automatic discovery depend
 on the receiving environment. Demiurge is the [research actor](../../docs/explanation/roles_and_authority.md)
 responsible for this support. Your group can maintain its choices directly.
 
-Bring the sources you may read, their versions and the effects each owner
-permits. You can begin with gaps. Expect a reasoned choice, a checkable
-change where authorized and a precise account of what remains open.
-Keep your adaptations and reasons locally. On a new edition, follow the
-[update comparison](guide.md#compare-editions) for the uses that changed.
+Start with the sources you can read. Identify each version and the actions
+its owner permits. If information is missing, explain which decisions
+can still be made and which ones need more evidence. For each change,
+record the reason and how a colleague can check the result.
+Keep that record with your local adaptations. When a new edition arrives,
+[compare the editions](guide.md#compare-editions) for the uses it affects.

@@ -25,23 +25,26 @@ repository helps when those decisions need their own review history or
 different access. Leave scientific arguments, native procedures and
 permissions with their owners.
 
-Then decide **what the coordinator must remember about each source**.
-For discovery, give the identity, edition, usable location and way to
-verify it. For access without the origin, arrange a permitted, maintained
-copy with its notices. For a Git history that must record another repository's
-exact commit, consider a submodule. The containing repository records
-a commit pointer called a gitlink. A reader still needs access and must
-populate the directory. Without a Git container keep an explicit reference
-and disclose any unmet requirement for a versioned pointer. Changing one
-source's requirement leaves the others free to use references.
+Then decide **what the group needs to record about each source**.
+If readers only need to find a source, give its name, edition, location,
+and a way to verify it. If they need to work offline, arrange for someone
+to maintain an authorized copy with its notices.
+
+If the project's Git history must record the exact commit of another
+repository, consider a submodule. The containing repository records
+a pointer to that commit, called a gitlink. Readers still need access
+to the selected content and must populate the directory. Without a Git
+container, keep an explicit reference and identify any requirement for
+a versioned pointer that remains unmet. Decide separately for each source.
 
 ## Turn the choice into a change
 
 Start with the [local rule and repository decisions](../governance/templates/project_governance.template.md#repository-decisions).
 Locate the people who can permit reading, editing, recording a commit
 and sharing it. Check each effect separately. The Scientific Leader
-decides scientific interpretation within remit. Equal numbers from
-different observations do not settle which population to use.
+decides how to interpret the observations within their area of responsibility.
+Two observations can yield the same number even when they describe
+different populations. The number alone cannot tell you which to use.
 
 Use the operations below independently or together. Work from an identified
 original, preserve the starting copy and check for intervening work before
@@ -88,22 +91,25 @@ All five destinations are present. Now open the
 [worked assignment](../governance/templates/read_only_prompt.template.md#worked-assignment).
 To follow its five note links, also supply the [identified note](../../examples/drell-yan/README.md)
 at its original relative location. Check the file and all four passages
-against the assignment's pinned edition. A verified equivalent supplied
-directly can serve a permitted content check while the links remain broken.
-Without either, you can still inspect the assignment's powers. Leave
-the note-based assessment open. Other uses, including following the
+against the assignment's pinned edition. If you receive a verified equivalent
+directly, you can check its content when authorized. The original links
+will still be broken. If neither copy is available, you can still check
+what the assignment authorizes. Defer any judgment that requires the note.
+Other uses, including following the
 worked review, have their own dependencies.
 
 ## Compare editions
 
-For today's choice, compare the local version and proposal against today's
-requirements. To explain how they diverged, open the adopted common base
-or equivalent retained evidence. Compare base to local for local choices,
-then base to proposal for shared changes. Confirm intent with the decisions
-that motivated each difference. Preserve a safeguard whose reason is unclear.
-Apply only compatible, authorized changes to a working copy. Compare that
-result with the previous local version and test each affected reader,
-including a reader who should see no change.
+To decide which version meets today's needs, compare the local version
+and the proposal against the same requirements. To explain why they
+differ, you also need the common version the group adopted or equivalent
+evidence. Compare each version with that base to distinguish local edits
+from proposed changes to the shared material. Check the reasons against
+the recorded decisions. If the purpose of a safeguard is unclear, keep it.
+
+Make only compatible, authorized changes to a working copy. Compare the
+result with the prior local version. Then check what each affected reader
+can reach, including anyone whose access should stay the same.
 
 Separate a maintainer's compatibility declaration from behavior observed
 with particular inputs and versions. A demonstrated conflict rules out
@@ -120,17 +126,24 @@ only when access to its procedure changes. [Check both destinations](../../docs/
 
 ## Resume without duplicating a change
 
-Reopen the request, current rights, exact target, attempt identity,
-previous content and ordered native history. Check pending writers.
-If the write occurred, verify and reuse the result. A later reversal
-requires the custodian's current decision. If the record rules out the
-write, check that the base still holds and the action remains wanted
-and authorized before doing the remainder once. If history is inconclusive,
-preserve the evidence and pause repetition. An unchanged file alone
-fits all three histories.
+Recover the original request, the exact target, the attempt identifier,
+and the previous content. Check current permissions, the sequence of
+events in the system that handled the request, and any pending writes.
+
+Seeing the original text does not tell you what happened. The
+request may never have started. Someone may have reversed the change,
+or the request may still be pending. Use the history to decide what to do next.
+
+* If the change took effect and still stands, verify and reuse it.
+* If someone reversed it, check with the custodian which version now applies.
+* If the record rules out a write, confirm that the starting version is
+  unchanged and the action is still wanted and authorized. Only then
+  complete the remaining work once.
+* If the outcome is uncertain, preserve the evidence and pause. Once you
+  know what happened, use the corresponding case above.
 
 Use the [continuation aid](../governance/templates/continuation_prompt.template.md)
-to pass on the last verified step, remaining gap, resolver and usable work.
+to pass on the last verified step, open question, person who can resolve it, and usable work.
 For a new alternative to the agreed architecture or fundamental design,
 [suspend the whole assignment](../governance/contracts/autonomy_and_blocker_classification.md)
 for the responsible decision. [Practice moving a copy and recovering](examples/updating-and-resuming.md).

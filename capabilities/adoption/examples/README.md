@@ -1,10 +1,15 @@
 # Try the method without a live project
 
-Use a local copy of this directory from one development revision. Keep an
-untouched original and a separate working copy for each variation. Read
-Markdown links relative to the file containing them. A text editor and
-file comparison suffice for the exercises. No account, network or AI is
-needed. Only the optional Git procedure needs real repositories and rights.
+For the exercises, copy this entire folder from one revision. Keep the
+subfolders in place so that each link resolves from the file that contains
+it. Save an untouched original and use a fresh copy for each variation.
+You only need a text editor and a way to compare files. You can work
+offline without an account or an AI assistant.
+
+For the general method or the optional Git procedure, open
+`capabilities/adoption/README.md` in the full Akademeia revision you used.
+It links to the guide and the contribution procedure. The Git procedure
+also requires real repositories and permission to work on them.
 
 Maya's group starts with [a question](starting-a-project.md), connects
 [two repositories](existing-repositories.md), checks [optional tools](existing-ai-tools.md)
@@ -14,5 +19,4 @@ a request you can adapt. Stop before the worked answer to try it yourself.
 The fictional sources are siblings here. [Harbor](harbor/sources.md)
 contains a deliberate wrong link. [Hill](hill/sources.md) is a separate
 reader. Compare [Night Log](night/docs/README.md) and [Clock Tools](clock/docs/README.md)
-before editing. Keep each owner's instructions intact. The [guide](../guide.md)
-explains how to apply the same checks elsewhere.
+before editing. Keep each owner's instructions intact.

@@ -533,7 +533,7 @@ The product is designed to offer a broad modular provision while allowing a Lyke
 
 The foundation comprises a usable manual route, guidance for local governance and repository integration, and a complete scientific-note example. It also includes bounded assignment, return, review, and acceptance, together with continuity, workbook/playbook practices, method skills, and the Prompt Desk, including an offline form. Tutorials and required inputs accompany the corresponding capabilities.
 
-The [development materials](../capabilities/adoption/README.md) support direct reading and practice. Automatic skill discovery and adoption by a group require separate observations. The initial adoption bridge includes guidance and examples, standard prompts, an integration skill, and bounded generation/comparison tools. Its completeness includes integration of the adopter's actual repository identities and procedures, as well as subsequent updates.
+The [development materials](../capabilities/adoption/README.md) support direct reading and practice. Automatic skill discovery and adoption by a group require separate observations. The initial adoption bridge includes guidance and examples, standard prompts, an integration skill, and bounded generation/comparison tools. The bridge must also let a group identify its own repositories, connect them to its procedures, and maintain those connections as the project changes.
 
 ### Provider examples
 

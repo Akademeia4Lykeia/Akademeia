@@ -28,9 +28,11 @@ line and question in his copy. If his folder is empty, ask Maya to restore
 access. A read-only view lets him see the question even if he cannot
 yet add the permitted reply.
 
-To establish a comment, find Leo's actual entry with the H1 heading in
-the shared history. The invitation and the ability to write leave that
-open. For H2, name the new file and heading in the invitation and verify
+How can Maya tell whether Leo replied? The invitation tells him
+where to write. Permission alone cannot show that he did. To verify that he replied
+to H1, Maya needs to find his entry under H1 in the shared history.
+
+For H2, name the new file and heading in the invitation and verify
 them again. Keep H1 and its replies together. The Scientific Leader
 decides what comparison is justified. When the group acquires two manuals,
 the [next question](existing-repositories.md) is how to find each instruction.

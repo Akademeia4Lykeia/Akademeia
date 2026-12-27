@@ -42,15 +42,17 @@ Assume complete ordered custody records only where stated.
 
 ## Worked answer
 
-Today the two candidate paths can be tested directly. The base also
-shows that the path change came from the proposal and that the extra
-line was local. Keep the safeguard until Maya resolves its purpose.
-Prepare `library/clock/versions.md` from the retained C7 bytes and
-verify it against the old copy. Change only the link in the local page.
-With no origin in Harbor's folder, follow the result and record the
-resolved path and header instruction. Equal bytes at the old path
-would conceal a missed edit. Independently reopen Hill's link at
-`../clock/docs/versions.md`. Leave it there.
+Try both paths to see which one works now. To understand what changed,
+compare each page with the common base. The proposal changes the path.
+Maya's page adds a safeguard. Keep that line until Maya explains its purpose.
+
+Copy the retained C7 file to `library/clock/versions.md` and verify its
+contents against the old copy. Then change only the link on the local
+page. With the origin unavailable to Harbor, follow the link and record
+both the path you reached and the instruction about the header. The two
+copies have identical contents, so reading the right instruction alone
+cannot tell you whether the link changed. Check Hill separately. Its link
+must still reach the original at `../clock/docs/versions.md`.
 
 A statement of support by Leo would be a declaration. Opening the
 selected pages demonstrates those combinations locally. A new link
@@ -59,12 +61,17 @@ unverified. Keep the three versions, differences, choice and limits
 with Maya's record. Retest a route if its location or reader changes,
 even at the same C7 edition.
 
-For A reuse the verified page. For B recheck target, approval and base,
-then perform the remaining edit once and verify it. For C preserve the
-attempt identity and ask the custodian for terminal status and intervening
-history before writing. D can look identical to B. Respect the reversal
-and ask Maya which selection now applies. For E preserve the other edit
-and reconcile intentions before seeking authority for a revised change.
+In A, verify and reuse the page. In B, C, and D, the page can look exactly
+as it did before the request. The history determines what you can do.
+
+* **B.** The request never started. Recheck the target, permission, and
+  starting version. Then finish the edit once and verify it.
+* **C.** The request was sent. Keep its identifier and ask the custodian
+  for the outcome and any intervening changes before writing.
+* **D.** Maya reversed the edit. Respect that decision and ask her
+  which version now applies.
+* **E.** Another editor changed the page. Preserve that edit and reconcile
+  the intended changes before seeking authority for a revised edit.
 
 If Maya authorizes returning to the old selection, verify the retained
 old C7 path first. Preserve the current variant and change only the
