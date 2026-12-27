@@ -4,6 +4,7 @@ Use this playbook for Akademeia documentation development. Each route identifies
 
 | Need and recipient | Inputs and conditions | Maintained procedure | Result and limit |
 | --- | --- | --- | --- |
+| Maintainer connects or updates a project | Selected editions, recipient access and object-specific permissions | [Connect a project](../../capabilities/adoption/guide.md) | Checked route or precise gap. Group decisions stay local. |
 | Author or reviewer develops a research argument | Question or adequate native note, source versions, actual access, assigned effects and decision makers | [Develop and document an argument](../../docs/how_to/develop_and_document_a_research_argument.md) | Supported conclusion or precise open question. Advice and requested edits have different completion conditions. |
 | Researcher chooses or revises a next contribution | Intended use, effective plan or note, actual access, evidence and the change that matters | [Plan and revise research work](../../docs/how_to/plan_research_work.md) | A useful contribution, a usable current result, or a precise stop with conditions. |
 | Author prepares a chosen contribution, or reviewer assesses a return | To prepare, use the chosen contribution, effective rule and usable sources. To review, open the assignment actually received, original return and evidence. Confirm what the recipient could identify, access and do, including any permitted alternatives needed to judge recovery. | [Prepare an assignment and assess the return](../../docs/how_to/prepare_and_review_research_work.md) | A bounded request ready for issuance, or separate judgments of support, completion, choices and assignment quality for the assigned decision makers. |
@@ -15,6 +16,7 @@ Use this playbook for Akademeia documentation development. Each route identifies
 
 ```mermaid
 flowchart TD
+ Y["Connect a project"] --> Z["Adoption guide"]
  N["Need to develop an argument"] --> A["Argument guide"]
  P["Need to choose or revise a contribution"] --> G["Planning guide"]
  G --> C["Bounded contribution or reason to stop"]

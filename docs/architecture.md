@@ -225,8 +225,8 @@ An adequate existing repository or documentation home is preferred for project c
 | `README.md` | Project identity, scientific purpose, sources, and first useful route |
 | `governance/` | Effective local responsibilities, actor scopes, repository membership, and rules |
 | An existing scientific note, or `workbook/notes/scientific_note.md` | The scientific argument and its supporting evidence |
-| `docs/workbook.md`, or an existing knowledge collection | Reusable knowledge, references, conditions, and qualifications |
-| `docs/playbook.md`, or an existing procedural entry point | Routes to the maintained procedures actually used |
+| `workbook/README.md`, or an existing knowledge collection | Reusable knowledge, references, conditions, and qualifications |
+| `playbook/README.md`, or an existing procedural entry point | Routes to the maintained procedures actually used |
 | `docs/tutorials/` | Entry to adopted general lessons and project-specific learning |
 | `akademeia/`, or an equivalent maintained location | Selected common material and its relationship to the local adoption |
 
@@ -407,6 +407,8 @@ The fixed shared contribution explains why a successful mean does not select an 
 
 Adoption is the work of relating common capabilities to a real project: its repositories, procedures, scientific sources, responsibilities, and chosen tools. It includes continued maintenance, not just initial setup.
 
+[Set up or update a Lykeion](../capabilities/adoption/README.md) from a shared note or project page. Choose a coordination home separately from the way each source version is recorded.
+
 The adoption bridge combines three forms of support:
 
 | Support | Contribution |
@@ -468,9 +470,14 @@ flowchart TB
   KEEP --> RESOLVE["Competent decision or targeted evidence"]
   RESOLVE --> DEP
   PREPARE --> APPLY["Apply within the authorized scope"]
+  APPLY --> OFFER["Updated material available"]
+  OFFER -->|"Check actual selection and use"| CHECK{"Did the recipient use this edition?"}
+  CHECK -->|"Verified"| USED["Observed use under checked conditions"]
+  CHECK -->|"Unknown"| OPEN["Use remains open"]
+  CHECK -->|"Different edition"| OTHER["Trace the active route"]
 ```
 
-*Figure 4. Selective update with local choices preserved. The comparison concerns relevant content, behavior, dependencies, and authority. It is not a promise of automatic semantic merging or a global transaction across repositories.*
+*Figure 4. Selective update with local choices preserved. Availability alone leaves adoption open. Follow the arrows to the recipient and identify the edition actually used. The comparison concerns relevant content, behavior, dependencies, and authority. It is not a promise of automatic semantic merging or a global transaction across repositories.*
 
 An origin must remain available as useful content, in retained history or another identified local form. A URL or digest alone does not preserve the material needed for comparison.
 
@@ -526,7 +533,7 @@ The product is designed to offer a broad modular provision while allowing a Lyke
 
 The foundation comprises a usable manual route, guidance for local governance and repository integration, and a complete scientific-note example. It also includes bounded assignment, return, review, and acceptance, together with continuity, workbook/playbook practices, method skills, and the Prompt Desk, including an offline form. Tutorials and required inputs accompany the corresponding capabilities.
 
-The initial adoption bridge includes guidance and examples, standard prompts, an integration skill, and bounded generation/comparison tools. Its completeness includes integration of the adopter's actual repository identities and procedures, as well as subsequent updates.
+The [development materials](../capabilities/adoption/README.md) support direct reading and practice. Automatic skill discovery and adoption by a group require separate observations. The initial adoption bridge includes guidance and examples, standard prompts, an integration skill, and bounded generation/comparison tools. Its completeness includes integration of the adopter's actual repository identities and procedures, as well as subsequent updates.
 
 ### Provider examples
 

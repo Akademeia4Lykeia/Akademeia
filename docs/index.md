@@ -4,6 +4,7 @@ A researcher asks whether a source supports a claim. Akademeia offers a common m
 
 | What you need | Start here | What you can recover |
 | --- | --- | --- |
+| Connect or update a project | [Adoption guide and cases](../capabilities/adoption/README.md) | Check a local selection and resume an interrupted change |
 | Develop a question or project | [Research method](foundations/research_method.md) | Evidence, alternatives, dependencies and a bounded conclusion |
 | Decide how to reason and stop | [Decision method](../capabilities/governance/decision_method.md) | Choose a permitted check, recover from a failed route or identify a stop under local authority |
 | Write or revise an argument | [Practical guide](how_to/develop_and_document_a_research_argument.md) | Test the inference and the connections between passages. Distinguish advice from a verified authorized edit. |
@@ -23,6 +24,7 @@ A researcher asks whether a source supports a claim. Akademeia offers a common m
 ```mermaid
 flowchart TD
  N["Reader's need"] --> Q["Develop a question with the research method"]
+ N -->|"Connect existing material"| U["Adoption guide and cases"]
  N -->|"Check a calculation or its use"| X["Software guide and independent exercises"]
  N -->|"Prepare or combine changes"| I["Contribution guide and cases"]
  N --> J["Choose a permitted check with the decision method"]

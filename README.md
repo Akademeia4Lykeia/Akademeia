@@ -2,6 +2,8 @@
 
 Akademeia is a modular framework for scientific work with people, [research actors, and AI agents](docs/explanation/roles_and_authority.md). It supplies shared methods and material that a person or group adapts into a **Lykeion**, its own research environment. This repository is the development home.
 
+[Set up or update your Lykeion](capabilities/adoption/README.md) from a note, existing repositories or AI tools. Try the manual route or supply the integration skill directly.
+
 Start with a question or an adequate existing note. The [manual](docs/index.md) leads to a method for checking claims, developing an argument, and keeping the conclusion recoverable. The [practical guide](docs/how_to/develop_and_document_a_research_argument.md) starts with the difference between asking for advice and requesting and authorizing an edit. Both can use the same evidence and require different completed work. Use the [planning guide](docs/how_to/plan_research_work.md) when you still need to choose what to do next. If the contribution is chosen, the [short assignment guide](docs/how_to/prepare_and_review_research_work.md) leads to worked examples of advice, a bounded edit, and a read-only comparison after interruption. Each shows what to verify before judging a return.
 
 ```mermaid

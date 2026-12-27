@@ -4,6 +4,7 @@ Use this index to recover internal knowledge and qualified references. The entri
 
 | Need | Actual destination |
 | --- | --- |
+| Local adoption materials and limits | [Connecting a Lykeion](references/documentation_contributions.md#connecting-a-lykeion) |
 | Contribution history, planning scope and external originals | [Documentation contributions](references/documentation_contributions.md) |
 | Integrated assignment baseline and local advice, edit and continuation editions | [Research assignments and review](references/documentation_contributions.md#research-assignments-and-review) |
 | Editorial choices, alternatives and qualified design lesson | [Documentation design](notes/documentation_design.md) |
