@@ -19,6 +19,8 @@ Users are researchers, coordinators, authors and agents. Inputs are the question
 
 After a judgment, distinguish the authority to decide from the work of documenting the act. Use the [decision record and worked cases](templates/decision_record.template.md) or go directly to [recording decisions](../../docs/how_to/record_decisions_and_supersessions.md).
 
+For a project with existing rules, [connect the selected editions](../adoption/guide.md) and check the instructions each recipient can reach.
+
 ## Select research software material
 
 Use the [criteria](software_quality.md) and [development guide](../../docs/how_to/develop_and_review_research_software.md) together. Choose the [Python reference](../../docs/reference/python_conventions.md) with the [calculation](examples/software_quality/population_variance.py), or the [C++ reference](../../docs/reference/cpp_conventions.md) with the [reporter](examples/software_quality/report_variance.cpp). The [exercises](examples/software_quality/README.md) give separate inputs, tool requirements and predictions.
