@@ -109,6 +109,10 @@ Replace “Akademeia” with “an assistant.” Anyone can question a claim. Ak
 
 Check the reasoning, quantities, formulas and [delivered views](../explanation/research_oriented_writing.md#check-what-the-reader-receives) first. Then read separately for American English, including headings and table cells. Can you tell who acts, what each pronoun refers to and whether a step is required? Read continuously from the opening promise to the answer, then trace the answer back to its premises. A guide promising a method still owes the reader a way to test a different claim after the physics example ends.
 
+Even when the science stays the same, reorganizing a note can hide a decision. Start with the earlier version. What could each reader decide, and under what conditions? Try those decisions again using only what that reader will receive.
+
+Would the reader now choose a different action, take it under different conditions, or give it a different priority? If the answer has changed or is no longer clear, check whether a revised assumption, new evidence, or an authorized decision explains why. Keep valid options open. If the record is unclear, say who can resolve the question.
+
 After a correction, check neighboring passages, copies and summaries against the revised premise. A caption can still promise a minimum on the wrong domain. Ask a colleague who did not write the text to reconstruct the strongest objection and what would change the conclusion without the chat. Your own reading, that review, observed learning and adoption each need separate evidence.
 
 ## Preserve the conclusion and resume
