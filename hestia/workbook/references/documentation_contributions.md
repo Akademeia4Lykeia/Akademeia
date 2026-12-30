@@ -173,6 +173,12 @@ For reuse the documentation maintainer checks the two routes against the same mo
 
 ## Finding the edition an agent read
 
-The [L2 participant page](../../../docs/tutorials/l2.md) and [instructor answers](../../../docs/tutorials/l2-instructor.md) are a local contribution in the edition containing this entry. Use its [tutorial index](../../../docs/tutorials/index.md). L1 was integrated at 042e4b9febda47b0e86c87ab72b7157fe6aaa8dd. That status supersedes the earlier candidate label. The trial above retains its original scope.
+The [L2 participant page](../../../docs/tutorials/l2.md) and [instructor answers](../../../docs/tutorials/l2-instructor.md) were integrated through [PR 17](https://github.com/Akademeia4Lykeia/Akademeia/pull/17). See the [merged edition](https://github.com/Akademeia4Lykeia/Akademeia/commit/38b64b03d9f50140aafab62401b6a0badc1eb6e6). Use its [tutorial index](../../../docs/tutorials/index.md). L1 was integrated at 042e4b9febda47b0e86c87ab72b7157fe6aaa8dd. That status supersedes the earlier candidate label. The trial above retains its original scope.
 
 In a private maintainer check, a recipient project recorded the analysis commit while its module was empty. An explicit reference reached the calculation. After authorized population, the module reached the same revision and eleven matching files. The documentation maintainer can supply the access record by containing revision. Reopen the recipient page, both origins, tree and index entries, checkouts, case files and return links when a route, edition or permission changes. Recheck loaded code and input separately for execution. The instructor must establish each reader’s access. Learning, group adoption and acceptance of L2 remain open.
+
+## Checking a change on two routes
+
+The [L3 participant page](../../../docs/tutorials/l3.md) is a local candidate in this edition. Begin directly on paper or return from L2. Save each answer before reading the [instructor note](../../../docs/tutorials/l3-instructor.md). Return through the [index](../../../docs/tutorials/index.md).
+
+The lesson uses the [L1 case](../../../examples/drell-yan/README.md) and simulated session records. Keep the private revision separate from that source. For practical work the instructor arranges access, permission and prepared sessions. Ask the documentation maintainer for the evidence associated with the containing revision. Check the delivered request, source loaded on each route, input, pair identities and reports again when those dependencies change. This page establishes neither participant outcomes nor access for another reader.

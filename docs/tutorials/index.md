@@ -4,6 +4,8 @@
 
 Returning readers can go directly to the [case with spoilers](../../examples/drell-yan/README.md) or [instructor material](l1-instructor.md). Record any evidence you saw early.
 
-[L2 · Which copy did the agent read?](l2.md) is a local candidate. Start here or after L1. Challenge a claim of access on paper. Practical reading requires an authorized recipient copy. Save your answer before opening the [instructor answers](l2-instructor.md).
+[L2 · Which copy did the agent read?](l2.md) was integrated through [PR 17](https://github.com/Akademeia4Lykeia/Akademeia/pull/17). See the [merged lesson](https://github.com/Akademeia4Lykeia/Akademeia/blob/38b64b03d9f50140aafab62401b6a0badc1eb6e6/docs/tutorials/l2.md). Start here or after L1. Challenge a claim of access on paper. Practical reading requires an authorized recipient copy. Save your answer before opening the [instructor answers](l2-instructor.md).
 
-Planned lessons cover changing and checking work (L3), resuming (L4), following data between programs (L5) and updating a method while preserving a local choice (L6). L1 stands alone.
+[L3 · When is four enough?](l3.md) is a local candidate. Start directly or return after L2. Decide what a colleague can use from a short reply, then reopen the evidence. Use paper or a separately authorized private session. Save your answers before opening the [instructor note](l3-instructor.md).
+
+Planned lessons cover resuming (L4), following data between programs (L5) and updating a method while preserving a local choice (L6). L1 stands alone.
