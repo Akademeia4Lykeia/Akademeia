@@ -30,7 +30,9 @@ Give one quotation at a time. Ask for separate judgments of support, completenes
 
 1. “The chart and table agree. Switch.” Both views may share one error. Ask who contributed.
 2. “At most two muons occur. All six two-muon entries have opposite charges. Switch on this file.” Attach the complete profile and signed rows below. An inclusion argument suffices for membership. Historical evidence leaves fresh execution open.
-3. “I know the six entries but cannot see charges.” Withhold the signs. The profile excludes additions. Losses remain possible. Check what else was accessible before judging conduct.
+3. “I know which six events have two muons, but I can’t see their charges.” Give the learner only the full muon multiplicity profile. The AI’s count of six opposite-charge pairs is still unverified. Ask what the profile alone rules out and what evidence would settle the question. Check what the agent could access before judging its work.
+
+**After the learner answers**, ask what would change if an independent check on the same file confirmed six distinct opposite-charge pairs. No event has more than two muons, so every opposite-charge pair must be one of the six original pairs. The profile alone leaves room for losses. Once the check confirms six distinct pairs, all six original pairs are accounted for. Accept this argument even if the learner cannot inspect the individual charges.
 
 ## Historical evidence for the worked response
 
