@@ -1,5 +1,7 @@
 # Does a low dimuon mass establish a reconstruction error?
 
+New to [L1](../../docs/tutorials/l1.md)? Record your first answer before reading this note. Return to [the tutorial index](../../docs/tutorials/index.md) or resume D with the [script](l1.py) or [notebook](l1.ipynb). The local exercise reads a separately supplied Coffea sample. The [notice below](#provenance-and-license) applies to that reuse.
+
 A low mass can suggest an error, but a distribution alone does not identify a pair's parents. This documentary note uses saved Coffea simulation outputs to distinguish the defined observable and saved summation comparison from its interpretation. It demonstrates [developing an argument](../../docs/how_to/develop_and_document_a_research_argument.md), not a new analysis run. No ROOT file was opened or reprocessed for this note.
 
 ```mermaid
