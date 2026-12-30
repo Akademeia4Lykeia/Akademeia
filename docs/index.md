@@ -1,5 +1,7 @@
 # Akademeia manual
 
+[Start a tutorial](tutorials/index.md) before reading the worked examples. The optional local calculation needs a prepared session.
+
 A researcher asks whether a source supports a claim. Akademeia offers a common method for making that judgment inspectable and preserving its limits. A Lykeion chooses its source edition, access, effects and decision makers. An adequate existing scientific note is a valid starting point. Discussion may finish with a reasoned answer or precise open question, without an assignment or a new note. Practice is optional.
 
 | What you need | Start here | What you can recover |

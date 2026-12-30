@@ -1,5 +1,7 @@
 # Research documentation capability
 
+[Start a tutorial](../../docs/tutorials/index.md) or [plan one](templates/tutorial.template.md).
+
 A researcher, developer or agent needs an argument another colleague can challenge and resume. This capability supplies the [practical guide](../../docs/how_to/develop_and_document_a_research_argument.md), [writing standard](../../docs/explanation/research_oriented_writing.md), [form guidance](../../docs/explanation/documentation_approach.md), examples and optional annotated templates. An adequate existing note plus the same directly supplied guides is an equally valid path. When the note leaves a decision that needs further work, [choose or revise the next contribution](../../docs/how_to/plan_research_work.md). When an assignment would help with a chosen contribution, [prepare and review the assignment](../../docs/how_to/prepare_and_review_research_work.md). An attempt report records the actual work, decisive recovery or stop, and evidence alongside the maintained scientific note.
 
 | Interface | What the capability supplies and requires |
