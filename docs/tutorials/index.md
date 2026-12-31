@@ -8,8 +8,12 @@ Returning readers can go directly to the [case with spoilers](../../examples/dre
 
 [L3 · When is four enough?](l3.md) was integrated through [PR 18](https://github.com/Akademeia4Lykeia/Akademeia/pull/18). Start directly or return after L2. Decide what a colleague can use from a short reply, then reopen the evidence. Use paper or a separately authorized private session. Save your answers before opening the [instructor note](l3-instructor.md).
 
-[L4 · What can you safely do next?](l4.md) is a local candidate. Start here on paper. Decide whether a missing reply warrants another attempt and what a colleague can defend from the records you send.
+[L4 · What can you safely do next?](l4.md) was integrated through [PR 19](https://github.com/Akademeia4Lykeia/Akademeia/pull/19) at [the merged edition](https://github.com/Akademeia4Lykeia/Akademeia/commit/516261712f4477cacc54cb1ebc8ec180d806c6a8). Start here on paper. Decide whether a missing reply warrants another attempt and what a colleague can defend from the records you send.
 
 **Answers ahead.** Save both replies before opening the [L4 instructor note](l4-instructor.md).
 
-Planned lessons cover following data between programs (L5) and updating a method while preserving a local choice (L6). L1 stands alone.
+[L5 · Can you defend the AI agent’s conclusion?](l5.md) is a local candidate. Start on paper. Decide what to ask an agent, which advice to keep and what a colleague could verify from your message.
+
+**Answers ahead.** Save your handoff before opening the [L5 instructor note](l5-instructor.md).
+
+L6 will cover updating a method while preserving a local choice. L1 stands alone.
