@@ -16,4 +16,8 @@ Returning readers can go directly to the [case with spoilers](../../examples/dre
 
 **Answers ahead.** Save your handoff before opening the [L5 instructor note](l5-instructor.md).
 
-L6 will cover updating a method while preserving a local choice. L1 stands alone.
+[L6 · Did the AI agent keep your group’s decision?](l6.md) is a local candidate. Work on paper to decide whether a colleague can rely on an updated page.
+
+**Answers ahead.** Save your handoff before opening the [L6 instructor note](l6-instructor.md).
+
+L1 stands alone.

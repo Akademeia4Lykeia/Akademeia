@@ -196,3 +196,11 @@ Start with the [L5 participant page](../../../docs/tutorials/l5.md) in this loca
 **Answers and source spoilers ahead.** After collecting the handoff, use the [instructor note](../../../docs/tutorials/l5-instructor.md) and the [Drell–Yan example](../../../examples/drell-yan/README.md) from the L4 merge above. The saved maintainer trial and test message support different checks. Neither establishes how an unnamed program behaved or what anyone learned. Return to the [tutorial index](../../../docs/tutorials/index.md).
 
 The documentation maintainer should revisit affected claims when the example, received records, rules, permissions or routes change. Andrea retains acceptance and integration.
+
+## Preserving a group decision through an update
+
+Researchers can start with the [L6 participant page](../../../docs/tutorials/l6.md). In this local candidate, decide on paper whether a colleague can rely on an updated page. Save each response before reading the next record.
+
+**Answers ahead.** After collecting the handoff, open the [instructor note](../../../docs/tutorials/l6-instructor.md). Return to the [tutorial index](../../../docs/tutorials/index.md).
+
+The exercise adapts the C7 update in `capabilities/adoption/examples/updating-and-resuming.md` at `d9bc0125ee43ccd981450e9ae7099f6935030a65`. The records are fictional. They leave live agent behavior and participant learning open. The documentation maintainer should recheck affected claims when the edition, permissions, messages, readers, histories, or routes change.
