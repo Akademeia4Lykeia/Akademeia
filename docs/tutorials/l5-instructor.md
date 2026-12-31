@@ -1,6 +1,8 @@
 # Facilitate L5 · Can you defend the AI agent’s conclusion?
 
-**Answers follow.** Give the learner the participant view only. In D, cover the returned rows until the prediction is on paper. Keep the first answer, the exact message received, any hint, and the revision. If the learner has already seen L4, change the association in D and ask for the first check that catches it. The page order guides disclosure. It cannot certify an unaided response.
+**Answers follow.** Give the learner the participant view only. In D, cover the returned rows until the prediction is on paper. Keep the first answer, the exact message received, any hint, and the revision. The page order guides disclosure. It cannot certify an unaided response.
+
+**Coming from L4.** Ask what the learner has already seen. The L4 instructor note gives the counts for the original X, Y, Z rows and for one added copy. If those answers are familiar, ask for a prediction in C before discussing the solution. What would change if a second copy of Z replaced Y? Ask which check would miss the change and why. If the learner has seen that answer too, record the help they received. In D, change one association for a reader familiar with L4 and ask which check catches it first.
 
 ## A and B · Separate the answer from the attribution
 
