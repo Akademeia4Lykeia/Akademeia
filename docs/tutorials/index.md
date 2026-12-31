@@ -6,6 +6,10 @@ Returning readers can go directly to the [case with spoilers](../../examples/dre
 
 [L2 · Which copy did the agent read?](l2.md) was integrated through [PR 17](https://github.com/Akademeia4Lykeia/Akademeia/pull/17). See the [merged lesson](https://github.com/Akademeia4Lykeia/Akademeia/blob/38b64b03d9f50140aafab62401b6a0badc1eb6e6/docs/tutorials/l2.md). Start here or after L1. Challenge a claim of access on paper. Practical reading requires an authorized recipient copy. Save your answer before opening the [instructor answers](l2-instructor.md).
 
-[L3 · When is four enough?](l3.md) is a local candidate. Start directly or return after L2. Decide what a colleague can use from a short reply, then reopen the evidence. Use paper or a separately authorized private session. Save your answers before opening the [instructor note](l3-instructor.md).
+[L3 · When is four enough?](l3.md) was integrated through [PR 18](https://github.com/Akademeia4Lykeia/Akademeia/pull/18). Start directly or return after L2. Decide what a colleague can use from a short reply, then reopen the evidence. Use paper or a separately authorized private session. Save your answers before opening the [instructor note](l3-instructor.md).
 
-Planned lessons cover resuming (L4), following data between programs (L5) and updating a method while preserving a local choice (L6). L1 stands alone.
+[L4 · What can you safely do next?](l4.md) is a local candidate. Start here on paper. Decide whether a missing reply warrants another attempt and what a colleague can defend from the records you send.
+
+**Answers ahead.** Save both replies before opening the [L4 instructor note](l4-instructor.md).
+
+Planned lessons cover following data between programs (L5) and updating a method while preserving a local choice (L6). L1 stands alone.

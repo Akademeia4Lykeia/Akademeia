@@ -179,6 +179,12 @@ In a private maintainer check, a recipient project recorded the analysis commit 
 
 ## Checking a change on two routes
 
-The [L3 participant page](../../../docs/tutorials/l3.md) is a local candidate in this edition. Begin directly on paper or return from L2. Save each answer before reading the [instructor note](../../../docs/tutorials/l3-instructor.md). Return through the [index](../../../docs/tutorials/index.md).
+The [L3 participant page](../../../docs/tutorials/l3.md) is available in [the merged edition](https://github.com/Akademeia4Lykeia/Akademeia/commit/077a822bd86a60f4af64700bd37c8e8dd4aa1bd4). Begin directly on paper or return from L2. Save each answer before reading the [instructor note](../../../docs/tutorials/l3-instructor.md). Return through the [index](../../../docs/tutorials/index.md).
 
 The lesson uses the [L1 case](../../../examples/drell-yan/README.md) and simulated session records. Keep the private revision separate from that source. For practical work the instructor arranges access, permission and prepared sessions. Ask the documentation maintainer for the evidence associated with the containing revision. Check the delivered request, source loaded on each route, input, pair identities and reports again when those dependencies change. This page establishes neither participant outcomes nor access for another reader.
+
+## Resuming work after a missing reply
+
+The [L4 participant page](../../../docs/tutorials/l4.md) is a local paper candidate dated December 31, 2026. Learners can start alone or with a partner. The five histories adapt the [update example](../../../capabilities/adoption/examples/updating-and-resuming.md). The membership rows come from [L3](../../../docs/tutorials/l3.md). Give the recipient C first and save the reply before adding D. Someone who remembers L3 may know more than the recipient received.
+
+**Worked answers follow the link.** Instructors can use the [L4 note](../../../docs/tutorials/l4-instructor.md) after collecting first responses. Return to the [tutorial index](../../../docs/tutorials/index.md). The documentation maintainer should recheck the affected advice when the source, window, authority, history, delivered passages or routes change. A simulated exchange leaves actual learning and downstream behavior open. Andrea retains acceptance and integration.
