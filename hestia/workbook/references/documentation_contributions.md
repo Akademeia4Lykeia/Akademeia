@@ -185,6 +185,14 @@ The lesson uses the [L1 case](../../../examples/drell-yan/README.md) and simulat
 
 ## Resuming work after a missing reply
 
-The [L4 participant page](../../../docs/tutorials/l4.md) is a local paper candidate dated December 31, 2026. Learners can start alone or with a partner. The five histories adapt the [update example](../../../capabilities/adoption/examples/updating-and-resuming.md). The membership rows come from [L3](../../../docs/tutorials/l3.md). Give the recipient C first and save the reply before adding D. Someone who remembers L3 may know more than the recipient received.
+The [L4 participant page](../../../docs/tutorials/l4.md) was integrated through [PR 19](https://github.com/Akademeia4Lykeia/Akademeia/pull/19) at [the merged edition](https://github.com/Akademeia4Lykeia/Akademeia/commit/516261712f4477cacc54cb1ebc8ec180d806c6a8). Learners can start alone or with a partner. The five histories adapt the [update example](../../../capabilities/adoption/examples/updating-and-resuming.md). The membership rows come from [L3](../../../docs/tutorials/l3.md). Give the recipient C first and save the reply before adding D. Someone who remembers L3 may know more than the recipient received.
 
-**Worked answers follow the link.** Instructors can use the [L4 note](../../../docs/tutorials/l4-instructor.md) after collecting first responses. Return to the [tutorial index](../../../docs/tutorials/index.md). The documentation maintainer should recheck the affected advice when the source, window, authority, history, delivered passages or routes change. A simulated exchange leaves actual learning and downstream behavior open. Andrea retains acceptance and integration.
+**Worked answers follow the link.** Instructors can use the [L4 note](../../../docs/tutorials/l4-instructor.md) after collecting first responses. Return to the [tutorial index](../../../docs/tutorials/index.md). The documentation maintainer should recheck the affected advice when the source, window, authority, history, delivered passages or routes change. A simulated exchange leaves actual learning and downstream behavior open. Andrea accepted local verification after the merge.
+
+## Reviewing an AI agent’s conclusion
+
+Start with the [L5 participant page](../../../docs/tutorials/l5.md) in this local candidate. Researchers can work on paper from the recorded example and invented exchanges. Keep each message with the advice it elicited.
+
+**Answers and source spoilers ahead.** After collecting the handoff, use the [instructor note](../../../docs/tutorials/l5-instructor.md) and the [Drell–Yan example](../../../examples/drell-yan/README.md) from the L4 merge above. The saved maintainer trial and test message support different checks. Neither establishes how an unnamed program behaved or what anyone learned. Return to the [tutorial index](../../../docs/tutorials/index.md).
+
+The documentation maintainer should revisit affected claims when the example, received records, rules, permissions or routes change. Andrea retains acceptance and integration.
