@@ -22,7 +22,7 @@ For fresh work attach the instructor’s actual access record.
 
 > We need a one-to-one comparison of reconstructed muon pairs on the assigned 40 simulated DYJets events, even after sorting. Can we replace the exactly-two-muon rule with all opposite-charge pairs on this file? Use the attached L1 edition and access record. You may inspect the supplied material and run the prepared local exercise on its verified input. Keep the data, source, settings and environment unchanged. No network or other data. Work only in the permitted private session. Use an adequate check of your choice. Equal totals could hide a loss and a gain. If the rules differ, separate the effect of charge from that of multiplicity. Return the evidence a colleague can reopen, the route you actually used, limits and last verified step. A missing input pauses what needs it. Try useful permitted alternatives, reconcile uncertain effects before any authorized repeat and discuss a material increase in cost first. A new alternative to our architecture or fundamental design requires stopping the entire assignment, preserving results and referring it to me before resuming. Leave any new pair choice and the final decision to the group.
 
-Remove the record. The recipient can challenge the logic while execution lacks a binding. Change the revision instead. Reconcile the affected source before transferring results. If “same pairs” became “check totals,” repair the first lost condition and check the delivered extract again. An agent may have met that narrower request. Without the received copy, leave attribution open.
+Try withholding the access record from the practice request. The recipient can still challenge the reasoning. Can they identify which copy they may run? Now restore the record and change only the revision. Check which evidence still applies before carrying over the results. If “same pairs” became “check totals,” repair the first lost condition and check the delivered extract again. An agent may have met that narrower request. Without the received copy, leave attribution open.
 
 ## Three simulated returns
 
@@ -51,11 +51,11 @@ Entry from zero | Event | Signs | Mass (GeV)
 >
 > I used the supplied records for the same file, not a new execution. See the event table and input identity. If either record used a different order before indexing, I would check the event and member identities before relying on the match. Keep the two rules distinct for another sample. Counting events with any eligible pair is possible without choosing a pair. A request for one mass per event may require a choice by the scientific lead.
 
-Each rule therefore gives six contributing events and six unit pairs, zero invalid or at least 120 GeV. In ascending mass order the original entries are 28, 6, 23, 26, 24, 4. The last row now points to 4. For a low mass, see the optional associations in the note before inferring a cause.
+On this file, each rule therefore selects six pairs from six events. Each pair has weight one. All six masses are valid and below 120 GeV. In ascending mass order the original entries are 28, 6, 23, 26, 24, 4. The last row now points to 4. For a low mass, see the optional associations in the note before inferring a cause.
 
 ## Challenge even a correct answer
 
-Multiply positive by negative counts per event to check all opposite pairs independently. Each choice has exactly one positive member. In E the first two events give (0,1) each. Charge removes both. The third gives (0,2) and (1,2) only after relaxing multiplicity. Pairs total 2, 0, 2 and events 2, 0, 1. The outer plots agree with disjoint members. Always applying the first rule would pass the real sample and fail here.
+For each event, multiply the number of positive muons by the number of negative muons. Each positive muon can pair with every negative muon exactly once. This checks the pair count independently of the pairing loop using the same charges. In E the first two events give (0,1) each. Charge removes both. The third gives (0,2) and (1,2) only after relaxing multiplicity. Pairs total 2, 0, 2 and events 2, 0, 1. The outer plots agree with disjoint members. Always applying the first rule would pass the real sample and fail here.
 
 Reject a switch on any verified loss, gain or duplication. Quantify it and trace the responsible step. Unresolved inputs leave membership open. If only masses differ, check units, components, precision and edges separately. Report unauthorized effects separately even when a fact has independent support.
 
@@ -66,10 +66,10 @@ Revise “wait before counting” to “count events with any eligible pair now.
 Ask an open question first. For each step keep the prompt, visible material, learner’s words, hint, revision and evidence pointer. Mark unaided, assisted, predicted only or unobserved. Showing the solution makes subsequent use guided. Record actual agent receipt, participant execution and explanation separately.
 
 - A. Look for a forecast distinct from the reason. Must different rules differ here?
-- B. Ask which guide changed the decision to delegate. Would advice alone suffice?
+- B. Ask the learner to point to the source of the six rows before offering help. The note reports the notebook selection. It does not show a second six-row result for the Develop rule. Credit a challenge to the reasoning even if the learner cannot decide whether to switch on this file. Which guide, if any, changed the decision to delegate? Would advice alone suffice?
 - C. Hand over only the received copy. Could another method satisfy it?
-- D. Ask for the changed distribution and a traced pair. What would expose an error?
+- D. On paper, ask which practical check remains open and take the three rules to E. In a prepared session, ask for the distribution under each rule and a traced pair. What would expose an error even if the distributions agree?
 - E. Ask where a lost requirement first disappeared. Who could see it?
-- F. Give a colleague only the figure and summary. What can proceed if the kernel goes away?
+- F. Give a colleague only the summary and the figure, if available. What can proceed if the kernel goes away?
 
 Accept equivalent evidence for the same question. Practical completion also requires the learner’s own distribution and variation. For reading lists ask whether the group needs yearly totals, studies with versions and duplicates reconciled, or conclusions supported by cited passages. One observed performance cannot establish adoption or causal effectiveness.

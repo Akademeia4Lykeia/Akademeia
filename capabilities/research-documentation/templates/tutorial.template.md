@@ -6,6 +6,8 @@ Use these questions to check a draft. Adapt the order to the reader.
 
 - What can the learner see before the first attempt? Protect the unaided prediction. [L1 · A](../../../docs/tutorials/l1.md#a--would-you-use-this-answer)
 
+- What can the learner check before asking for help? If the practical session is unavailable, which conclusion can they still defend?
+
 - When would further work help? Separate advice from a file check. [L1 · B](../../../docs/tutorials/l1.md#b--decide-whether-to-assign-work)
 
 - What must reach the agent, and what can it choose? Preserve constraints and freedom of method. [L1 · C](../../../docs/tutorials/l1.md#c--check-what-the-agent-will-receive)

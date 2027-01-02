@@ -1,6 +1,6 @@
 # Facilitate L6 · Did the AI agent keep your group’s decision?
 
-**Answers follow.** Collect the first request, the proposed page, both judgments in D, the recovery choices, and the final handoff before showing this note. Ask which evidence changed a decision. Record any hint you supplied. The following messages are examples. Accept a different method when it protects the same decision within the same authority.
+**Answers follow.** Collect the first request, the proposed page, both judgments in D, the recovery choices, and the final handoff before showing this note. Ask which evidence changed a decision. Record any hint you supplied. Ask which parts of the update example the learner saw in L4. Distinguish what they remembered from what they inferred from the reading record in D. The following messages are examples. Accept a different method when it protects the same decision within the same authority.
 
 ## A · Give the agent a useful choice
 
@@ -16,7 +16,7 @@ Recommend keeping the check and preparing the new destination before changing th
 
 ## C · Check the scope that reached H7
 
-The delivered message limits the page edit to the link. That protects the second line even without Maya’s explanation. H7 may choose a reliable comparison. A request to replace the entire page would require reconciliation with Maya’s decision before acting.
+The delivered message limits the page edit to the link. That protects the second line even without Maya’s explanation. The editing agent can choose how to verify that the two copies match. A request to replace the entire page would require reconciliation with Maya’s decision before acting.
 
 The expected Harbor page is the two-line page in D. The new guide must first be present and match the retained edition. A page can open while its Table link fails. Keep the old copy, its origin and edition, and the three versions used to make the decision. Verify the saved page, follow the link offline, and check Hill from its own starting point. Comparing the edited page alone only establishes what was saved.
 
@@ -40,7 +40,7 @@ If only the observed Harbor destination changes to the old path, the saved page 
 
 1. Reopen the result and both routes. Reuse the completed edit. A missing reply alone gives no reason to write again.
 2. Recheck the target, original, and current permission. Complete the authorized edit once and verify it. This is the only case here ready for that action.
-3. Keep the attempt identifier. Ask the custodian for its outcome, later edits, and any pending writer. Withhold another write.
+3. Keep the attempt identifier. Ask the custodian for its outcome, later edits, and any work that could still change the page. Withhold another write.
 4. Respect Maya’s reversal. Ask which selection she now wants. A successful past edit gives no permission to undo her decision.
 5. Preserve the other editor’s change. Compare it with the intended change and obtain authority for any revised scope.
 
@@ -50,7 +50,7 @@ Cases 2, 3, and 4 can show the same original page. Their histories require diffe
 
 > Keep both pair rows. For the summary, count each distinct event with at least one qualifying pair once. Show which event each row contributed to and the operation you used. Use only the supplied selection.
 
-One distinct event, 3, supplies two different pairs. The group can report one contributing event. If asked for pairs, it can report two qualifying pairs. The display stays the same. No choice of a preferred pair is required.
+Both pairs come from the event with ID 3. The group can report one contributing event. If asked for pairs, it can report two qualifying pairs. The display stays the same. No choice of a preferred pair is required.
 
 - **Pair instruction delivered.** Two pairs is correct for the assignment as received. The assignment reaching the agent fails to answer the group’s question. Locate where it changed before blaming the agent.
 - **Event instruction delivered.** Two events is wrong. The recorded row count contradicts the instruction. Keep the display and correct the counting step.
