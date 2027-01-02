@@ -6,15 +6,15 @@ Use the lightest helpful intervention. Keep the first answer. Ask one question, 
 
 ## A and B · Why the old report does not settle K
 
-A useful first question is “Can you show me the last action tied to K on the assigned copy, any later changes and any pending writer?” The report could predate the change, come from a different copy, or reflect work that never started. Preserve the accepted six-pair table. None of those possibilities changes how the pairs were formed.
+A useful first question is “Can you show me the last action tied to K on the assigned copy, any later changes and anyone or anything that could still change the copy?” The report could predate the change, come from a different copy, or reflect work that never started. Preserve the accepted six-pair table. None of those possibilities changes how the pairs were formed.
 
 If a learner wants to repeat the edit, ask “Who last chose the current state?” Compare these replies with the five independent stories. The letters in parentheses identify the corresponding cases in the update example.
 
 1. **Applied (A).** Keep V. The receipt and current target agree. The open question concerns the notebook. Ask the Technical Leader for an authorized check of the loaded module and output on that route if the group needs it. The original edit grant does not cover that check.
 2. **Never started (B).** Preserve S. The designated agent can make the first edit once after confirming the target, original state, absence of pending work and current grant. The learner may recommend it. A new agent cannot inherit it from this note. If the grant expired, keep S and ask the Technical Leader for a new decision.
-3. **Restored (D).** Keep S and the decision that restored it. K succeeded and consumed the edit. Reapplying V would reverse the maintainer’s decision. Bring any renewed request to the responsible maintainer and Technical Leader.
-4. **Unresolved (C).** Keep S as the last observation. Ask the history keeper for K’s disposition, any pending work and later changes. If those cannot be established, take the uncertainty to the responsible person. Do not infer a safe repeat from silence.
-5. **Refused and overtaken (E).** Preserve the refusal and the colleague’s revision. Take the overlap to the Technical Leader and the editor. Another tool cannot grant permission. A replacement change would need a reconciled target and authority.
+3. **Restored (D).** Keep S and the decision that restored it. The agent already made the one edit authorized under K. Reapplying V would reverse the maintainer’s decision. Bring any renewed request to the responsible maintainer and Technical Leader.
+4. **Unresolved (C).** Keep S as the last observation. Ask the history keeper for what happened to K, any pending work and later changes. If those cannot be established, take the uncertainty to the responsible person. Do not infer a safe repeat from silence.
+5. **Rejected before a colleague’s edit (E).** Preserve the refusal and the colleague’s revision. Take the overlap to the Technical Leader and the editor. Another tool cannot grant permission. A replacement change would need a reconciled target and authority.
 
 A single worked comparison makes the point. Before the history arrives, “I can see S and cannot recommend applying V.” Add the record from case 2 and a first edit becomes possible for the designated agent. Substitute only the record from case 3 and the correct advice is to keep S. In both cases the observer still has the same permission to advise.
 

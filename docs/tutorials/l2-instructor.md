@@ -18,7 +18,7 @@ For the stale shortcut, the separate copy lets the agent describe S and its hist
 
 ## Change only the requirement
 
-Ask the learner to keep the route from B. The group now also requires its Git tree to link to the exact analysis commit. What evidence already answers that question?
+Ask the learner to keep the route from B. Ask where the reader can find the exact analysis commit without opening a text file or downloading the analysis. Let the learner identify the relevant tree entry before naming the submodule. Which facts from B already settle the question?
 
 **Shortcut to the older note.** The agent can still describe S from the separate copy. The shortcut still fails. The instructor’s access tells us nothing about the entry in the project tree. Ask to see that entry before deciding whether the tree records S as a submodule.
 
@@ -32,7 +32,7 @@ Now give the recipient a working reference to S. The project has a Git tree with
 
 **Access required.** “I reached S through the verified reference and opened the calculation. Keep that reference. It satisfies the requirement.”
 
-**Access and a Git link required.** “I reached S through the verified reference and opened the calculation. Keep that reference. The Git link requirement remains open.”
+**Access and submodule registration required.** “I reached S through the verified reference and opened the calculation. Keep that reference. The project still needs to record S as a submodule.”
 
 A text reference can preserve an exact revision. A submodule adds the required commit entry to the containing tree. With approval, compare its path, configured and effective origin, tree and index entry (mode 160000), actual checkout and files. Both approaches require maintaining the location and checking the edition on return. A reference needs a discoverable record and a separate retrieval step. A submodule adds setup, registration updates and a check for missing or stale files.
 
@@ -44,4 +44,4 @@ In the paper update the record changes to V while the files and session retain S
 
 In [Roles and authority](../explanation/roles_and_authority.md), look just below the Demiurge paragraph for the [argument guide](../how_to/develop_and_document_a_research_argument.md#establish-usable-originals-and-the-method). With only the exhibits the agent can challenge “the shortcut works” by citing the missing calculation. A complete, authorized, verified equivalent supports use of the guide. Ask which passage justified that choice and how it limited the claim. Supplying the guide proves neither independent discovery nor application. Check the advice against the record yourself.
 
-End by asking a colleague to recover the calculation on the other route. A valid fallback preserves a reading. A failure on the assigned route still belongs in the handoff.
+End by asking a colleague to recover the calculation on the other route. If the colleague can read S through a separate verified copy, ask which conclusions that copy supports. A failure on the assigned route still belongs in the handoff.

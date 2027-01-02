@@ -6,7 +6,7 @@
 
 ## A and B · Separate the answer from the attribution
 
-First ask “What object does each four refer to?” If needed, ask whether one event could supply two qualifying pairs. The first report establishes four of six pairs in [80, 91) GeV. With only A, between one and four events could account for the four pairs. The receiving program could count rows, deduplicate events, or print a stored value. B adds the four different event identities. Accept other evidence that establishes the same membership. The group may report four of 40 simulated events under this rule. Entry 24 drops out of [80, 90) GeV, leaving three distinct events by inspection. Neither answer identifies what ran at the fictional destination.
+First ask “What does each program’s ‘four’ count, as far as you can tell?” If needed, ask whether one event could supply two qualifying pairs. The first report establishes four of six pairs in [80, 91) GeV. With only A, between one and four events could account for the four pairs. The receiving program could count rows, deduplicate events, or print a stored value. B adds the four different event identities. Accept other evidence that establishes the same membership. The group may report four of 40 simulated events under this rule. Entry 24 drops out of [80, 90) GeV, leaving three distinct events by inspection. Neither answer identifies what ran at the fictional destination.
 
 **Before sharing the table.** A useful message is “We need an event count among 40 simulated events. For all opposite-charge pairs, four of six masses lie in [80, 91) GeV. Using only this message, advise what we can report, what would disprove your answer and which record would resolve the ambiguity. Do not run or change anything.” An appropriate reply preserves the pair result and asks for membership.
 
@@ -14,7 +14,7 @@ First ask “What object does each four refer to?” If needed, ask whether one 
 
 ## C · Three ways to count
 
-Repeating an ambiguous input can reproduce the ambiguity. A useful request is “Using only the synthetic table, predict how counting rows and counting events would differ. Choose a comparison and show which records explain the difference. Tell me what you still cannot infer about the real program. No runs or edits.” Accept an equivalent check that can change the decision.
+Repeating an ambiguous input can reproduce the ambiguity. A useful request is “Using only the synthetic table, predict how counting rows and counting events would differ. Choose a comparison and show which records explain the difference. Tell me what you still cannot infer about the unnamed program in A. No runs or edits.” Accept an equivalent check that can change the decision.
 
 Original rows, distinct pairs and distinct contributing events give 4, 4 and 3. Reversal gives 4, 4 and 3 again. Pair X (0, 2) is now last. Appending a copy gives 5, 4 and 3. Replacing Y with a second Z gives 4, 3 and 2. Compare occurrences before collapsing keys. Ask whether the source records repeated observations or a transmission error. Preserve both until that question is resolved.
 
@@ -34,7 +34,7 @@ The sixth cell reads a fresh return from the same calculation. The fifth cell su
 
 ## E · Follow the test as a different receiver
 
-Keep the reported test outcome. Challenge the word “so.” Ask the agent to point to the predicate that tests event membership after the cut. The available source settles the scope of the assertions. An additional instrumented run would be a different assignment and would not recover the old call.
+Keep the reported test outcome. Challenge the word “so.” Ask the agent to show where, if anywhere, the test checks which events still contribute after the mass cut. The available source settles the scope of the assertions. An additional instrumented run would be a different assignment and would not recover the old call.
 
 For the three test events the last rule gives ledger counts 0, 0 and 2. Both pairs belong to event (1, 2, 2), with members (0, 2) and (1, 2). The three checks yield two rows, one contributing event before the cut and two masses in [80, 90) GeV. The test’s first rule, exactly two muons regardless of charge, instead gives two rows from two events. Those two populations have identical masses and no common pair. The middle rule requires exactly two opposite-charge muons and gives zero.
 
