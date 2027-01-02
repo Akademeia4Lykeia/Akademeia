@@ -18,13 +18,23 @@ For the stale shortcut, the separate copy lets the agent describe S and its hist
 
 ## Change only the requirement
 
-Hold the authorized archive, recipient, permissions and verified reference fixed. The recipient’s project has a Git tree with a text reference only.
+Ask the learner to keep the route from B. The group now also requires its Git tree to link to the exact analysis commit. What evidence already answers that question?
+
+**Shortcut to the older note.** The agent can still describe S from the separate copy. The shortcut still fails. The instructor’s access tells us nothing about the entry in the project tree. Ask to see that entry before deciding whether the tree records S as a submodule.
+
+**Empty submodule directory.** The tree and index already record S. The new requirement is met. The directory is still empty, so the agent still needs the separate copy to read S. Registering S again would leave the access question unanswered.
+
+In both cases, keep the exercise read-only. No running session is available. If the group has no Git repository, defer registration and keep any verified access available to the recipient.
+
+### A different starting point
+
+Now give the recipient a working reference to S. The project has a Git tree with a text reference only. Keep those facts fixed as you compare the two requirements.
 
 **Access required.** “I reached S through the verified reference and opened the calculation. Keep that reference. It satisfies the requirement.”
 
 **Access and a Git link required.** “I reached S through the verified reference and opened the calculation. Keep that reference. The Git link requirement remains open.”
 
-A text reference can preserve an exact revision. A submodule adds the required commit entry to the containing tree. With approval, compare its path, configured and effective origin, tree and index entry (mode 160000), actual checkout and files. Without a Git container defer registration. Both approaches require maintaining the location and checking the edition on return. A reference needs a discoverable record and a separate retrieval step. A submodule adds setup, registration updates and a check for missing or stale files.
+A text reference can preserve an exact revision. A submodule adds the required commit entry to the containing tree. With approval, compare its path, configured and effective origin, tree and index entry (mode 160000), actual checkout and files. Both approaches require maintaining the location and checking the edition on return. A reference needs a discoverable record and a separate retrieval step. A submodule adds setup, registration updates and a check for missing or stale files.
 
 ## Test the explanation
 

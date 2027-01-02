@@ -175,7 +175,7 @@ For reuse the documentation maintainer checks the two routes against the same mo
 
 The [L2 participant page](../../../docs/tutorials/l2.md) and [instructor answers](../../../docs/tutorials/l2-instructor.md) were integrated through [PR 17](https://github.com/Akademeia4Lykeia/Akademeia/pull/17). See the [merged edition](https://github.com/Akademeia4Lykeia/Akademeia/commit/38b64b03d9f50140aafab62401b6a0badc1eb6e6). Use its [tutorial index](../../../docs/tutorials/index.md). L1 was integrated at 042e4b9febda47b0e86c87ab72b7157fe6aaa8dd. That status supersedes the earlier candidate label. The trial above retains its original scope.
 
-In a private maintainer check, a recipient project recorded the analysis commit while its module was empty. An explicit reference reached the calculation. After authorized population, the module reached the same revision and eleven matching files. The documentation maintainer can supply the access record by containing revision. Reopen the recipient page, both origins, tree and index entries, checkouts, case files and return links when a route, edition or permission changes. Recheck loaded code and input separately for execution. The instructor must establish each reader’s access. Learning, group adoption and acceptance of L2 remain open.
+In a private maintainer check, a recipient project recorded the analysis commit while its module was empty. An explicit reference reached the calculation. After authorized population, the module reached the same revision and eleven matching files. The documentation maintainer can supply the access record by containing revision. Reopen the recipient page, both origins, tree and index entries, checkouts, case files and return links when a route, edition or permission changes. Recheck loaded code and input separately for execution. The instructor must establish each reader’s access. Andrea accepted the L2 contribution and the local verification after the merge. Learning and group adoption remain open.
 
 ## Checking a change on two routes
 
@@ -191,7 +191,7 @@ The [L4 participant page](../../../docs/tutorials/l4.md) was integrated through 
 
 ## Reviewing an AI agent’s conclusion
 
-Start with the [L5 participant page](../../../docs/tutorials/l5.md) in this local candidate. Researchers can work on paper from the recorded example and invented exchanges. Keep each message with the advice it elicited.
+Start with the [L5 participant page](../../../docs/tutorials/l5.md). L5 was integrated through [PR 20](https://github.com/Akademeia4Lykeia/Akademeia/pull/20). Researchers can work on paper from the recorded example and invented exchanges. Keep each message with the advice it elicited.
 
 **Answers and source spoilers ahead.** After collecting the handoff, use the [instructor note](../../../docs/tutorials/l5-instructor.md) and the [Drell–Yan example](../../../examples/drell-yan/README.md) from the L4 merge above. The saved maintainer trial and test message support different checks. Neither establishes how an unnamed program behaved or what anyone learned. Return to the [tutorial index](../../../docs/tutorials/index.md).
 
@@ -199,7 +199,7 @@ The documentation maintainer should revisit affected claims when the example, re
 
 ## Preserving a group decision through an update
 
-Researchers can start with the [L6 participant page](../../../docs/tutorials/l6.md). In this local candidate, decide on paper whether a colleague can rely on an updated page. Save each response before reading the next record.
+Researchers can start with the [L6 participant page](../../../docs/tutorials/l6.md). L6 was integrated through [PR 21](https://github.com/Akademeia4Lykeia/Akademeia/pull/21). Decide on paper whether a colleague can rely on an updated page. Save each response before reading the next record.
 
 **Answers ahead.** After collecting the handoff, open the [instructor note](../../../docs/tutorials/l6-instructor.md). Return to the [tutorial index](../../../docs/tutorials/index.md).
 

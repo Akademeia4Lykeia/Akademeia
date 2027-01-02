@@ -1,5 +1,9 @@
 # Research tutorials
 
+Start with any lesson. For the full sequence, follow L1 through L6. Check the AI’s answer, identify the copy it read, review a change, resume interrupted work, trace what the receiver used, and protect your group’s decision during an update.
+
+You can work on paper throughout. For hands-on work, check the lesson’s access requirements with your instructor first.
+
 [L1 · Would you use the AI’s answer?](l1.md) was integrated in [the L1 merge](https://github.com/Akademeia4Lykeia/Akademeia/commit/042e4b9febda47b0e86c87ab72b7157fe6aaa8dd). The local trial covered one maintainer account. Start with the group’s question. Draft a request, check what reached the agent, reconstruct a distribution and defend your decision after changing the selection. You can discuss the supplied note without running code. Ask your instructor for a prepared scientific session for the practical work.
 
 Returning readers can go directly to the [case with spoilers](../../examples/drell-yan/README.md) or [instructor material](l1-instructor.md). Record any evidence you saw early.
@@ -12,12 +16,10 @@ Returning readers can go directly to the [case with spoilers](../../examples/dre
 
 **Answers ahead.** Save both replies before opening the [L4 instructor note](l4-instructor.md).
 
-[L5 · Can you defend the AI agent’s conclusion?](l5.md) is a local candidate. Start on paper. Decide what to ask an agent, which advice to keep and what a colleague could verify from your message.
+[L5 · Can you defend the AI agent’s conclusion?](l5.md) was integrated through [PR 20](https://github.com/Akademeia4Lykeia/Akademeia/pull/20). Start on paper. Decide what to ask an agent, which advice to keep and what a colleague could verify from your message.
 
 **Answers ahead.** Save your handoff before opening the [L5 instructor note](l5-instructor.md).
 
-[L6 · Did the AI agent keep your group’s decision?](l6.md) is a local candidate. Work on paper to decide whether a colleague can rely on an updated page.
+[L6 · Did the AI agent keep your group’s decision?](l6.md) was integrated through [PR 21](https://github.com/Akademeia4Lykeia/Akademeia/pull/21). Work on paper to decide whether a colleague can rely on an updated page.
 
 **Answers ahead.** Save your handoff before opening the [L6 instructor note](l6-instructor.md).
-
-L1 stands alone.
